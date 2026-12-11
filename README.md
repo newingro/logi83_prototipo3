@@ -19,12 +19,13 @@ Pubblicato su https://logi83-prototipo3.vercel.app — non indicizzato (`noindex
   convalida con messaggi accanto ai campi e conferma a schermo. Non invia nulla.
 - **Banner cookie** di logi83_1 (`assets/consent.js`): Accetta / Rifiuta / Personalizza, Google Consent
   Mode v2 con tutto negato di partenza, scelta valida 6 mesi, riapribile dal piè di pagina.
-- **Animazioni** minime: comparsa leggera delle sezioni allo scorrimento, disattivata con
-  `prefers-reduced-motion`.
+- **Impaginazione e animazioni curate**: testata a tutto schermo con header trasparente che diventa chiaro
+  allo scorrimento, nastro dei settori, servizi a mosaico fotografico, contatori animati, mappa delle sedi
+  collegate a Prato (SVG), comparsa delle sezioni. Tutto il movimento si spegne con `prefers-reduced-motion`.
 - **Qualità tecnica**: responsive da 320 px in su; accessibilità WCAG AA (contrasti verificati,
   etichette, errori annunciati, focus visibile, link «Vai al contenuto»); meta tag e Open Graph con
   immagine di anteprima; foto WebP con `srcset` e `loading="lazy"`; CSS inline, font Outfit e Inter
-  ospitati sul sito, ~3 KB di JavaScript proprio. Prima schermata su telefono ≈ 170 KB in tutto.
+  ospitati sul sito, ~4 KB di JavaScript proprio, nessuna libreria. Prima schermata su telefono ≈ 170 KB in tutto.
 - **Brand** come il top: logo SVG, blu #0f7dc2, navy #0a3a5c, giallo di accento, font Outfit e Inter,
   foto reali di logi83_1.
 
@@ -40,9 +41,9 @@ La colonna «Intermedio» è indicativa: va allineata con il perimetro effettivo
 | Catalogo corsi LogisticLab con schede e richiesta | solo elenco | ✓ | ✓ |
 | Moduli | 1 modulo semplice, senza invio | moduli per tema | moduli a passi per ogni richiesta, con esiti e CRM |
 | Landing per campagne Google Ads / LinkedIn / Meta | — | — | ✓, con tracciamento conversioni |
-| Mappa interattiva delle sedi | — (elenco) | — | ✓ |
-| Effetti visivi | solo comparsa delle sezioni | animazioni curate | magazzino 3D in tempo reale in home |
-| Loghi di certificazioni e partner | — (solo citazione ISO 9001 nel testo) | ✓ | ✓ |
+| Mappa delle sedi | statica, con collegamenti animati | — | interattiva, con superfici dei depositi |
+| Effetti visivi | animazioni CSS leggere (comparsa, contatori, nastro) | animazioni curate | magazzino 3D in tempo reale in home |
+| Loghi di certificazioni e partner | certificazioni (Bureau Veritas, Accredia, Confindustria) | ✓ | ✓, con pagina partner |
 
 Restano esclusi anche: invio reale dei moduli, collegamento a CRM, Google Analytics / Google Ads,
 blog, area riservata, multilingua, testi SEO per pagina.
