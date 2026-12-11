@@ -21,6 +21,20 @@ Pubblicato su https://logi83-prototipo3.vercel.app — non indicizzato (`noindex
   testata con foto e percorso, le 6 attività del servizio, un approfondimento (depositi, modello di commessa,
   caso studio, schema del software, e-commerce), le fasi, domande frequenti, modulo di richiesta con il
   servizio già indicato e gli altri servizi.
+- **8 landing per le campagne** (`/campagne/outsourcing`, `/campagne/deposito-merci`, `/campagne/consulenza-logistica`,
+  `/campagne/software-magazzino`, `/campagne/ecommerce`, `/campagne/food-beverage`, `/campagne/lavora-con-noi`,
+  `/campagne/corsi-logisticlab`), fuori dal menu: testata ridotta con logo e telefono, modulo breve per tipo
+  (commessa, deposito, consulenza, software, e-commerce, corsi, lavoro) visibile subito su computer, pulsante fisso
+  in basso su telefono, conferma dopo l'invio. Testi dalle landing del top.
+  - **Varianti `?kw=`**: le stesse del top (titolo, sottotitolo e preset del modulo), solo da un elenco scritto
+    nella pagina; un valore non previsto lascia la pagina com'è.
+  - **Misurazione in `dataLayer`**: `generate_lead` (richieste commerciali), `richiesta_corso` (con `chi`:
+    `azienda`, `lavoratore`, `cerca_lavoro`), `candidatura`, `click_to_call`. Ogni evento porta gclid, gbraid,
+    wbraid, `utm_*` e `kw`; con il consenso «Marketing» (cookie `l83_consent`) restano per la visita, senza
+    valgono solo sulla pagina di arrivo. ID di conversione da inserire in `window.L83_ADS` (`assets/lp.js`):
+    oggi vuoto, nessun tag GA4 o Ads reale.
+  - **Kit annunci**: [`campagne-google-ads.md`](campagne-google-ads.md), con campagne, gruppi, parole chiave,
+    esclusioni e annunci, già con gli indirizzi di questo prototipo.
 - **Menu** fisso in alto con ancore alle sezioni; su telefono menu a cassetto (chiusura con Esc,
   clic fuori o scelta di una voce).
 - **Modulo contatti** semplice: nome, email, telefono (facoltativo), messaggio, consenso privacy;
@@ -49,12 +63,12 @@ La colonna «Intermedio» è indicativa: va allineata con il perimetro effettivo
 | Pagine azienda (mission, partner, news/casi studio) | sezioni nella pagina, un caso studio | in parte | ✓, pagine dedicate e news |
 | Catalogo corsi LogisticLab con schede e richiesta | solo elenco | ✓ | ✓ |
 | Moduli | 1 modulo semplice, senza invio | moduli per tema | moduli a passi per ogni richiesta, con esiti e CRM |
-| Landing per campagne Google Ads / LinkedIn / Meta | — | — | ✓, con tracciamento conversioni |
+| Landing per campagne Google Ads / LinkedIn / Meta | ✓, 8 landing con modulo breve ed eventi in dataLayer | — | ✓, con moduli a passi e qualificazione del contatto |
 | Mappa delle sedi | statica, con collegamenti animati | — | interattiva, con superfici dei depositi |
 | Effetti visivi | animazioni leggere (entrata della testata, contatori, nastro, mappa) | animazioni curate | magazzino 3D in tempo reale in home |
 | Loghi di certificazioni e partner | certificazioni (Bureau Veritas, Accredia, Confindustria) | ✓ | ✓, con pagina partner |
 
-Restano esclusi anche: invio reale dei moduli, collegamento a CRM, Google Analytics / Google Ads,
+Restano esclusi anche: invio reale dei moduli, collegamento a CRM, installazione dei tag Google Analytics / Google Ads,
 blog, area riservata, multilingua, testi SEO per pagina.
 
 ## Da validare con il cliente
@@ -77,4 +91,6 @@ blog, area riservata, multilingua, testi SEO per pagina.
 - `assets/consent.js` — banner cookie (da logi83_1)
 - `assets/fonts/` — Outfit e Inter (sottoinsieme latino, variabili)
 - `img/foto/` — foto WebP in più larghezze; `img/og.jpg` — anteprima per i social; `img/favicon.svg`
+- `campagne/*.html` — le 8 landing; `assets/lp.js` — modulo, eventi e attribuzione delle landing
+- `campagne-google-ads.md` — kit delle campagne Google Ads
 - `vercel.json` — `cleanUrls`, `X-Robots-Tag: noindex, nofollow`, cache delle risorse
