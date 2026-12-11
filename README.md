@@ -1,0 +1,65 @@
+# Logi83 — prototipo fascia base (sito vetrina one page)
+
+Prototipo del sito di **LOGI 83 – Servizi Outsourcing S.r.l.** (Prato) nella fascia **base (≈ 1.500 €)**,
+da mostrare accanto al sito intermedio (3–4K) e al prototipo top (6–8K, https://logi83-prototipo.vercel.app).
+
+Pubblicato su https://logi83-prototipo3.vercel.app — non indicizzato (`noindex, nofollow` nella pagina,
+`X-Robots-Tag` in `vercel.json`, `robots.txt`). I moduli non inviano dati.
+
+## Cosa include questa fascia
+
+- **Una sola pagina** con le sezioni: testata con foto e «Contattaci», chi siamo, 5 servizi in schede,
+  numeri chiave (600 persone, 450 mezzi, 50+ magazzini, 30+ KPI), settori, sedi (elenco delle 15 sedi
+  per regione, sede operativa e legale), LogisticLab (presentazione ed elenco dei corsi), lavora con noi
+  (testo, ruoli ed email), contatti (telefono, email, indirizzo, modulo), piè di pagina con dati societari,
+  privacy policy e «Preferenze cookie».
+- **Menu** fisso in alto con ancore alle sezioni; su telefono menu a cassetto (chiusura con Esc,
+  clic fuori o scelta di una voce).
+- **Modulo contatti** semplice: nome, email, telefono (facoltativo), messaggio, consenso privacy;
+  convalida con messaggi accanto ai campi e conferma a schermo. Non invia nulla.
+- **Banner cookie** di logi83_1 (`assets/consent.js`): Accetta / Rifiuta / Personalizza, Google Consent
+  Mode v2 con tutto negato di partenza, scelta valida 6 mesi, riapribile dal piè di pagina.
+- **Animazioni** minime: comparsa leggera delle sezioni allo scorrimento, disattivata con
+  `prefers-reduced-motion`.
+- **Qualità tecnica**: responsive da 320 px in su; accessibilità WCAG AA (contrasti verificati,
+  etichette, errori annunciati, focus visibile, link «Vai al contenuto»); meta tag e Open Graph con
+  immagine di anteprima; foto WebP con `srcset` e `loading="lazy"`; CSS inline, font Outfit e Inter
+  ospitati sul sito, ~3 KB di JavaScript proprio. Prima schermata su telefono ≈ 170 KB in tutto.
+- **Brand** come il top: logo SVG, blu #0f7dc2, navy #0a3a5c, giallo di accento, font Outfit e Inter,
+  foto reali di logi83_1.
+
+## Cosa NON include (rispetto alle fasce superiori)
+
+La colonna «Intermedio» è indicativa: va allineata con il perimetro effettivo del sito intermedio.
+
+| | Base (questo) | Intermedio (3–4K) | Top (6–8K) |
+| --- | --- | --- | --- |
+| Struttura | 1 pagina con ancore | Multipagina | Multipagina con menu a tendina e percorso |
+| Pagine dei singoli servizi | — | ✓ | ✓, con FAQ e moduli dedicati |
+| Pagine azienda (mission, partner, news/casi studio) | — | in parte | ✓ |
+| Catalogo corsi LogisticLab con schede e richiesta | solo elenco | ✓ | ✓ |
+| Moduli | 1 modulo semplice, senza invio | moduli per tema | moduli a passi per ogni richiesta, con esiti e CRM |
+| Landing per campagne Google Ads / LinkedIn / Meta | — | — | ✓, con tracciamento conversioni |
+| Mappa interattiva delle sedi | — (elenco) | — | ✓ |
+| Effetti visivi | solo comparsa delle sezioni | animazioni curate | magazzino 3D in tempo reale in home |
+| Loghi di certificazioni e partner | — (solo citazione ISO 9001 nel testo) | ✓ | ✓ |
+
+Restano esclusi anche: invio reale dei moduli, collegamento a CRM, Google Analytics / Google Ads,
+blog, area riservata, multilingua, testi SEO per pagina.
+
+## Da validare con il cliente
+
+- Testi, numeri e foto (presi dal prototipo top, da confermare con Logi83).
+- Elenco dei corsi LogisticLab: titoli e descrizioni sono quelli di esempio del prototipo top.
+- Le 15 sedi (Logi83 indica «5 regioni servite», l'elenco ne copre 6).
+- Indirizzo per le candidature (oggi info@logi83srl.it) e destinatario del modulo contatti.
+- Indirizzo della cookie policy (oggi il banner porta alla privacy policy iubenda).
+
+## File
+
+- `index.html` — la pagina, con lo stile inline
+- `assets/main.js` — menu a cassetto, comparsa delle sezioni, convalida del modulo
+- `assets/consent.js` — banner cookie (da logi83_1)
+- `assets/fonts/` — Outfit e Inter (sottoinsieme latino, variabili)
+- `img/foto/` — foto WebP in più larghezze; `img/og.jpg` — anteprima per i social; `img/favicon.svg`
+- `vercel.json` — `cleanUrls`, `X-Robots-Tag: noindex, nofollow`, cache delle risorse
