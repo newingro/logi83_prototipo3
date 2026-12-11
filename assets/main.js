@@ -35,6 +35,11 @@ if(!RM&&'IntersectionObserver' in window){
   const step=t=>{const k=Math.min(1,(t-t0)/1600);el.textContent=Math.round(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(step)};el.textContent='0';requestAnimationFrame(step)}),{threshold:.6});
  $$('[data-n]').forEach(el=>co.observe(el))}
 
+/* schede servizi: aprono il dettaglio del servizio */
+const openSvc=h=>{const d=h&&/^#svc-\d$/.test(h)&&$(h);if(d)d.open=true};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#svc-"]');if(a)openSvc(a.getAttribute('href'))});
+openSvc(location.hash);
+
 /* modulo di contatto: convalida e conferma, nessun invio */
 const f=$('#form'),ok=$('#ok');
 const rules={

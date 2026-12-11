@@ -8,11 +8,14 @@ Pubblicato su https://logi83-prototipo3.vercel.app — non indicizzato (`noindex
 
 ## Cosa include questa fascia
 
-- **Una sola pagina** con le sezioni: testata con foto e «Contattaci», chi siamo, 5 servizi in schede,
-  numeri chiave (600 persone, 450 mezzi, 50+ magazzini, 30+ KPI), settori, sedi (elenco delle 15 sedi
-  per regione, sede operativa e legale), LogisticLab (presentazione ed elenco dei corsi), lavora con noi
-  (testo, ruoli ed email), contatti (telefono, email, indirizzo, modulo), piè di pagina con dati societari,
-  privacy policy e «Preferenze cookie».
+- **Una sola pagina** con le sezioni: testata con foto e «Contattaci», chi siamo (con certificazioni),
+  mission, vision e i quattro principi della politica per la qualità, i 5 servizi in schede, il dettaglio di
+  ogni servizio (6 attività ciascuno, a fisarmonica), come lavoriamo (4 fasi) e il modello di commessa
+  (500.000 €/anno, 2 anni, WMS attivo), il caso studio +33% di efficienza in 12 mesi, numeri chiave
+  (600 persone, 450 mezzi, 50+ magazzini, 30+ KPI), settori, sedi (mappa delle 15 sedi, sede operativa e
+  legale) e superfici dei depositi, partner (Spazio, Skills, Strategia Futura), LogisticLab con l'elenco dei
+  corsi, lavora con noi (testo, ruoli ed email), domande frequenti, contatti (telefono, email, indirizzo,
+  modulo), piè di pagina con dati societari, privacy policy e «Preferenze cookie».
 - **Menu** fisso in alto con ancore alle sezioni; su telefono menu a cassetto (chiusura con Esc,
   clic fuori o scelta di una voce).
 - **Modulo contatti** semplice: nome, email, telefono (facoltativo), messaggio, consenso privacy;
@@ -36,8 +39,8 @@ La colonna «Intermedio» è indicativa: va allineata con il perimetro effettivo
 | | Base (questo) | Intermedio (3–4K) | Top (6–8K) |
 | --- | --- | --- | --- |
 | Struttura | 1 pagina con ancore | Multipagina | Multipagina con menu a tendina e percorso |
-| Pagine dei singoli servizi | — | ✓ | ✓, con FAQ e moduli dedicati |
-| Pagine azienda (mission, partner, news/casi studio) | — | in parte | ✓ |
+| Pagine dei singoli servizi | — (dettaglio a fisarmonica nella pagina) | ✓ | ✓, con FAQ e moduli dedicati |
+| Pagine azienda (mission, partner, news/casi studio) | sezioni nella pagina, un caso studio | in parte | ✓, pagine dedicate e news |
 | Catalogo corsi LogisticLab con schede e richiesta | solo elenco | ✓ | ✓ |
 | Moduli | 1 modulo semplice, senza invio | moduli per tema | moduli a passi per ogni richiesta, con esiti e CRM |
 | Landing per campagne Google Ads / LinkedIn / Meta | — | — | ✓, con tracciamento conversioni |
@@ -53,6 +56,10 @@ blog, area riservata, multilingua, testi SEO per pagina.
 - Testi, numeri e foto (presi dal prototipo top, da confermare con Logi83).
 - Elenco dei corsi LogisticLab: titoli e descrizioni sono quelli di esempio del prototipo top.
 - Le 15 sedi (Logi83 indica «5 regioni servite», l'elenco ne copre 6).
+- Mission e vision: ricavate dalla Politica per la qualità (Rev.02, 20.09.2025), da approvare o sostituire.
+- Superfici dei depositi: i 14.500 m² sono la sola sede di Mantova o un totale?
+- Caso studio: testo ricostruito dai dati pubblicati, da completare con quello originale.
+- Descrizioni dei partner Skills e Strategia Futura, ed elenco completo dei partner.
 - Indirizzo per le candidature (oggi info@logi83srl.it) e destinatario del modulo contatti.
 - Indirizzo della cookie policy (oggi il banner porta alla privacy policy iubenda).
 

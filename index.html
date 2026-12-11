@@ -260,6 +260,119 @@ p{margin:0}
 .ckl{background:none;border:0;padding:0;font:inherit;color:#c4d3de;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 .wm{font:600 clamp(80px,19vw,300px)/.8 Outfit,sans-serif;letter-spacing:-.04em;color:rgba(255,255,255,.05);margin:40px 0 -.12em;white-space:nowrap;user-select:none}
 @media(max-width:760px){.ftt{grid-template-columns:1fr 1fr}.ftt>div:first-child{grid-column:1/-1}}
+/* valori */
+.vals{background:var(--panel)}
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+.mv div{border-radius:22px;padding:clamp(26px,3vw,40px);background:var(--deep);color:#fff}
+.mv div+div{background:#fff;color:var(--navy);border:1px solid var(--line)}
+.mv span{display:block;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--yel);margin-bottom:14px}
+.mv div+div span{color:var(--blue2)}
+.mv p{font:500 clamp(20px,2vw,26px)/1.3 Outfit,sans-serif}
+.pr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;list-style:none;margin:0;padding:0;counter-reset:p}
+.pr li{counter-increment:p;background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 24px;transition:transform .35s var(--ease),box-shadow .35s}
+.pr li:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(10,58,92,.1)}
+.pr li::before{content:counter(p,decimal-leading-zero);display:block;font:600 14px Outfit,sans-serif;color:var(--blue2);margin-bottom:14px}
+.pr b{display:block;font:600 20px/1.2 Outfit,sans-serif;color:var(--navy)}
+.pr p{margin-top:10px;color:var(--mut);font-size:15px}
+@media(max-width:980px){.pr{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.mv,.pr{grid-template-columns:1fr}}
+/* dettaglio servizi */
+.acc{border-top:1px solid var(--line)}
+.acc details{border-bottom:1px solid var(--line);scroll-margin-top:28px}
+.acc summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:56px minmax(0,1fr) 44px;gap:16px;align-items:center;padding:26px 0}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary .n{font:600 15px Outfit,sans-serif;color:var(--blue2)}
+.acc summary b{font:600 clamp(22px,2.4vw,30px)/1.15 Outfit,sans-serif;color:var(--navy)}
+.acc summary small{display:block;margin-top:6px;font:400 15.5px/1.5 Inter,sans-serif;color:var(--mut)}
+.acc summary i{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);position:relative;transition:background .3s,border-color .3s,transform .4s var(--ease)}
+.acc summary i::before,.acc summary i::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--navy);transition:opacity .3s}
+.acc summary i::after{transform:rotate(90deg)}
+.acc summary:hover i{border-color:var(--blue2)}
+.acc details[open] summary i{background:var(--yel);border-color:var(--yel);transform:rotate(180deg)}
+.acc details[open] summary i::after{opacity:0}
+.acc .bd{padding:0 0 34px 72px}
+.acc ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0}
+.acc li{background:var(--panel);border-radius:16px;padding:18px 20px}
+.acc li b{display:block;color:var(--navy);font-size:16px}
+.acc li span{display:block;margin-top:4px;color:var(--mut);font-size:15px}
+.acc .bd p{margin-top:18px;color:#33434f;max-width:70ch}
+@media(max-width:900px){.acc ul{grid-template-columns:1fr 1fr}.acc .bd{padding-left:0}}
+@media(max-width:560px){.acc ul{grid-template-columns:1fr}.acc summary{grid-template-columns:36px minmax(0,1fr) 40px;gap:10px}.acc summary i{width:40px;height:40px}}
+/* metodo */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;list-style:none;margin:0;padding:0;counter-reset:s;position:relative}
+.steps li{counter-increment:s;position:relative;padding:0 24px 0 0}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--deep);color:var(--yel);font:600 22px Outfit,sans-serif;position:relative;z-index:1;margin-bottom:22px}
+.steps li::after{content:"";position:absolute;left:56px;right:0;top:27px;height:2px;background:repeating-linear-gradient(90deg,var(--blue) 0 8px,transparent 8px 14px);opacity:.5}
+.steps li:last-child::after{display:none}
+.steps b{display:block;font:600 22px Outfit,sans-serif;color:var(--navy)}
+.steps p{margin-top:8px;color:var(--mut)}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr;gap:36px 0}.steps li::after{display:none}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.cm{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;margin-top:clamp(48px,6vw,80px)}
+.cm>div{border-radius:24px;padding:clamp(26px,3.5vw,44px)}
+.cm .a{background:var(--deep);color:#fff}
+.cm .a h3{color:#fff;font-size:clamp(24px,2.4vw,32px)}
+.cm .a>p{color:#c4d6e4;margin-top:12px;max-width:52ch}
+.req{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:26px 0}
+.req div{border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:18px}
+.req b{display:block;font:600 clamp(22px,2vw,28px)/1 Outfit,sans-serif;color:var(--yel);white-space:nowrap}
+.req span{display:block;margin-top:8px;font-size:14px;color:#c4d6e4}
+.cm ul{margin:0;padding:0;list-style:none}
+.cm .a li{padding:8px 0 8px 30px;position:relative;color:#e3edf4}
+.cm .a li::before{content:"";position:absolute;left:0;top:14px;width:14px;height:8px;border-left:2px solid var(--yel);border-bottom:2px solid var(--yel);transform:rotate(-45deg)}
+.cm .b{background:#fff;border:1px solid var(--line)}
+.cm .b h3{font-size:clamp(22px,2vw,28px)}
+.cm .b p{margin-top:12px;color:var(--mut)}
+.cm .b p+h3{margin-top:28px}
+@media(max-width:860px){.cm{grid-template-columns:1fr}.req{grid-template-columns:1fr 1fr 1fr}}
+@media(max-width:480px){.req{grid-template-columns:1fr}}
+/* caso studio */
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,5vw,80px);align-items:center}
+.case figure{margin:0;border-radius:24px;overflow:hidden;aspect-ratio:4/3;background:#9aa6ad;position:relative}
+.case figure img{width:100%;height:100%;object-fit:cover}
+.case .big{position:absolute;left:20px;bottom:20px;background:var(--yel);color:var(--deep);border-radius:20px;padding:18px 22px;font:600 clamp(44px,5vw,64px)/1 Outfit,sans-serif;letter-spacing:-.03em}
+.case .big small{display:block;font:600 14px/1.3 Inter,sans-serif;letter-spacing:0;margin-top:6px}
+.idx{margin-top:28px;display:grid;gap:14px}
+.idx div{display:grid;grid-template-columns:120px minmax(0,1fr) 48px;gap:14px;align-items:center}
+.idx span{font-size:15px;color:var(--mut)}
+.idx i{display:block;height:16px;border-radius:999px;background:var(--blue);transform-origin:left;transform:scaleX(var(--v))}
+.idx div:first-child i{background:#9fb6c8}
+.idx em{font:600 20px Outfit,sans-serif;font-style:normal;color:var(--navy)}
+.case h3{font-size:clamp(22px,2vw,26px);margin-top:28px}
+.case .prose{margin-top:12px}
+@media(prefers-reduced-motion:no-preference){html.js .idx i{transition:transform 1.2s var(--ease) .3s}html.js .rv:not(.in) .idx i{transform:scaleX(0)}}
+@media(max-width:900px){.case{grid-template-columns:1fr}}
+/* depositi */
+.dep{margin-top:clamp(48px,6vw,80px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,4vw,64px);align-items:center;padding-top:clamp(40px,5vw,64px);border-top:1px solid rgba(255,255,255,.14)}
+.dep h3{font-size:clamp(24px,2.4vw,32px)}
+.dep>div>p{color:#c4d6e4;margin-top:12px}
+.areas{display:grid;gap:16px}
+.areas div{display:grid;grid-template-columns:90px minmax(0,1fr) 130px;gap:16px;align-items:center}
+.areas b{color:#fff;font-weight:600}
+.areas i{display:block;height:12px;border-radius:999px;background:linear-gradient(90deg,var(--yel),#ffd85a);transform-origin:left;transform:scaleX(var(--v))}
+.areas em{font-style:normal;color:#c4d6e4;font-size:15px;text-align:right}
+@media(prefers-reduced-motion:no-preference){html.js .areas i{transition:transform 1.2s var(--ease) .2s}html.js .rv:not(.in) .areas i{transform:scaleX(0)}}
+@media(max-width:900px){.dep{grid-template-columns:1fr}}
+@media(max-width:480px){.areas div{grid-template-columns:72px minmax(0,1fr) 96px;gap:10px}.areas em{font-size:13.5px}}
+/* partner */
+.pg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column}
+.pc .lg{height:96px;display:flex;align-items:center;margin-bottom:20px}
+.pc .lg img{max-height:84px;width:auto}
+.pc .tg{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--blue2)}
+.pc h3{font-size:21px;margin-top:6px}
+.pc p{margin-top:8px;color:var(--mut);font-size:15.5px}
+@media(max-width:860px){.pg{grid-template-columns:1fr}}
+/* FAQ */
+.faqw{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(36px,5vw,80px);align-items:start}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;font:600 clamp(18px,1.6vw,21px)/1.3 Outfit,sans-serif;color:var(--navy)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--panel);color:var(--blue2);font:500 22px/1 Inter,sans-serif;transition:transform .3s var(--ease),background .3s}
+.faq details[open] summary::after{transform:rotate(45deg);background:var(--yel);color:var(--deep)}
+.faq details p{padding:0 56px 24px 0;color:#33434f}
+@media(max-width:900px){.faqw{grid-template-columns:1fr}}
 /* movimento: solo se l'utente non ha chiesto di ridurlo */
 @media(prefers-reduced-motion:no-preference){
  html.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--d,0)*90ms)}
@@ -323,7 +436,7 @@ html.ckmo{overflow:hidden}
       <ul class="nv">
         <li><a href="#chi-siamo">Chi siamo</a></li>
         <li><a href="#servizi">Servizi</a></li>
-        <li><a href="#settori">Settori</a></li>
+        <li><a href="#metodo">Metodo</a></li>
         <li><a href="#sedi">Sedi</a></li>
         <li><a href="#logisticlab">LogisticLab</a></li>
         <li><a href="#lavora-con-noi">Lavora con noi</a></li>
@@ -338,10 +451,12 @@ html.ckmo{overflow:hidden}
     <ul>
       <li><a href="#chi-siamo">Chi siamo</a></li>
       <li><a href="#servizi">Servizi</a></li>
+      <li><a href="#metodo">Metodo</a></li>
       <li><a href="#settori">Settori</a></li>
       <li><a href="#sedi">Sedi</a></li>
       <li><a href="#logisticlab">LogisticLab</a></li>
       <li><a href="#lavora-con-noi">Lavora con noi</a></li>
+      <li><a href="#faq">Domande frequenti</a></li>
       <li><a href="#contatti">Contatti</a></li>
     </ul>
   </nav>
@@ -395,6 +510,24 @@ html.ckmo{overflow:hidden}
   </div>
 </section>
 
+<section class="sec vals" id="valori" aria-labelledby="h-val">
+  <div class="wrap">
+    <div class="shd">
+      <div class="rv"><span class="eyebrow">Mission e valori</span><h2 class="h2" id="h-val">Crediamo nei benefici <em>dell'outsourcing</em></h2></div>
+      <p class="intro rv" style="--d:1">Per questo strutturiamo i nostri servizi intorno alla piena soddisfazione del cliente, in trasparenza verso il mercato e verso i nostri partner.</p>
+    </div>
+    <div class="mv">
+      <div class="rv"><span>Mission</span><p>Mettere competenze tecniche, affidabilità e garanzia di efficienza al servizio dei processi logistici dei nostri clienti.</p></div>
+      <div class="rv" style="--d:1"><span>Vision</span><p>Magazzini che migliorano ogni giorno, perché ascoltiamo le esigenze dei clienti, anche quelle non dette, e le trasformiamo in processi misurabili.</p></div>
+    </div>
+    <ol class="pr">
+      <li class="rv"><b>Il cliente al centro</b><p>Procedure pensate per ottimizzare il servizio e prevenire le inefficienze. Accordi chiari, termini rispettati, reclami risolti in modo tempestivo.</p></li>
+      <li class="rv" style="--d:1"><b>Rispetto delle regole</b><p>Legislazione vigente e norma UNI EN ISO 9001:2015, con la formazione richiesta dalla legge e da ogni commessa.</p></li>
+      <li class="rv" style="--d:2"><b>Leadership e comunicazione</b><p>Informazione e formazione di tutti i lavoratori, e un dialogo aperto con clienti, fornitori e parti interessate.</p></li>
+      <li class="rv" style="--d:3"><b>Miglioramento continuo</b><p>Valutazione sistematica di rischi e opportunità, monitoraggio dei processi e riesame periodico.</p></li>
+    </ol>
+  </div>
+</section>
 <section class="sec svcs lt" id="servizi" aria-labelledby="h-svc">
   <div class="wrap">
     <div class="shd">
@@ -402,15 +535,74 @@ html.ckmo{overflow:hidden}
       <p class="intro rv" style="--d:1">Potete affidarci tutto il magazzino o una parte del lavoro. In entrambi i casi misuriamo il servizio con gli stessi indicatori.</p>
     </div>
     <div class="bento">
-      <a class="sv rv" style="--d:0" href="#contatti"><img src="/img/foto/corsia-768.webp" srcset="/img/foto/corsia-480.webp 480w, /img/foto/corsia-768.webp 768w, /img/foto/corsia-1024.webp 1024w" sizes="(max-width: 620px) calc(100vw - 40px), (max-width: 980px) 50vw, 610px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 55%"><span class="no">01</span><h3>Logistica e deposito merci</h3><p>Ricevimento, stoccaggio e gestione delle scorte nei nostri depositi, con superfici dedicate a Mantova, Verona, Arezzo e Firenze.</p><span class="go">Chiedi informazioni <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="sv rv" style="--d:1" href="#contatti"><img src="/img/foto/coordinamento-768.webp" srcset="/img/foto/coordinamento-480.webp 480w, /img/foto/coordinamento-768.webp 768w, /img/foto/coordinamento-1024.webp 1024w" sizes="(max-width: 620px) calc(100vw - 40px), (max-width: 980px) 50vw, 610px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:45% 35%"><span class="no">02</span><h3>Logistica in outsourcing</h3><p>Gestiamo il vostro magazzino con persone nostre, processi condivisi e KPI concordati con voi.</p><span class="go">Chiedi informazioni <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="sv rv" style="--d:2" href="#contatti"><img src="/img/foto/layout-768.webp" srcset="/img/foto/layout-480.webp 480w, /img/foto/layout-768.webp 768w" sizes="(max-width: 620px) calc(100vw - 40px), (max-width: 980px) 50vw, 400px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 45%"><span class="no">03</span><h3>Consulenza logistica</h3><p>Analisi dei flussi, layout e organizzazione del magazzino per aumentarne la redditività.</p><span class="go">Chiedi informazioni <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="sv rv" style="--d:0" href="#contatti"><img src="/img/foto/pianificazione-768.webp" srcset="/img/foto/pianificazione-480.webp 480w, /img/foto/pianificazione-768.webp 768w" sizes="(max-width: 620px) calc(100vw - 40px), (max-width: 980px) 50vw, 400px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 40%"><span class="no">04</span><h3>Software AI per la logistica</h3><p>Pianifica persone e attività leggendo i dati di ERP, WMS, gestionale HR ed e-commerce, senza sostituire i vostri sistemi.</p><span class="go">Chiedi informazioni <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="sv rv" style="--d:1" href="#contatti"><img src="/img/foto/imballo-768.webp" srcset="/img/foto/imballo-480.webp 480w, /img/foto/imballo-768.webp 768w" sizes="(max-width: 620px) calc(100vw - 40px), (max-width: 980px) 50vw, 400px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 40%"><span class="no">05</span><h3>Logistica per e-commerce</h3><p>Stoccaggio, picking, imballo e spedizione degli ordini del vostro shop, anche con confezioni personalizzate.</p><span class="go">Chiedi informazioni <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="sv rv" style="--d:0" href="#svc-1"><img src="/img/foto/corsia-768.webp" srcset="/img/foto/corsia-480.webp 480w, /img/foto/corsia-768.webp 768w, /img/foto/corsia-1024.webp 1024w" sizes="(max-width: 620px) calc(100vw - 40px), (max-width: 980px) 50vw, 610px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 55%"><span class="no">01</span><h3>Logistica e deposito merci</h3><p>Ricevimento, stoccaggio e gestione delle scorte nei nostri depositi, con superfici dedicate a Mantova, Verona, Arezzo e Firenze.</p><span class="go">Cosa comprende <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="sv rv" style="--d:1" href="#svc-2"><img src="/img/foto/coordinamento-768.webp" srcset="/img/foto/coordinamento-480.webp 480w, /img/foto/coordinamento-768.webp 768w, /img/foto/coordinamento-1024.webp 1024w" sizes="(max-width: 620px) calc(100vw - 40px), (max-width: 980px) 50vw, 610px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:45% 35%"><span class="no">02</span><h3>Logistica in outsourcing</h3><p>Gestiamo il vostro magazzino con persone nostre, processi condivisi e KPI concordati con voi.</p><span class="go">Cosa comprende <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="sv rv" style="--d:2" href="#svc-3"><img src="/img/foto/layout-768.webp" srcset="/img/foto/layout-480.webp 480w, /img/foto/layout-768.webp 768w" sizes="(max-width: 620px) calc(100vw - 40px), (max-width: 980px) 50vw, 400px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 45%"><span class="no">03</span><h3>Consulenza logistica</h3><p>Analisi dei flussi, layout e organizzazione del magazzino per aumentarne la redditività.</p><span class="go">Cosa comprende <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="sv rv" style="--d:0" href="#svc-4"><img src="/img/foto/pianificazione-768.webp" srcset="/img/foto/pianificazione-480.webp 480w, /img/foto/pianificazione-768.webp 768w" sizes="(max-width: 620px) calc(100vw - 40px), (max-width: 980px) 50vw, 400px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 40%"><span class="no">04</span><h3>Software AI per la logistica</h3><p>Pianifica persone e attività leggendo i dati di ERP, WMS, gestionale HR ed e-commerce, senza sostituire i vostri sistemi.</p><span class="go">Cosa comprende <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="sv rv" style="--d:1" href="#svc-5"><img src="/img/foto/imballo-768.webp" srcset="/img/foto/imballo-480.webp 480w, /img/foto/imballo-768.webp 768w" sizes="(max-width: 620px) calc(100vw - 40px), (max-width: 980px) 50vw, 400px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 40%"><span class="no">05</span><h3>Logistica per e-commerce</h3><p>Stoccaggio, picking, imballo e spedizione degli ordini del vostro shop, anche con confezioni personalizzate.</p><span class="go">Cosa comprende <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
   </div>
 </section>
 
+<section class="sec" id="cosa-facciamo" aria-labelledby="h-det">
+  <div class="wrap">
+    <div class="shd">
+      <div class="rv"><span class="eyebrow">Nel dettaglio</span><h2 class="h2" id="h-det">Cosa comprende <em>ogni servizio</em></h2></div>
+      <p class="intro rv" style="--d:1">Aprite un servizio per vedere le attività che possiamo prendere in carico.</p>
+    </div>
+    <div class="acc rv">
+      <details id="svc-1" open><summary><span class="n">01</span><span><b>Logistica e deposito merci</b><small>Spazi, persone e controllo di ogni pallet, nei nostri depositi.</small></span><i aria-hidden="true"></i></summary><div class="bd"><ul><li><b>Ricevimento e controllo</b><span>Scarichiamo, controlliamo e registriamo ogni pallet in ingresso.</span></li><li><b>Stoccaggio e ubicazione</b><span>Le ubicazioni seguono la rotazione degli articoli.</span></li><li><b>Gestione delle scorte</b><span>Giacenze allineate al vostro WMS, con inventari e report periodici.</span></li><li><b>Picking e preparazione ordini</b><span>Preleviamo, controlliamo e imballiamo gli ordini.</span></li><li><b>Facchinaggio</b><span>Carico, scarico e movimentazione con personale formato.</span></li><li><b>Carico e trasporto</b><span>Carichiamo i mezzi e, se vi serve, seguiamo anche il trasporto.</span></li></ul><p>Superfici dedicate a Mantova, Verona, Arezzo e Firenze. Lavoriamo con il vostro WMS e con i flussi che avete già.</p></div></details>
+      <details id="svc-2"><summary><span class="n">02</span><span><b>Logistica in outsourcing</b><small>Il vostro magazzino gestito da noi, nei vostri spazi o nei nostri depositi.</small></span><i aria-hidden="true"></i></summary><div class="bd"><ul><li><b>Gestione completa</b><span>Ricevimento, stoccaggio, picking, preparazione ordini e spedizione.</span></li><li><b>Facchinaggio</b><span>Carico, scarico e movimentazione con personale formato.</span></li><li><b>Organico flessibile</b><span>Più persone nei picchi stagionali e nelle promozioni, senza assumere.</span></li><li><b>KPI e report</b><span>Indicatori concordati e report periodici: sapete quanto costa ogni attività.</span></li><li><b>Subentro graduale</b><span>Un piano di avvio condiviso, senza fermare il magazzino.</span></li><li><b>Un solo referente</b><span>Magazzino, facchinaggio e trasporti con un unico interlocutore.</span></li></ul><p>Siamo specializzati nella logistica di produzione, nella logistica alimentare e nella fashion supply chain.</p></div></details>
+      <details id="svc-3"><summary><span class="n">03</span><span><b>Consulenza logistica</b><small>Un magazzino più efficiente e più redditizio, dal magazzino che avete a quello che vi serve.</small></span><i aria-hidden="true"></i></summary><div class="bd"><ul><li><b>Analisi dei flussi</b><span>Volumi, percorsi e tempi: dove si perde efficienza e quanto costa.</span></li><li><b>Layout e ubicazioni</b><span>Disposizione delle aree e delle scaffalature, ubicazioni per rotazione.</span></li><li><b>Segmentazione ABC-FMR</b><span>Articoli classificati per valore e frequenza di movimentazione.</span></li><li><b>KPI e controllo</b><span>Gli indicatori giusti per misurare il servizio, con report periodici.</span></li><li><b>Valutazione dell’outsourcing</b><span>Vi diciamo se e quanto conviene esternalizzare il magazzino.</span></li><li><b>Progettazione logistica</b><span>Assistenza nella progettazione di nuovi magazzini e processi.</span></li></ul><p>Potete applicare il progetto con il vostro personale, oppure affidarci la gestione in outsourcing.</p></div></details>
+      <details id="svc-4"><summary><span class="n">04</span><span><b>Software AI per la logistica</b><small>Un livello di pianificazione sopra i gestionali che avete già.</small></span><i aria-hidden="true"></i></summary><div class="bd"><ul><li><b>Dati dal WMS</b><span>Il lavoro di magazzino da pianificare.</span></li><li><b>Dati dall’ERP</b><span>Le informazioni del gestionale aziendale.</span></li><li><b>Dati dal gestionale HR</b><span>Le persone disponibili.</span></li><li><b>Dati dall’e-commerce</b><span>Gli ordini online, se ne avete.</span></li><li><b>Pianificazione</b><span>Il software incrocia i dati e propone il piano.</span></li><li><b>Piano di persone e attività</b><span>Chi fa cosa, e quando.</span></li></ul><p>Non sostituisce ERP, WMS e gestionale HR: ne acquisisce i dati. Nessuna migrazione, i vostri sistemi restano quelli di oggi.</p></div></details>
+      <details id="svc-5"><summary><span class="n">05</span><span><b>Logistica per e-commerce</b><small>Dallo stoccaggio al pacco pronto per il corriere, collegati al vostro shop.</small></span><i aria-hidden="true"></i></summary><div class="bd"><ul><li><b>Collegamento allo shop</b><span>Gli ordini arrivano in automatico dalla piattaforma e-commerce.</span></li><li><b>Stoccaggio</b><span>Riceviamo e ubichiamo la merce, giacenze sempre aggiornate.</span></li><li><b>Picking e imballo</b><span>Prepariamo e controlliamo ogni ordine.</span></li><li><b>Confezioni personalizzate</b><span>Pacchi che vi somigliano, con il vostro marchio.</span></li><li><b>Spedizione</b><span>Il pacco pronto per il corriere.</span></li><li><b>Resi</b><span>Gestione dei resi e rimessa a stock.</span></li></ul><p>Voi pensate a vendere, al resto pensiamo noi.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="metodo" aria-labelledby="h-met" style="background:var(--panel)">
+  <div class="wrap">
+    <div class="shd">
+      <div class="rv"><span class="eyebrow">Come lavoriamo</span><h2 class="h2" id="h-met">Dalla prima analisi <em>al servizio misurato</em></h2></div>
+      <p class="intro rv" style="--d:1">Lo stesso metodo per ogni servizio: capire il vostro magazzino, progettare, partire e misurare.</p>
+    </div>
+    <ol class="steps">
+      <li class="rv"><b>Analisi</b><p>Raccogliamo volumi, flussi e costi attuali del vostro magazzino.</p></li>
+      <li class="rv" style="--d:1"><b>Progetto</b><p>Disegniamo organizzazione, organico e KPI.</p></li>
+      <li class="rv" style="--d:2"><b>Avvio</b><p>Partiamo con un piano di subentro condiviso, senza fermare il magazzino.</p></li>
+      <li class="rv" style="--d:3"><b>Misura</b><p>Report periodici sugli indicatori concordati.</p></li>
+    </ol>
+    <div class="cm">
+      <div class="a rv">
+        <span class="eyebrow" style="color:#9fcbec">Il modello di commessa</span>
+        <h3>Pensato per i magazzini che vogliono crescere</h3>
+        <p>Prendiamo in gestione il magazzino con persone, mezzi e processi nostri, e misuriamo il servizio con oltre 30 KPI di magazzino.</p>
+        <div class="req"><div><b>500.000 €</b><span>valore minimo annuo della commessa</span></div><div><b>2 anni</b><span>durata minima del contratto</span></div><div><b>WMS</b><span>un sistema di gestione del magazzino attivo</span></div></div>
+        <ul><li>Un servizio misurato su oltre 30 KPI, con report periodici</li><li>Persone formate su sicurezza, mezzi e procedure</li><li>Un solo referente per magazzino, facchinaggio e trasporti</li></ul>
+      </div>
+      <div class="b rv" style="--d:1">
+        <h3>Anche per i progetti più piccoli</h3>
+        <p>Se il vostro magazzino non raggiunge la soglia del modello di commessa, la consulenza logistica è il punto di partenza: progettiamo con voi e applicate il progetto con il vostro personale.</p>
+        <h3>E se poi volete esternalizzare</h3>
+        <p>Lo stesso progetto può diventare una commessa di logistica in outsourcing, gestita da noi.</p>
+        <div class="ctas"><a class="btn" href="#contatti">Parliamone <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="caso-studio" aria-labelledby="h-case">
+  <div class="wrap case">
+    <figure class="rv"><img src="/img/foto/layout-1024.webp" srcset="/img/foto/layout-480.webp 480w, /img/foto/layout-768.webp 768w, /img/foto/layout-1024.webp 1024w" sizes="(max-width: 900px) calc(100vw - 40px), 600px" width="1536" height="1024" alt="Due consulenti studiano la planimetria di un magazzino, con i flussi delle merci disegnati a colori" loading="lazy" decoding="async"><div class="big" aria-hidden="true">+33%<small>di efficienza in 12 mesi</small></div></figure>
+    <div class="rv" style="--d:1">
+      <span class="eyebrow">Caso studio</span>
+      <h2 class="h2" id="h-case">+33% di efficienza operativa <em>in 12 mesi</em></h2>
+      <div class="prose"><p>Un'azienda produttiva con un magazzino di materie prime elettriche, elettroniche e meccaniche: molte referenze, con frequenze di prelievo molto diverse tra loro.</p>
+      <p>Abbiamo razionalizzato il magazzino con la segmentazione ABC-FMR: ogni articolo è classificato per valore (A, B, C) e per frequenza di movimentazione (fast, medium, rare). Incrociando le due classi si decide dove ubicare ogni articolo e come organizzare i percorsi di prelievo.</p></div>
+      <div class="idx" role="img" aria-label="Indice di efficienza operativa: 100 all'avvio, 133 dopo 12 mesi"><div><span>Avvio</span><i style="--v:.752"></i><em>100</em></div><div><span>Dopo 12 mesi</span><i style="--v:1"></i><em>133</em></div></div>
+    </div>
+  </div>
+</section>
 <section class="sec nb lt" id="numeri" aria-labelledby="h-num">
   <img src="/img/foto/corsia-1024.webp" srcset="/img/foto/corsia-768.webp 768w, /img/foto/corsia-1024.webp 1024w, /img/foto/corsia-1536.webp 1536w" sizes="100vw" width="1536" height="1024" alt="" loading="lazy" decoding="async">
   <div class="wrap">
@@ -459,8 +651,32 @@ html.ckmo{overflow:hidden}
       </div>
     </div>
   </div>
+  <div class="wrap">
+    <div class="dep rv">
+      <div><h3>Superfici dedicate nei nostri depositi</h3><p>Spazi per il deposito e la logistica delle merci dei nostri clienti, collegati alla sede di Prato e alle altre sedi del gruppo.</p></div>
+      <div class="areas" role="list">
+        <div role="listitem"><b>Mantova</b><i style="--v:1" aria-hidden="true"></i><em>14.500 m²</em></div>
+        <div role="listitem"><b>Verona</b><i style="--v:.621" aria-hidden="true"></i><em>6.000 + 3.000 m²</em></div>
+        <div role="listitem"><b>Arezzo</b><i style="--v:.138" aria-hidden="true"></i><em>2.000 m²</em></div>
+        <div role="listitem"><b>Firenze</b><i style="--v:.103" aria-hidden="true"></i><em>1.500 m²</em></div>
+      </div>
+    </div>
+  </div>
 </section>
 
+<section class="sec" id="partner" aria-labelledby="h-par" style="background:var(--panel)">
+  <div class="wrap">
+    <div class="shd">
+      <div class="rv"><span class="eyebrow">Partner</span><h2 class="h2" id="h-par">La rete che garantisce <em>persone e continuità</em></h2></div>
+      <p class="intro rv" style="--d:1">Affidiamo alle cooperative partner le attività di facchinaggio e logistica delle nostre commesse, con gli stessi standard di qualità e sicurezza.</p>
+    </div>
+    <div class="pg">
+      <div class="pc rv"><div class="lg"><img src="/img/loghi/spazio.webp" width="240" height="119" alt="Spazio Società Cooperativa" loading="lazy" decoding="async"></div><span class="tg">Cooperativa</span><h3>Spazio Società Cooperativa</h3><p>Cooperativa di Prato specializzata nel facchinaggio, nel carico e scarico delle merci e nel trasporto di carichi.</p></div>
+      <div class="pc rv" style="--d:1"><div class="lg"><img src="/img/loghi/skills.webp" width="198" height="120" alt="Skills Società Cooperativa" loading="lazy" decoding="async"></div><span class="tg">Cooperativa</span><h3>Skills Società Cooperativa</h3><p>Cooperativa partner di Logi83.</p></div>
+      <div class="pc rv" style="--d:2"><div class="lg"><img src="/img/loghi/strategia.webp" width="180" height="120" alt="Strategia Futura" loading="lazy" decoding="async"></div><span class="tg">Partner</span><h3>Strategia Futura</h3><p>Partner di Logi83.</p></div>
+    </div>
+  </div>
+</section>
 <section class="sec" id="logisticlab" aria-labelledby="h-lab">
   <div class="wrap lab">
     <figure class="labph rv"><img src="/img/foto/formazione-1024.webp" srcset="/img/foto/formazione-480.webp 480w, /img/foto/formazione-768.webp 768w, /img/foto/formazione-1024.webp 1024w" sizes="(max-width: 900px) calc(100vw - 40px), 560px" width="1536" height="1024" alt="Un'addetta mostra a due colleghi come leggere con lo scanner il codice a barre di un collo, al banco del magazzino" loading="lazy" decoding="async" style="object-position:50% 35%">
@@ -492,6 +708,13 @@ html.ckmo{overflow:hidden}
   </div>
 </section>
 
+<section class="sec" id="faq" aria-labelledby="h-faq">
+  <div class="wrap faqw">
+    <div class="rv"><span class="eyebrow">Domande frequenti</span><h2 class="h2" id="h-faq">Le risposte <em>prima di chiamarci</em></h2>
+    <p class="intro">Non trovate quello che cercate? Scriveteci o chiamate il +39 0574 19 40340.</p></div>
+    <div class="faq"><details class="rv"><summary>Qual è la dimensione minima di una commessa?</summary><p>Il nostro modello di commessa parte da 500.000 € l’anno, con una durata di almeno 2 anni e un WMS attivo. Per progetti più piccoli proponiamo la consulenza logistica.</p></details><details class="rv"><summary>Cosa vuol dire che il servizio è misurato su oltre 30 KPI?</summary><p>Ogni commessa ha indicatori di magazzino concordati con voi, ad esempio produttività, precisione degli ordini e tempi di evasione, con report periodici.</p></details><details class="rv"><summary>Dovremo cambiare i nostri sistemi?</summary><p>No. Lavoriamo con il vostro WMS e con i flussi che avete già, e il nostro software di pianificazione ne acquisisce i dati senza sostituirli.</p></details><details class="rv"><summary>In quali città avete magazzini?</summary><p>Abbiamo superfici dedicate a Mantova, Verona, Arezzo e Firenze, e 15 sedi in tutto tra Toscana, Liguria, Emilia-Romagna, Lombardia, Veneto e Marche.</p></details><details class="rv"><summary>Gestite anche il trasporto?</summary><p>Sì: oltre al magazzino seguiamo trasporti e facchinaggio, con un solo referente.</p></details><details class="rv"><summary>Dopo la consulenza dobbiamo affidarvi il magazzino?</summary><p>No. Potete applicare il progetto con il vostro personale, oppure affidarci la gestione in outsourcing.</p></details><details class="rv"><summary>Gestite anche i resi dell’e-commerce?</summary><p>Sì, se vi serve: gestiamo i resi e la rimessa a stock della merce.</p></details><details class="rv"><summary>Per lavorare con voi serve esperienza?</summary><p>Per alcune mansioni no. Il patentino del carrello elevatore serve solo per il ruolo di carrellista.</p></details></div>
+  </div>
+</section>
 <section class="sec" id="contatti" aria-labelledby="h-ct" style="background:var(--panel)">
   <div class="wrap ct">
     <div class="rv">
@@ -531,7 +754,7 @@ html.ckmo{overflow:hidden}
       </div>
       <div>
         <h3>Sezioni</h3>
-        <ul><li><a href="#chi-siamo">Chi siamo</a></li><li><a href="#servizi">Servizi</a></li><li><a href="#sedi">Sedi</a></li><li><a href="#logisticlab">LogisticLab</a></li><li><a href="#lavora-con-noi">Lavora con noi</a></li></ul>
+        <ul><li><a href="#chi-siamo">Chi siamo</a></li><li><a href="#valori">Mission e valori</a></li><li><a href="#servizi">Servizi</a></li><li><a href="#metodo">Come lavoriamo</a></li><li><a href="#caso-studio">Caso studio</a></li><li><a href="#sedi">Sedi e depositi</a></li><li><a href="#partner">Partner</a></li><li><a href="#logisticlab">LogisticLab</a></li><li><a href="#lavora-con-noi">Lavora con noi</a></li><li><a href="#faq">Domande frequenti</a></li></ul>
       </div>
       <div>
         <h3>Contatti</h3>
