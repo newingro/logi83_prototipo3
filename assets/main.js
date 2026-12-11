@@ -21,13 +21,9 @@ matchMedia('(min-width:1100px)').addEventListener('change',e=>{if(e.matches)setM
 const links=$$('.nv a');
 if('IntersectionObserver' in window){
  const so=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
- links.forEach(a=>{const s=$(a.getAttribute('href'));if(s)so.observe(s)})}
+ links.forEach(a=>{const h=a.getAttribute('href');const s=h[0]==='#'&&$(h);if(s)so.observe(s)})}
 
-/* comparsa leggera delle sezioni (il CSS la applica solo senza prefers-reduced-motion) */
-const rv=$$('.rv');
-if(RM||!('IntersectionObserver' in window))rv.forEach(el=>el.classList.add('in'));
-else{const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
- rv.forEach(el=>io.observe(el))}
+/* la comparsa delle sezioni è solo CSS (animation-timeline: view()), senza script */
 
 /* contatori dei numeri */
 if(!RM&&'IntersectionObserver' in window){
@@ -41,7 +37,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#svc-"]
 openSvc(location.hash);
 
 /* modulo di contatto: convalida e conferma, nessun invio */
-const f=$('#form'),ok=$('#ok');
+const f=$('#form'),ok=$('#ok');if(!f)return;
 const rules={
  nome:v=>v.trim().length>=2||'Indicate nome e cognome.',
  email:v=>!v.trim()?'Indicate l’email.':(/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())||'L’email non sembra corretta, ad esempio nome@azienda.it.'),
@@ -52,7 +48,7 @@ function check(el){let msg='';
  else{const r=rules[el.name](el.value);msg=r===true?'':r}
  $('#'+el.getAttribute('aria-describedby')).textContent=msg;
  el.setAttribute('aria-invalid',msg?'true':'false');return !msg}
-const fields=[...f.elements].filter(el=>el.name);
+const fields=[...f.elements].filter(el=>el.name&&el.type!=='hidden');
 fields.forEach(el=>el.addEventListener(el.type==='checkbox'?'change':'blur',()=>{if(el.type==='checkbox'||el.value||el.hasAttribute('aria-invalid'))check(el)}));
 fields.forEach(el=>el.addEventListener('input',()=>{if(el.getAttribute('aria-invalid')==='true')check(el)}));
 f.addEventListener('submit',e=>{e.preventDefault();ok.classList.remove('on');ok.textContent='';
