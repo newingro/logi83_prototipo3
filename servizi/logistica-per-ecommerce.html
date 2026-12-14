@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Logistica per e-commerce · Logi83</title>
-<meta name="description" content="Logistica per e-commerce: stoccaggio, picking, imballo, confezioni personalizzate, spedizione e resi degli ordini del vostro shop.">
+<meta name="description" content="Dallo stoccaggio al pacco pronto per il corriere, collegati al tuo shop. Tu pensi a vendere.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#071f31">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
@@ -12,7 +12,7 @@
 <meta property="og:locale" content="it_IT">
 <meta property="og:site_name" content="Logi83">
 <meta property="og:title" content="Logistica per e-commerce · Logi83">
-<meta property="og:description" content="Logistica per e-commerce: stoccaggio, picking, imballo, confezioni personalizzate, spedizione e resi degli ordini del vostro shop.">
+<meta property="og:description" content="Dallo stoccaggio al pacco pronto per il corriere, collegati al tuo shop. Tu pensi a vendere.">
 <meta property="og:url" content="https://logi83-prototipo3.vercel.app/servizi/logistica-per-ecommerce">
 <meta property="og:image" content="https://logi83-prototipo3.vercel.app/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -459,97 +459,218 @@ html.ckmo{overflow:hidden}
 @media(max-width:980px){.more{grid-template-columns:1fr 1fr}.more .sv:first-child{grid-column:auto}}
 @media(max-width:560px){.more{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.sw .mv{display:none}}
+
+/* contenuti Monero */
+.lead2{font-size:clamp(17px,1.4vw,19px);color:#33434f;margin-top:18px;max-width:62ch}
+.lt .lead2{color:#c4d6e4}
+.note{margin-top:18px;font-size:14px;line-height:1.5;color:var(--mut);max-width:80ch}
+.lt .note,.note.lt{color:#a8bccb}
+.certband{padding:40px 0;border-bottom:1px solid var(--line)}
+.certband .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px}
+.certband b{display:block;font:600 20px/1.2 Outfit,sans-serif;color:var(--navy)}
+.certband span{display:block;margin-top:4px;color:var(--mut);font-size:15px;max-width:44ch}
+.logos{display:flex;align-items:center;gap:36px;flex-wrap:wrap}
+.logos img{height:64px;width:auto}
+.certsec{text-align:center}
+.certsec .logos{justify-content:center;margin-top:30px}
+.certsec .h2{margin-inline:auto}
+.certsec .intro{margin-inline:auto}
+.pr.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pr.c3 b{font-size:22px}
+@media(max-width:760px){.pr.c3{grid-template-columns:1fr}}
+.svx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.svx article{display:flex;flex-direction:column;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:22px;overflow:hidden}
+.svx figure{margin:0;aspect-ratio:3/2;overflow:hidden;background:#1b3447}
+.svx figure img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.svx article:hover figure img{transform:scale(1.05)}
+.svx .bd{padding:24px 26px 28px;display:flex;flex-direction:column;flex:1}
+.svx .k{font:600 13px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--yel)}
+.svx h3{color:#fff;font-size:clamp(24px,2.2vw,30px);margin-top:10px}
+.svx p{color:#c4d6e4;margin-top:10px}
+.svx ul{list-style:none;margin:18px 0 22px;padding:0}
+.svx li{position:relative;padding:6px 0 6px 26px;color:#e3edf4;font-size:15.5px;border-top:1px solid rgba(255,255,255,.1)}
+.svx li::before{content:"";position:absolute;left:2px;top:13px;width:12px;height:7px;border-left:2px solid var(--yel);border-bottom:2px solid var(--yel);transform:rotate(-45deg)}
+.svx .btn{margin-top:auto;align-self:flex-start}
+.svs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.svs a{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:18px;align-items:center;padding:16px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#fff;text-decoration:none;transition:background .3s}
+.svs a:hover{background:rgba(255,255,255,.12)}
+.svs img{width:120px;height:84px;object-fit:cover;border-radius:12px}
+.svs b{display:block;font:600 19px Outfit,sans-serif}
+.svs span{display:block;color:#c4d6e4;font-size:14.5px;margin-top:4px}
+.svs i{font-style:normal;color:var(--yel);font-size:22px}
+@media(max-width:980px){.svx{grid-template-columns:1fr}.svx article{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}.svx figure{aspect-ratio:auto;height:100%}}
+@media(max-width:700px){.svx article{display:flex}.svx figure{aspect-ratio:3/2}.svs{grid-template-columns:1fr}.svs a{grid-template-columns:84px minmax(0,1fr) auto}.svs img{width:84px;height:64px}}
+.sect.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.sect.c4 li:not(:nth-child(3n+1)){padding-left:0;border-left:0}
+.sect.c4 li{padding:30px 22px 32px 0}
+.sect.c4 li:not(:nth-child(4n+1)){padding-left:22px;border-left:1px solid var(--line)}
+.sect.c4 b{font-size:21px}
+.sect li span{font-size:15px}
+@media(max-width:980px){.sect.c4{grid-template-columns:1fr 1fr}.sect.c4 li,.sect.c4 li:not(:nth-child(4n+1)){padding:26px 18px 28px 0;border-left:0}.sect.c4 li:nth-child(2n){padding-left:18px;border-left:1px solid var(--line)}}
+@media(max-width:520px){.sect.c4{grid-template-columns:1fr}.sect.c4 li,.sect.c4 li:nth-child(2n){padding:22px 0;border-left:0}}
+.nums.n6{grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.nums.n6 div,.nums.n6 div+div{padding:26px 24px 30px 0;border-left:0;border-top:1px solid rgba(255,255,255,.2)}
+.nums.n6 dd{font-size:clamp(46px,5.6vw,80px)}
+.nums.n6 dd small{font-size:.42em;top:.25em}
+.nums dt b{display:block;color:#fff;font-weight:600;font-size:17px}
+.nums dt span{display:block;color:#c4d6e4;font-size:15px}
+@media(max-width:760px){.nums.n6{grid-template-columns:1fr 1fr}.nums.n6 div:nth-child(3){padding-left:0}}
+.numstrip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;margin-top:clamp(40px,6vh,64px);border-top:1px solid rgba(255,255,255,.18)}
+.numstrip div{padding:20px 14px 24px 0}
+.numstrip div+div{padding-left:18px;border-left:1px solid rgba(255,255,255,.18)}
+.numstrip b{display:block;font:600 clamp(24px,2.2vw,32px)/1 Outfit,sans-serif;color:#fff}
+.numstrip span{display:block;margin-top:6px;color:#b6cad9;font-size:14px;line-height:1.35}
+@media(max-width:980px){.numstrip{grid-template-columns:repeat(3,minmax(0,1fr))}.numstrip div:nth-child(4){padding-left:0;border-left:0}.numstrip div:nth-child(n+4){border-top:1px solid rgba(255,255,255,.18)}}
+@media(max-width:560px){.numstrip{grid-template-columns:1fr 1fr}.numstrip div:nth-child(n){padding-left:0;border-left:0;border-top:1px solid rgba(255,255,255,.18)}.numstrip div:nth-child(2n){padding-left:16px;border-left:1px solid rgba(255,255,255,.18)}}
+.pos{background:var(--yel);color:var(--deep)}
+.pos .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.pos .eyebrow{color:var(--deep)}.pos .eyebrow::before{background:var(--deep)}
+.pos h2{font-size:clamp(34px,4.6vw,60px);color:var(--deep);letter-spacing:-.02em}
+.pos p{font-size:18px;color:#1d2f3d}.pos p+p{margin-top:14px}
+@media(max-width:860px){.pos .wrap{grid-template-columns:1fr}}
+.rete{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.rete div{border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:24px;background:rgba(255,255,255,.04)}
+.rete b{display:block;font:600 22px/1.2 Outfit,sans-serif;color:#fff}
+.rete b em{font-style:normal;color:var(--yel)}
+.rete p{margin-top:8px;color:#c4d6e4;font-size:15.5px}
+@media(max-width:860px){.rete{grid-template-columns:1fr}}
+.cbul{list-style:none;margin:26px 0 0;padding:0}
+.cbul li{position:relative;padding:8px 0 8px 32px;color:#33434f}
+.cbul li::before{content:"";position:absolute;left:2px;top:15px;width:14px;height:8px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
+.fld select{font:16px/1.4 Inter,sans-serif;color:var(--ink);background:var(--panel);border:1.5px solid #8a9aa6;border-radius:12px;padding:14px 16px;width:100%}
+.fld select:focus-visible{outline:3px solid var(--yel);outline-offset:1px;border-color:var(--blue2)}
+.vok{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3vw,40px);box-shadow:0 30px 80px rgba(10,58,92,.12)}
+.vok .okb{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#e8f5ee;color:#0d5a36;font-size:26px;font-weight:700;margin-bottom:16px}
+.vok h3{font-size:26px}.vok p{margin-top:10px;color:#33434f}
+[hidden]{display:none!important}
+/* problema e soluzione */
+.ps{border-top:1px solid var(--line)}
+.ps .row{display:grid;grid-template-columns:1fr 40px 1fr;gap:16px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.ps .hd2{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);padding:14px 0}
+.ps .a{color:#5b6b77}
+.ps .b{font:600 19px/1.3 Outfit,sans-serif;color:var(--navy)}
+.ps i{font-style:normal;color:var(--blue);font-size:22px;text-align:center}
+@media(max-width:620px){.ps .row{grid-template-columns:1fr;gap:4px}.ps i{text-align:left;transform:rotate(90deg);width:22px}.ps .hd2{display:none}}
+.steps.n5{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:1000px){.steps.n5{grid-template-columns:1fr 1fr 1fr;gap:36px 0}.steps.n5 li::after{display:none}}
+@media(max-width:620px){.steps.n5{grid-template-columns:1fr}}
+.steps.n3 li::after{display:block}
+@media(max-width:860px){.steps.n3 li::after{display:none}}
+.act.num li{position:relative}
+.act.num .n{font:600 14px Outfit,sans-serif;color:var(--blue2);display:block;margin-bottom:12px}
+.goods{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:26px 0 0;padding:0}
+.goods li{background:var(--deep);color:#fff;border-radius:999px;padding:8px 18px;font-weight:500}
+/* consulenza */
+.prob{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0}
+.prob li{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+.prob li::before{content:"";flex:none;width:28px;height:28px;border-radius:50%;background:#fdecea url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b3261e' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M8 8l8 8M16 8l-8 8'/%3E%3C/svg%3E") center/16px no-repeat}
+.prob span{font-weight:500;color:var(--navy)}
+@media(max-width:860px){.prob{grid-template-columns:1fr}}
+.offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border-radius:26px;overflow:hidden;background:var(--deep);color:#fff}
+.offer .l{padding:clamp(28px,4vw,52px)}
+.offer .r{padding:clamp(28px,4vw,52px);background:rgba(255,255,255,.05);border-left:1px solid rgba(255,255,255,.1)}
+.offer .k{font:600 13px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--yel)}
+.offer h3{color:#fff;font-size:clamp(30px,3.4vw,44px);margin-top:10px}
+.offer p{color:#c4d6e4;margin-top:12px}
+.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-top:24px}
+.price b{font:600 clamp(40px,4.6vw,60px)/1 Outfit,sans-serif;color:var(--yel);letter-spacing:-.02em}
+.price span{color:#e3edf4;font-weight:500}
+.offer .rule{margin-top:22px;padding:16px 18px;border-radius:14px;background:rgba(242,183,5,.12);border:1px solid rgba(242,183,5,.35);color:#f4e3a8;font-size:15px}
+.offer .btn{margin-top:26px}
+@media(max-width:860px){.offer{grid-template-columns:1fr}.offer .r{border-left:0;border-top:1px solid rgba(255,255,255,.1)}}
+.ab{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;margin-top:18px}
+.ab>div{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3vw,36px)}
+.ab h3{display:flex;align-items:center;gap:12px;font-size:24px}
+.ab h3 i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--deep);color:var(--yel);font:600 16px Outfit,sans-serif;font-style:normal}
+.ab h4{margin:22px 0 8px;font:600 13px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--blue2)}
+.ab ul{list-style:none;margin:0;padding:0}
+.ab li{position:relative;padding:7px 0 7px 26px;border-top:1px solid var(--line);color:#33434f;font-size:15.5px}
+.ab li::before{content:"";position:absolute;left:2px;top:15px;width:12px;height:7px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
+.ab .two{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+@media(max-width:980px){.ab{grid-template-columns:1fr}}
+@media(max-width:560px){.ab .two{grid-template-columns:1fr}}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.plan{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3vw,36px)}
+.plan.dk2{background:var(--deep);color:#fff;border-color:var(--deep)}
+.plan h3{font-size:clamp(24px,2.4vw,30px)}
+.plan.dk2 h3{color:#fff}
+.plan .sub2{margin-top:6px;color:var(--mut)}
+.plan.dk2 .sub2{color:#c4d6e4}
+.plan .price b{color:var(--blue2)}
+.plan.dk2 .price b{color:var(--yel)}
+.plan .price span{color:var(--mut)}
+.plan.dk2 .price span{color:#c4d6e4}
+.plan .tag2{display:inline-block;margin-top:16px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--blue2)}
+.plan.dk2 .tag2{color:var(--yel)}
+.plan ul{list-style:none;margin:16px 0 24px;padding:0}
+.plan li{position:relative;padding:8px 0 8px 26px;border-top:1px solid var(--line);font-size:15.5px;color:#33434f}
+.plan.dk2 li{border-color:rgba(255,255,255,.12);color:#e3edf4}
+.plan li::before{content:"";position:absolute;left:2px;top:16px;width:12px;height:7px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
+.plan.dk2 li::before{border-color:var(--yel)}
+.plan .btn{margin-top:auto;align-self:flex-start}
+.canone{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;border-radius:20px;padding:22px 26px;background:var(--panel);border:1px solid var(--line)}
+.canone b{font:600 20px Outfit,sans-serif;color:var(--navy)}
+.canone p{color:#33434f;margin-top:4px}
+@media(max-width:860px){.plans{grid-template-columns:1fr}}
+.dash{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(20px,3vw,36px);box-shadow:0 30px 80px rgba(10,58,92,.1)}
+.dash .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;align-items:baseline;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.dash .top b{font:600 18px Outfit,sans-serif;color:var(--navy)}
+.dash .ill{display:inline-block;background:#fff4d1;color:#6b5100;border:1px solid #f2d27a;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
+.dash .per{width:100%;font-size:14px;color:var(--mut)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0}
+.kpis div{background:var(--panel);border-radius:16px;padding:16px}
+.kpis span{display:block;font-size:14px;color:var(--mut)}
+.kpis b{display:block;margin-top:6px;font:600 clamp(22px,2.2vw,30px)/1.1 Outfit,sans-serif;color:var(--navy)}
+.kpis b small{font:500 15px Inter,sans-serif;color:var(--mut)}
+@media(max-width:760px){.kpis{grid-template-columns:1fr 1fr}}
+.tbl{overflow-x:auto}
+.tbl table{width:100%;border-collapse:collapse;font-size:15px;min-width:460px}
+.tbl caption{text-align:left;font:600 16px Outfit,sans-serif;color:var(--navy);padding-bottom:10px}
+.tbl caption small{display:block;font:400 13.5px Inter,sans-serif;color:var(--mut)}
+.tbl th,.tbl td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+.tbl th:first-child,.tbl td:first-child{text-align:left}
+.tbl th{font-weight:600;color:var(--mut);font-size:13.5px}
+.p15{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,4vw,64px);align-items:center}
+.p15 .big{font:600 clamp(80px,11vw,150px)/.9 Outfit,sans-serif;color:var(--yel);letter-spacing:-.04em}
+.p15 .big small{display:block;font:500 18px/1.3 Inter,sans-serif;letter-spacing:0;color:#fff;margin-top:12px}
+.warn{margin-top:20px;padding:16px 18px;border-left:3px solid var(--yel);background:rgba(255,255,255,.06);border-radius:0 12px 12px 0;color:#e3edf4;font-size:15px}
+.chips3{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:22px 0 0;padding:0}
+.chips3 li{border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:7px 16px;color:#fff;font-size:15px}
+@media(max-width:860px){.p15{grid-template-columns:1fr}}
+/* casi studio */
+.cs{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,4vw,64px);align-items:start}
+.cs figure{margin:0 0 24px;border-radius:22px;overflow:hidden;aspect-ratio:16/9;background:#9aa6ad;position:relative}
+.cs figure img{width:100%;height:100%;object-fit:cover}
+.cs figure figcaption{position:absolute;left:16px;top:16px;background:var(--yel);color:var(--deep);border-radius:999px;padding:6px 14px;font:600 13px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.cs h3{font-size:clamp(22px,2vw,26px);margin-top:8px}
+.cs .prose{margin-top:14px}
+.res3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.res3 div{background:var(--deep);color:#fff;border-radius:16px;padding:18px}
+.res3 b{display:block;font:600 clamp(22px,2.2vw,30px)/1.05 Outfit,sans-serif;color:var(--yel)}
+.res3 span{display:block;margin-top:6px;font-size:14px;color:#c4d6e4}
+@media(max-width:900px){.cs{grid-template-columns:1fr}}
+@media(max-width:520px){.res3{grid-template-columns:1fr}}
+.form.pdf{grid-template-columns:1fr}
+.ftt.f4{grid-template-columns:minmax(0,1.2fr) repeat(3,minmax(0,1fr))}
+.trust.t3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:860px){.ftt.f4{grid-template-columns:1fr 1fr}.ftt.f4>div:first-child{grid-column:1/-1}}
+@media(max-width:560px){.trust.t3{grid-template-columns:1fr}.trust.t3 div{padding-left:0!important;border-left:0!important;border-top:1px solid rgba(255,255,255,.18)}}
 </style>
 </head>
 <body>
-<a class="skip" href="/#main">Vai al contenuto</a>
-<header class="hd" id="hd">
-  <div class="wrap hdw">
-    <a class="logo" href="/" aria-label="Logi83, torna all'inizio"><svg viewBox="100 153 386 380" aria-hidden="true"><path fill="currentColor" d="M265 153 289 195 173 397H220L196 440H100Z"/><path fill="currentColor" d="M321 245 345 287 229 489H461L486 532H156Z"/></svg><b>LOGI83</b></a>
-    <nav aria-label="Menu principale" style="display:contents">
-      <ul class="nv">
-        <li><a href="/#chi-siamo">Chi siamo</a></li>
-        <li><a href="/#servizi">Servizi</a></li>
-        <li><a href="/#metodo">Metodo</a></li>
-        <li><a href="/#sedi">Sedi</a></li>
-        <li><a href="/#logisticlab">LogisticLab</a></li>
-        <li><a href="/#lavora-con-noi">Lavora con noi</a></li>
-      </ul>
-    </nav>
-    <a class="btn" href="/#contatti">Contattaci</a>
-    <button type="button" class="burg" aria-expanded="false" aria-controls="drw" aria-label="Apri il menu"><i></i></button>
-  </div>
-</header>
-<div class="drw" id="drw">
-  <nav aria-label="Menu principale (telefono)">
-    <ul>
-      <li><a href="/#chi-siamo">Chi siamo</a></li>
-      <li><a href="/#servizi">Servizi</a></li>
-      <li><a href="/#metodo">Metodo</a></li>
-      <li><a href="/#settori">Settori</a></li>
-      <li><a href="/#sedi">Sedi</a></li>
-      <li><a href="/#logisticlab">LogisticLab</a></li>
-      <li><a href="/#lavora-con-noi">Lavora con noi</a></li>
-      <li><a href="/#faq">Domande frequenti</a></li>
-      <li><a href="/#contatti">Contatti</a></li>
-    </ul>
-  </nav>
-  <a class="btn yel" href="tel:+3905741940340">Chiama +39 0574 19 40340</a>
-  <p>info@logi83srl.it · Viale Montegrappa 306, 59100 Prato</p>
-</div>
-
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="hd" id="hd"><div class="wrap hdw"><a class="logo" href="/" aria-label="Logi83, vai alla home"><svg viewBox="100 153 386 380" aria-hidden="true"><path fill="currentColor" d="M265 153 289 195 173 397H220L196 440H100Z"/><path fill="currentColor" d="M321 245 345 287 229 489H461L486 532H156Z"/></svg><b>LOGI83</b></a><nav aria-label="Menu principale" style="display:contents"><ul class="nv"><li><a href="/#chi-siamo">Cosa facciamo</a></li><li><a href="/#servizi">Servizi</a></li><li><a href="/#metodo">Metodo</a></li><li><a href="/#settori">Settori</a></li><li><a href="/#logisticlab">LogisticLab</a></li><li><a href="/#lavora-con-noi">Lavora con noi</a></li></ul></nav><a class="btn" href="#richiesta">Richiedi una valutazione</a><button type="button" class="burg" aria-expanded="false" aria-controls="drw" aria-label="Apri il menu"><i></i></button></div></header>
+<div class="drw" id="drw"><nav aria-label="Menu principale (telefono)"><ul><li><a href="/#chi-siamo">Cosa facciamo</a></li><li><a href="/#servizi">Servizi</a></li><li><a href="/#metodo">Metodo</a></li><li><a href="/#settori">Settori</a></li><li><a href="/#logisticlab">LogisticLab</a></li><li><a href="/#lavora-con-noi">Lavora con noi</a></li><li><a href="/#numeri">Logi83 in numeri</a></li><li><a href="/#contatti">Contatti</a></li></ul></nav><a class="btn yel" href="tel:+3905741940340">Chiama +39 0574 19 40340</a><p>info@logi83srl.it · Viale Migliore di Cino, 2 – 59100 Prato</p></div>
 <main id="main">
-<section class="hero sub" id="top" aria-labelledby="h1"><img src="/img/foto/imballo-1024.webp" srcset="/img/foto/imballo-480.webp 480w, /img/foto/imballo-768.webp 768w, /img/foto/imballo-1024.webp 1024w, /img/foto/imballo-1536.webp 1536w" sizes="100vw" width="1536" height="1024" alt="Un&#x27;addetta al banco imballo legge con lo scanner l&#x27;etichetta di un pacco pronto per la spedizione" fetchpriority="high" decoding="async" style="object-position:50% 40%"><div class="wrap"><nav aria-label="Percorso" class="hi"><ol class="bc"><li><a href="/">Home</a></li><li><a href="/#servizi">Servizi</a></li><li><span aria-current="page">Logistica per e-commerce</span></li></ol></nav><span class="eyebrow hi">Servizio 05 di 05</span><h1 id="h1" class="hi" style="--d:1">Logistica per e-commerce: gestiamo, personalizziamo e spediamo i vostri ordini</h1><p class="lead hi" style="--d:2">Dallo stoccaggio al pacco pronto per il corriere, collegati al vostro shop. Voi pensate a vendere.</p><div class="ctas hi" style="--d:3"><a class="btn yel" href="#richiesta">Chiedi un preventivo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn line" href="tel:+3905741940340">Chiama +39 0574 19 40340</a></div><div class="trust hi" style="--d:4;grid-template-columns:repeat(3,minmax(0,1fr))"><div><b>Ordini</b><span>preparati e spediti ogni giorno</span></div><div><b>Su misura</b><span>confezioni con il vostro marchio</span></div><div><b>Resi</b><span>gestiti e rimessi a stock</span></div></div></div></section>
-<section class="sec" style="background:var(--panel)"><div class="wrap"><div class="shd"><div class="rv"><span class="eyebrow">Cosa facciamo</span><h2 class="h2">Tutto quello che succede dopo il clic</h2></div><p class="intro rv">Un magazzino che lavora al ritmo del vostro shop.</p></div><ul class="act"><li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 15 15 9"/><path d="M10.5 6.5 12 5a4.2 4.2 0 0 1 6 6l-1.5 1.5M13.5 17.5 12 19a4.2 4.2 0 0 1-6-6l1.5-1.5"/></svg><b>Collegamento allo shop</b><p>Gli ordini arrivano in automatico dalla piattaforma e-commerce.</p></li><li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13"/><path d="M7 21v-8h10v8M7 17h10"/></svg><b>Stoccaggio</b><p>Riceviamo e ubichiamo la merce, giacenze sempre aggiornate.</p></li><li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg><b>Picking e imballo</b><p>Prepariamo e controlliamo ogni ordine.</p></li><li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><b>Confezioni personalizzate</b><p>Pacchi che vi somigliano, con il vostro marchio.</p></li><li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l4 4v3h-8"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><b>Spedizione</b><p>Il pacco pronto per il corriere.</p></li><li class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg><b>Resi</b><p>Gestione dei resi e rimessa a stock.</p></li></ul></div></section>
-<section class="sec"><div class="wrap it"><figure class="rv"><img src="/img/foto/tablet-1024.webp" srcset="/img/foto/tablet-480.webp 480w, /img/foto/tablet-768.webp 768w, /img/foto/tablet-1024.webp 1024w" sizes="(max-width: 900px) calc(100vw - 40px), 600px" width="1536" height="1024" alt="Una manager consulta un sito sul tablet; oltre la vetrata, il piazzale con un camion e un carrello elevatore" loading="lazy" decoding="async" style="object-position:45% 40%"></figure><div class="rv"><span class="eyebrow">Per i brand che vendono online</span>
-<h2 class="h2">Voi pensate a vendere, <em>al resto pensiamo noi</em></h2><p class="intro">Dallo stoccaggio al pacco pronto per il corriere, collegati al vostro shop.</p>
-<ul class="ticks"><li>Stoccaggio, picking e imballo</li><li>Confezioni personalizzate con il vostro marchio</li><li>Gestione dei resi, se vi serve</li></ul></div></div></section>
-<section class="sec"><div class="wrap"><div class="shd"><div class="rv"><span class="eyebrow">Come funziona</span><h2 class="h2">Tre passi per partire</h2></div><p class="intro rv">Dall’integrazione al primo ordine evaso.</p></div><ol class="steps n3"><li class="rv"><b>Integrazione</b><p>Colleghiamo lo shop e importiamo il catalogo.</p></li><li class="rv"><b>Stoccaggio</b><p>Riceviamo e ubichiamo la merce.</p></li><li class="rv"><b>Evasione</b><p>Prepariamo e spediamo gli ordini ogni giorno.</p></li></ol></div></section>
-<section class="sec" style="background:var(--panel)"><div class="wrap faqw"><div class="rv"><span class="eyebrow">Domande frequenti</span><h2 class="h2">Le domande <em>più comuni</em></h2><p class="intro">Non trovate la risposta? Chiamate il +39 0574 19 40340 o scrivete a info@logi83srl.it.</p></div><div class="faq"><details class="rv"><summary>Con quali piattaforme lavorate?</summary><p>Indicateci la vostra nel modulo: verifichiamo con voi il collegamento con lo shop e con il vostro gestionale.</p></details><details class="rv"><summary>Gestite anche i resi?</summary><p>Sì, se vi serve: segnatelo nel messaggio.</p></details></div></div></section>
-<section class="sec" id="richiesta" aria-labelledby="h-ric"><div class="wrap ct"><div class="rv"><span class="eyebrow">Richiesta</span><h2 class="h2" id="h-ric">Chiedete un preventivo per il vostro shop</h2><p class="intro">Piattaforma, ordini al giorno e servizi che vi servono: vi prepariamo un preventivo su misura.</p><ul class="cl">
-        <li><a href="tel:+3905741940340"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span class="cv"><span class="ck">Telefono</span><b>+39 0574 19 40340</b></span><i aria-hidden="true">→</i></a></li>
-        <li><a href="mailto:info@logi83srl.it"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span class="cv"><span class="ck">Email</span><b>info@logi83srl.it</b></span><i aria-hidden="true">→</i></a></li>
-        <li><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="cv"><span class="ck">Sede operativa</span><b>Viale Montegrappa 306, 59100 Prato</b></span></div></li>
-      </ul></div><form class="form rv" style="--d:1" id="form" novalidate aria-labelledby="h-form">
-      <h3 id="h-form">Richiesta: Logistica per e-commerce</h3><input type="hidden" name="servizio" value="Logistica per e-commerce">
-      <div class="fld"><label for="f-nome">Nome e cognome *</label><input id="f-nome" name="nome" type="text" autocomplete="name" required aria-describedby="e-nome"><span class="err" id="e-nome"></span></div>
-      <div class="fld"><label for="f-tel">Telefono <small>(facoltativo)</small></label><input id="f-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="e-tel"><span class="err" id="e-tel"></span></div>
-      <div class="fld full"><label for="f-mail">Email *</label><input id="f-mail" name="email" type="email" autocomplete="email" required aria-describedby="e-mail"><span class="err" id="e-mail"></span></div>
-      <div class="fld full"><label for="f-msg">Messaggio *</label><textarea id="f-msg" name="messaggio" required aria-describedby="e-msg"></textarea><span class="err" id="e-msg"></span></div>
-      <div class="chk"><input id="f-priv" name="privacy" type="checkbox" required aria-describedby="e-priv"><label for="f-priv">Ho letto la <a href="https://www.iubenda.com/app/privacy-policy/7855354/legal" target="_blank" rel="noopener">privacy policy</a> e acconsento al trattamento dei miei dati per ricevere una risposta. *</label><span class="err" id="e-priv"></span></div>
-      <div class="fbot"><small>I campi con * sono obbligatori.</small><button class="btn" type="submit">Invia il messaggio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
-      <div class="ok" id="ok" role="status" tabindex="-1"></div>
-    </form></div></section>
-<section class="sec svcs lt"><div class="wrap"><div class="shd"><div class="rv"><span class="eyebrow">Servizi</span><h2 class="h2">Gli altri <em>servizi</em></h2></div></div><div class="more"><a class="sv rv" href="/servizi/logistica-e-deposito-merci"><img src="/img/foto/corsia-768.webp" srcset="/img/foto/corsia-480.webp 480w, /img/foto/corsia-768.webp 768w" sizes="(max-width: 560px) calc(100vw - 40px), (max-width: 980px) 50vw, 300px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 55%"><span class="no">01</span><h3>Logistica e deposito merci</h3><span class="go">Scopri <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="sv rv" href="/servizi/logistica-in-outsourcing"><img src="/img/foto/coordinamento-768.webp" srcset="/img/foto/coordinamento-480.webp 480w, /img/foto/coordinamento-768.webp 768w" sizes="(max-width: 560px) calc(100vw - 40px), (max-width: 980px) 50vw, 300px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:45% 35%"><span class="no">02</span><h3>Logistica in outsourcing</h3><span class="go">Scopri <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="sv rv" href="/servizi/consulenza-logistica"><img src="/img/foto/layout-768.webp" srcset="/img/foto/layout-480.webp 480w, /img/foto/layout-768.webp 768w" sizes="(max-width: 560px) calc(100vw - 40px), (max-width: 980px) 50vw, 300px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 45%"><span class="no">03</span><h3>Consulenza logistica</h3><span class="go">Scopri <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="sv rv" href="/servizi/software-ai-per-la-logistica"><img src="/img/foto/pianificazione-768.webp" srcset="/img/foto/pianificazione-480.webp 480w, /img/foto/pianificazione-768.webp 768w" sizes="(max-width: 560px) calc(100vw - 40px), (max-width: 980px) 50vw, 300px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 40%"><span class="no">04</span><h3>Software AI per la logistica</h3><span class="go">Scopri <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></div></section>
+<section class="hero sub" id="top" aria-labelledby="h1"><img src="/img/foto/imballo-1024.webp" srcset="/img/foto/imballo-480.webp 480w, /img/foto/imballo-768.webp 768w, /img/foto/imballo-1024.webp 1024w, /img/foto/imballo-1536.webp 1536w" sizes="100vw" width="1536" height="1024" alt="Un&#x27;addetta al banco imballo legge con lo scanner l&#x27;etichetta di un pacco pronto per la spedizione" fetchpriority="high" decoding="async" style="object-position:50% 40%"><div class="wrap"><nav aria-label="Percorso" class="hi"><ol class="bc"><li><a href="/">Home</a></li><li><a href="/#servizi">Servizi</a></li><li><span aria-current="page">Logistica per e-commerce</span></li></ol></nav><span class="eyebrow hi">LOGI83 · Logistica per e-commerce</span><h1 id="h1" class="hi" style="--d:1">Logistica per e-commerce: gestiamo, personalizziamo e <em>spediamo i tuoi ordini</em></h1><p class="lead hi" style="--d:2">Dallo stoccaggio al pacco pronto per il corriere, collegati al tuo shop. Tu pensi a vendere.</p><div class="ctas hi" style="--d:3"><a class="btn yel" href="#richiesta">Chiedi un preventivo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn line" href="#cosa">Cosa facciamo</a></div><div class="trust t3 hi" style="--d:4"><div><b>Ordini</b><span>preparati e spediti ogni giorno</span></div><div><b>Su misura</b><span>confezioni con il tuo marchio</span></div><div><b>Resi</b><span>gestiti e rimessi a stock</span></div></div><p class="note lt hi" style="--d:4">Fotografie industriali illustrative.</p></div></section>
+<section class="sec" id="cosa" style="background:var(--panel)"><div class="wrap"><div class="shd"><div><span class="eyebrow">Cosa facciamo</span><h2 class="h2">Tutto quello che succede <em>dopo il clic</em></h2></div><p class="intro">Un magazzino che lavora al ritmo del tuo shop.</p></div><ul class="act"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 15 15 9"/><path d="M10.5 6.5 12 5a4.2 4.2 0 0 1 6 6l-1.5 1.5M13.5 17.5 12 19a4.2 4.2 0 0 1-6-6l1.5-1.5"/></svg><b>Collegamento allo shop</b><p>Gli ordini arrivano in automatico dalla piattaforma e-commerce.</p></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13"/><path d="M7 21v-8h10v8M7 17h10"/></svg><b>Stoccaggio</b><p>Riceviamo e ubichiamo la merce, giacenze sempre aggiornate.</p></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg><b>Picking e imballo</b><p>Prepariamo e controlliamo ogni ordine.</p></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><b>Confezioni personalizzate</b><p>Pacchi che ti somigliano, con il tuo marchio.</p></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l4 4v3h-8"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><b>Spedizione</b><p>Il pacco pronto per il corriere.</p></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg><b>Resi</b><p>Gestione dei resi e rimessa a stock.</p></li></ul></div></section>
+<section class="sec"><div class="wrap it"><figure class="rv"><img src="/img/foto/tablet-1024.webp" srcset="/img/foto/tablet-480.webp 480w, /img/foto/tablet-768.webp 768w, /img/foto/tablet-1024.webp 1024w, /img/foto/tablet-1536.webp 1536w" sizes="(max-width: 900px) calc(100vw - 40px), 600px" width="1536" height="1024" alt="Una manager consulta un sito sul tablet; oltre la vetrata, il piazzale con un camion e un carrello elevatore" loading="lazy" decoding="async" style="object-position:45% 40%"></figure><div><span class="eyebrow">Per i brand che vendono online</span><h2 class="h2">Tu pensi a vendere, <em>al resto pensiamo noi</em></h2><p class="intro">Dallo stoccaggio al pacco pronto per il corriere, collegati al tuo shop.</p><ul class="ticks"><li>Stoccaggio, picking e imballo</li><li>Confezioni personalizzate con il tuo marchio</li><li>Gestione dei resi, se ti serve</li></ul></div></div></section>
+<section class="sec" style="background:var(--panel)"><div class="wrap"><div class="shd"><div><span class="eyebrow">Come funziona</span><h2 class="h2">Tre passi <em>per partire</em></h2></div><p class="intro">Dall’integrazione al primo ordine evaso.</p></div><ol class="steps n3"><li><b>Integrazione</b><p>Colleghiamo lo shop e importiamo il catalogo.</p></li><li><b>Stoccaggio</b><p>Riceviamo e ubichiamo la merce.</p></li><li><b>Evasione</b><p>Prepariamo e spediamo gli ordini ogni giorno.</p></li></ol></div></section>
+<section class="sec" id="faq"><div class="wrap faqw"><div><span class="eyebrow">FAQ</span><h2 class="h2">Domande <em>frequenti</em></h2><div class="ctas"><a class="btn" href="#richiesta">Chiedi un preventivo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div><div class="faq"><details><summary>Con quali piattaforme lavorate?</summary><p>Indicaci la tua nel modulo: verifichiamo con te il collegamento con lo shop e con il tuo gestionale.</p></details><details><summary>Gestite anche i resi?</summary><p>Sì, se ti serve: scrivilo nel messaggio.</p></details></div></div></section>
+<section class="sec" id="richiesta" aria-labelledby="h-ric" style="background:var(--panel)"><div class="wrap ct"><div><span class="eyebrow">Contatto</span><h2 class="h2" id="h-ric">Chiedi un preventivo <em>per il tuo shop</em></h2><p class="intro">Piattaforma, ordini al giorno e servizi che ti servono: ti prepariamo un preventivo su misura.</p><ul class="cbul"><li>Un confronto sulle tue esigenze</li><li>Valutazione del contesto operativo</li><li>Dati trattati in modo riservato</li></ul><ul class="cl"><li><a href="tel:+3905741940340"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span class="cv"><span class="ck">Telefono</span><b>+39 0574 19 40340</b></span><i aria-hidden="true">→</i></a></li><li><a href="mailto:info@logi83srl.it"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span class="cv"><span class="ck">Email</span><b>info@logi83srl.it</b></span><i aria-hidden="true">→</i></a></li><li><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="cv"><span class="ck">Sede legale</span><b>Viale Migliore di Cino, 2 – 59100 Prato</b></span></div></li></ul></div><div><form class="form vf rv" id="r" novalidate aria-labelledby="r-h" data-event="generate_lead" data-kind="contatto" data-ok="r-ok"><h3 id="r-h">Richiesta: Logistica per e-commerce</h3><div class="fld"><label for="r-nome">Nome e cognome *</label><input id="r-nome" name="nome" type="text" autocomplete="name" required aria-describedby="r-nome-e"><span class="err" id="r-nome-e"></span></div><div class="fld"><label for="r-azienda">Azienda *</label><input id="r-azienda" name="azienda" type="text" autocomplete="organization" required aria-describedby="r-azienda-e"><span class="err" id="r-azienda-e"></span></div><div class="fld"><label for="r-email">Email aziendale *</label><input id="r-email" name="email" type="email" autocomplete="email" required aria-describedby="r-email-e"><span class="err" id="r-email-e"></span></div><div class="fld"><label for="r-tel">Telefono *</label><input id="r-tel" name="tel" type="tel" autocomplete="tel" required inputmode="tel" aria-describedby="r-tel-e"><span class="err" id="r-tel-e"></span></div><div class="fld full"><label for="r-messaggio">Descrivi brevemente la tua esigenza <small>(facoltativo)</small></label><textarea id="r-messaggio" name="messaggio" aria-describedby="r-messaggio-e"></textarea><span class="err" id="r-messaggio-e"></span></div><div class="chk"><input id="r-privacy" name="privacy" type="checkbox" required aria-describedby="r-privacy-e"><label for="r-privacy">Ho letto l’<a href="https://www.iubenda.com/app/privacy-policy/7855354/legal" target="_blank" rel="noopener">informativa privacy</a> e acconsento al trattamento dei dati per essere ricontattato. *</label><span class="err" id="r-privacy-e"></span></div><div class="fbot"><small>I campi con * sono obbligatori.</small><button class="btn" type="submit">Chiedi un preventivo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></form><div class="vok" id="r-ok" tabindex="-1" role="status" hidden><span class="okb" aria-hidden="true">✓</span><h3>Richiesta ricevuta</h3><p data-ok>Ti ricontattiamo per capire come possiamo aiutarti.</p></div></div></div></section>
+<section class="sec svcs lt"><div class="wrap"><div class="shd"><div><span class="eyebrow">Servizi</span><h2 class="h2">Gli altri <em>servizi</em></h2></div></div><div class="more"><a class="sv" href="/servizi/consulenza-logistica"><img src="/img/foto/layout-768.webp" srcset="/img/foto/layout-480.webp 480w, /img/foto/layout-768.webp 768w" sizes="(max-width: 560px) calc(100vw - 40px), (max-width: 980px) 50vw, 300px" width="1536" height="1024" alt="" loading="lazy" decoding="async"><h3>Consulenza logistica</h3><span class="go">Scopri <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="sv" href="/servizi/logistica-in-outsourcing"><img src="/img/foto/coordinamento-768.webp" srcset="/img/foto/coordinamento-480.webp 480w, /img/foto/coordinamento-768.webp 768w" sizes="(max-width: 560px) calc(100vw - 40px), (max-width: 980px) 50vw, 300px" width="1536" height="1024" alt="" loading="lazy" decoding="async"><h3>Logistica in outsourcing</h3><span class="go">Scopri <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="sv" href="/servizi/logistica-e-deposito-merci"><img src="/img/foto/corsia-768.webp" srcset="/img/foto/corsia-480.webp 480w, /img/foto/corsia-768.webp 768w" sizes="(max-width: 560px) calc(100vw - 40px), (max-width: 980px) 50vw, 300px" width="1536" height="1024" alt="" loading="lazy" decoding="async"><h3>Deposito merci</h3><span class="go">Scopri <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="sv" href="/servizi/software-ai-per-la-logistica"><img src="/img/foto/pianificazione-768.webp" srcset="/img/foto/pianificazione-480.webp 480w, /img/foto/pianificazione-768.webp 768w" sizes="(max-width: 560px) calc(100vw - 40px), (max-width: 980px) 50vw, 300px" width="1536" height="1024" alt="" loading="lazy" decoding="async"><h3>Software AI per la logistica</h3><span class="go">Scopri <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></div></section>
 </main>
-
-<footer class="ft">
-  <div class="wrap">
-    <div class="ftc">
-      <h2>Progettiamo efficienza, <em>insieme.</em></h2>
-      <a class="btn yel" href="/#contatti">Contattaci <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </div>
-    <div class="ftt">
-      <div>
-        <a class="logo" href="/" aria-label="Logi83, torna all'inizio"><svg viewBox="100 153 386 380" aria-hidden="true"><path fill="currentColor" d="M265 153 289 195 173 397H220L196 440H100Z"/><path fill="currentColor" d="M321 245 345 287 229 489H461L486 532H156Z"/></svg><b>LOGI83</b></a>
-        <p class="tagl">Outsourcing logistico, gestione di magazzini conto terzi e formazione, dal 2007.</p>
-      </div>
-      <div>
-        <h3>Sezioni</h3>
-        <ul><li><a href="/#chi-siamo">Chi siamo</a></li><li><a href="/#valori">Mission e valori</a></li><li><a href="/#servizi">Servizi</a></li><li><a href="/#metodo">Come lavoriamo</a></li><li><a href="/#caso-studio">Caso studio</a></li><li><a href="/#sedi">Sedi e depositi</a></li><li><a href="/#partner">Partner</a></li><li><a href="/#logisticlab">LogisticLab</a></li><li><a href="/#lavora-con-noi">Lavora con noi</a></li><li><a href="/#faq">Domande frequenti</a></li></ul>
-      </div>
-      <div>
-        <h3>Contatti</h3>
-        <ul><li><a href="tel:+3905741940340">+39 0574 19 40340</a></li><li><a href="mailto:info@logi83srl.it">info@logi83srl.it</a></li><li>Viale Montegrappa 306<br>59100 Prato</li></ul>
-      </div>
-    </div>
-    <div class="ftb">
-      <span>LOGI 83 – Servizi Outsourcing S.r.l. · C.F. e P.IVA 05800990482 · PEC logi83@legalmail.it · REA PO-532866 · Cap. Soc. € 94.000 i.v.</span>
-      <span><a href="https://www.iubenda.com/app/privacy-policy/7855354/legal" target="_blank" rel="noopener">Privacy policy</a> · <button type="button" class="ckl" data-cookie-prefs>Preferenze cookie</button></span>
-    </div>
-    <div class="wm" aria-hidden="true">LOGI83</div>
-  </div>
-</footer>
+<footer class="ft"><div class="wrap"><div class="ftc"><h2>Progettiamo lo spazio per la <em>tua crescita.</em></h2><a class="btn yel" href="/#contatti">Parla con LOGI83 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="ftt f4"><div><a class="logo" href="/" aria-label="Logi83, vai alla home"><svg viewBox="100 153 386 380" aria-hidden="true"><path fill="currentColor" d="M265 153 289 195 173 397H220L196 440H100Z"/><path fill="currentColor" d="M321 245 345 287 229 489H461L486 532H156Z"/></svg><b>LOGI83</b></a><p class="tagl">Progettiamo lo spazio per la tua crescita.</p></div><div><h3>Servizi</h3><ul><li><a href="/servizi/logistica-e-deposito-merci">Logistica e Deposito Merci</a></li><li><a href="/servizi/consulenza-logistica">Consulenza Logistica</a></li><li><a href="/servizi/logistica-in-outsourcing">Logistica in Outsourcing</a></li><li><a href="/servizi/logistica-per-ecommerce">Logistica per e-commerce</a></li><li><a href="/servizi/software-ai-per-la-logistica">Software AI per la Logistica</a></li></ul></div><div><h3>Logi83</h3><ul><li><a href="/#chi-siamo">Cosa facciamo</a></li><li><a href="/#metodo">Il metodo</a></li><li><a href="/#numeri">Logi83 in numeri</a></li><li><a href="/#sedi">Dove lavoriamo</a></li><li><a href="/#logisticlab">LogisticLab</a></li><li><a href="/#lavora-con-noi">Lavora con noi</a></li></ul></div><div><h3>Sede legale</h3><ul><li>Viale Migliore di Cino, 2<br>59100 Prato</li><li><a href="tel:+3905741940340">+39 0574 19 40340</a></li><li><a href="mailto:info@logi83srl.it">info@logi83srl.it</a></li></ul></div></div><div class="ftb"><span>© 2026 Logi83 SRL · C.F. P.IVA 05800990482 · REA: PO-532866 · Cap. Soc. € 94.000 i.v.</span><span><a href="https://www.iubenda.com/app/privacy-policy/7855354/legal" target="_blank" rel="noopener">Privacy Policy</a> · <a href="https://www.logi83.it/politica-qualita/" target="_blank" rel="noopener">Politica Qualità</a> · <button type="button" class="ckl" data-cookie-prefs>Preferenze cookie</button></span></div><div class="wm" aria-hidden="true">LOGI83</div></div></footer>
 <script src="/assets/consent.js" defer></script>
 <script src="/assets/main.js" defer></script>
 </body>

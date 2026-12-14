@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Corsi per magazzinieri e addetti alla logistica di magazzino · Logi83</title>
-<meta name="description" content="Percorsi pratici, in aula e in magazzino, per formare il vostro personale: sicurezza, carrelli elevatori, picking, ricevimento e spedizione, coordinamento.">
+<meta name="description" content="Percorsi pratici, in aula e in magazzino, per formare il tuo personale: sicurezza, carrelli elevatori, picking, ricevimento e spedizione, coordinamento.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#071f31">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
@@ -12,7 +12,7 @@
 <meta property="og:locale" content="it_IT">
 <meta property="og:site_name" content="Logi83">
 <meta property="og:title" content="Corsi per magazzinieri e addetti alla logistica di magazzino">
-<meta property="og:description" content="Percorsi pratici, in aula e in magazzino, per formare il vostro personale: sicurezza, carrelli elevatori, picking, ricevimento e spedizione, coordinamento.">
+<meta property="og:description" content="Percorsi pratici, in aula e in magazzino, per formare il tuo personale: sicurezza, carrelli elevatori, picking, ricevimento e spedizione, coordinamento.">
 <meta property="og:url" content="https://logi83-prototipo3.vercel.app/campagne/corsi-logisticlab">
 <meta property="og:image" content="https://logi83-prototipo3.vercel.app/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -424,8 +424,240 @@ html.ckmo{overflow:hidden}
 .ckf.on{opacity:1;visibility:visible;transform:none}
 .ckf svg{width:30px;height:30px}
 
+/* pagine dei servizi */
+.hero.sub{min-height:min(86svh,820px)}
+.hero.sub h1{font-size:clamp(38px,5.6vw,76px);max-width:17ch;line-height:1.02}
+.bc{display:flex;flex-wrap:wrap;gap:6px 10px;list-style:none;margin:0 0 22px;padding:0;font-size:14px;color:#c4d6e4}
+.bc li+li::before{content:"/";margin-right:10px;color:#7f9bb0}
+.bc a{color:#fff;text-decoration:none}.bc a:hover{text-decoration:underline}
+.act{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;list-style:none;margin:0;padding:0}
+.act li{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px 26px;transition:transform .35s var(--ease),box-shadow .35s}
+.act li:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(10,58,92,.1)}
+.act svg{width:48px;height:48px;padding:11px;border-radius:14px;background:var(--panel);fill:none;stroke:var(--blue2);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:20px}
+.act b{display:block;font:600 21px/1.2 Outfit,sans-serif;color:var(--navy)}
+.act p{margin-top:8px;color:var(--mut)}
+@media(max-width:980px){.act{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.act{grid-template-columns:1fr}}
+.it{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,5vw,80px);align-items:center}
+.it figure{margin:0;border-radius:24px;overflow:hidden;aspect-ratio:4/3;background:#9aa6ad}
+.it figure img{width:100%;height:100%;object-fit:cover}
+.it figure.sw{background:var(--deep);aspect-ratio:auto;padding:12px}
+.it figure.sw svg{display:block;width:100%;height:auto}
+.ticks{list-style:none;margin:26px 0 0;padding:0}
+.ticks li{position:relative;padding:10px 0 10px 34px;border-bottom:1px solid var(--line);color:#33434f}
+.ticks li::before{content:"";position:absolute;left:4px;top:17px;width:14px;height:8px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
+.chips2{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:24px 0 0;padding:0}
+.chips2 li{background:var(--panel);border-radius:999px;padding:8px 16px;font-weight:500;color:var(--navy)}
+@media(max-width:900px){.it{grid-template-columns:1fr}}
+.steps.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:860px){.steps.n3{grid-template-columns:1fr}}
+.more{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.more .sv{grid-column:auto;min-height:300px;padding:22px}
+.more .sv:nth-child(-n+2){grid-column:auto;min-height:300px}
+.more .sv h3{font-size:22px}
+@media(max-width:980px){.more{grid-template-columns:1fr 1fr}.more .sv:first-child{grid-column:auto}}
+@media(max-width:560px){.more{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.sw .mv{display:none}}
+
+/* contenuti Monero */
+.lead2{font-size:clamp(17px,1.4vw,19px);color:#33434f;margin-top:18px;max-width:62ch}
+.lt .lead2{color:#c4d6e4}
+.note{margin-top:18px;font-size:14px;line-height:1.5;color:var(--mut);max-width:80ch}
+.lt .note,.note.lt{color:#a8bccb}
+.certband{padding:40px 0;border-bottom:1px solid var(--line)}
+.certband .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px}
+.certband b{display:block;font:600 20px/1.2 Outfit,sans-serif;color:var(--navy)}
+.certband span{display:block;margin-top:4px;color:var(--mut);font-size:15px;max-width:44ch}
+.logos{display:flex;align-items:center;gap:36px;flex-wrap:wrap}
+.logos img{height:64px;width:auto}
+.certsec{text-align:center}
+.certsec .logos{justify-content:center;margin-top:30px}
+.certsec .h2{margin-inline:auto}
+.certsec .intro{margin-inline:auto}
+.pr.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pr.c3 b{font-size:22px}
+@media(max-width:760px){.pr.c3{grid-template-columns:1fr}}
+.svx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.svx article{display:flex;flex-direction:column;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:22px;overflow:hidden}
+.svx figure{margin:0;aspect-ratio:3/2;overflow:hidden;background:#1b3447}
+.svx figure img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.svx article:hover figure img{transform:scale(1.05)}
+.svx .bd{padding:24px 26px 28px;display:flex;flex-direction:column;flex:1}
+.svx .k{font:600 13px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--yel)}
+.svx h3{color:#fff;font-size:clamp(24px,2.2vw,30px);margin-top:10px}
+.svx p{color:#c4d6e4;margin-top:10px}
+.svx ul{list-style:none;margin:18px 0 22px;padding:0}
+.svx li{position:relative;padding:6px 0 6px 26px;color:#e3edf4;font-size:15.5px;border-top:1px solid rgba(255,255,255,.1)}
+.svx li::before{content:"";position:absolute;left:2px;top:13px;width:12px;height:7px;border-left:2px solid var(--yel);border-bottom:2px solid var(--yel);transform:rotate(-45deg)}
+.svx .btn{margin-top:auto;align-self:flex-start}
+.svs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.svs a{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:18px;align-items:center;padding:16px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#fff;text-decoration:none;transition:background .3s}
+.svs a:hover{background:rgba(255,255,255,.12)}
+.svs img{width:120px;height:84px;object-fit:cover;border-radius:12px}
+.svs b{display:block;font:600 19px Outfit,sans-serif}
+.svs span{display:block;color:#c4d6e4;font-size:14.5px;margin-top:4px}
+.svs i{font-style:normal;color:var(--yel);font-size:22px}
+@media(max-width:980px){.svx{grid-template-columns:1fr}.svx article{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}.svx figure{aspect-ratio:auto;height:100%}}
+@media(max-width:700px){.svx article{display:flex}.svx figure{aspect-ratio:3/2}.svs{grid-template-columns:1fr}.svs a{grid-template-columns:84px minmax(0,1fr) auto}.svs img{width:84px;height:64px}}
+.sect.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.sect.c4 li:not(:nth-child(3n+1)){padding-left:0;border-left:0}
+.sect.c4 li{padding:30px 22px 32px 0}
+.sect.c4 li:not(:nth-child(4n+1)){padding-left:22px;border-left:1px solid var(--line)}
+.sect.c4 b{font-size:21px}
+.sect li span{font-size:15px}
+@media(max-width:980px){.sect.c4{grid-template-columns:1fr 1fr}.sect.c4 li,.sect.c4 li:not(:nth-child(4n+1)){padding:26px 18px 28px 0;border-left:0}.sect.c4 li:nth-child(2n){padding-left:18px;border-left:1px solid var(--line)}}
+@media(max-width:520px){.sect.c4{grid-template-columns:1fr}.sect.c4 li,.sect.c4 li:nth-child(2n){padding:22px 0;border-left:0}}
+.nums.n6{grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.nums.n6 div,.nums.n6 div+div{padding:26px 24px 30px 0;border-left:0;border-top:1px solid rgba(255,255,255,.2)}
+.nums.n6 dd{font-size:clamp(46px,5.6vw,80px)}
+.nums.n6 dd small{font-size:.42em;top:.25em}
+.nums dt b{display:block;color:#fff;font-weight:600;font-size:17px}
+.nums dt span{display:block;color:#c4d6e4;font-size:15px}
+@media(max-width:760px){.nums.n6{grid-template-columns:1fr 1fr}.nums.n6 div:nth-child(3){padding-left:0}}
+.numstrip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;margin-top:clamp(40px,6vh,64px);border-top:1px solid rgba(255,255,255,.18)}
+.numstrip div{padding:20px 14px 24px 0}
+.numstrip div+div{padding-left:18px;border-left:1px solid rgba(255,255,255,.18)}
+.numstrip b{display:block;font:600 clamp(24px,2.2vw,32px)/1 Outfit,sans-serif;color:#fff}
+.numstrip span{display:block;margin-top:6px;color:#b6cad9;font-size:14px;line-height:1.35}
+@media(max-width:980px){.numstrip{grid-template-columns:repeat(3,minmax(0,1fr))}.numstrip div:nth-child(4){padding-left:0;border-left:0}.numstrip div:nth-child(n+4){border-top:1px solid rgba(255,255,255,.18)}}
+@media(max-width:560px){.numstrip{grid-template-columns:1fr 1fr}.numstrip div:nth-child(n){padding-left:0;border-left:0;border-top:1px solid rgba(255,255,255,.18)}.numstrip div:nth-child(2n){padding-left:16px;border-left:1px solid rgba(255,255,255,.18)}}
+.pos{background:var(--yel);color:var(--deep)}
+.pos .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.pos .eyebrow{color:var(--deep)}.pos .eyebrow::before{background:var(--deep)}
+.pos h2{font-size:clamp(34px,4.6vw,60px);color:var(--deep);letter-spacing:-.02em}
+.pos p{font-size:18px;color:#1d2f3d}.pos p+p{margin-top:14px}
+@media(max-width:860px){.pos .wrap{grid-template-columns:1fr}}
+.rete{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.rete div{border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:24px;background:rgba(255,255,255,.04)}
+.rete b{display:block;font:600 22px/1.2 Outfit,sans-serif;color:#fff}
+.rete b em{font-style:normal;color:var(--yel)}
+.rete p{margin-top:8px;color:#c4d6e4;font-size:15.5px}
+@media(max-width:860px){.rete{grid-template-columns:1fr}}
+.cbul{list-style:none;margin:26px 0 0;padding:0}
+.cbul li{position:relative;padding:8px 0 8px 32px;color:#33434f}
+.cbul li::before{content:"";position:absolute;left:2px;top:15px;width:14px;height:8px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
+.fld select{font:16px/1.4 Inter,sans-serif;color:var(--ink);background:var(--panel);border:1.5px solid #8a9aa6;border-radius:12px;padding:14px 16px;width:100%}
+.fld select:focus-visible{outline:3px solid var(--yel);outline-offset:1px;border-color:var(--blue2)}
+.vok{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3vw,40px);box-shadow:0 30px 80px rgba(10,58,92,.12)}
+.vok .okb{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#e8f5ee;color:#0d5a36;font-size:26px;font-weight:700;margin-bottom:16px}
+.vok h3{font-size:26px}.vok p{margin-top:10px;color:#33434f}
+[hidden]{display:none!important}
+/* problema e soluzione */
+.ps{border-top:1px solid var(--line)}
+.ps .row{display:grid;grid-template-columns:1fr 40px 1fr;gap:16px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.ps .hd2{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);padding:14px 0}
+.ps .a{color:#5b6b77}
+.ps .b{font:600 19px/1.3 Outfit,sans-serif;color:var(--navy)}
+.ps i{font-style:normal;color:var(--blue);font-size:22px;text-align:center}
+@media(max-width:620px){.ps .row{grid-template-columns:1fr;gap:4px}.ps i{text-align:left;transform:rotate(90deg);width:22px}.ps .hd2{display:none}}
+.steps.n5{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:1000px){.steps.n5{grid-template-columns:1fr 1fr 1fr;gap:36px 0}.steps.n5 li::after{display:none}}
+@media(max-width:620px){.steps.n5{grid-template-columns:1fr}}
+.steps.n3 li::after{display:block}
+@media(max-width:860px){.steps.n3 li::after{display:none}}
+.act.num li{position:relative}
+.act.num .n{font:600 14px Outfit,sans-serif;color:var(--blue2);display:block;margin-bottom:12px}
+.goods{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:26px 0 0;padding:0}
+.goods li{background:var(--deep);color:#fff;border-radius:999px;padding:8px 18px;font-weight:500}
+/* consulenza */
+.prob{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0}
+.prob li{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+.prob li::before{content:"";flex:none;width:28px;height:28px;border-radius:50%;background:#fdecea url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b3261e' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M8 8l8 8M16 8l-8 8'/%3E%3C/svg%3E") center/16px no-repeat}
+.prob span{font-weight:500;color:var(--navy)}
+@media(max-width:860px){.prob{grid-template-columns:1fr}}
+.offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border-radius:26px;overflow:hidden;background:var(--deep);color:#fff}
+.offer .l{padding:clamp(28px,4vw,52px)}
+.offer .r{padding:clamp(28px,4vw,52px);background:rgba(255,255,255,.05);border-left:1px solid rgba(255,255,255,.1)}
+.offer .k{font:600 13px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--yel)}
+.offer h3{color:#fff;font-size:clamp(30px,3.4vw,44px);margin-top:10px}
+.offer p{color:#c4d6e4;margin-top:12px}
+.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-top:24px}
+.price b{font:600 clamp(40px,4.6vw,60px)/1 Outfit,sans-serif;color:var(--yel);letter-spacing:-.02em}
+.price span{color:#e3edf4;font-weight:500}
+.offer .rule{margin-top:22px;padding:16px 18px;border-radius:14px;background:rgba(242,183,5,.12);border:1px solid rgba(242,183,5,.35);color:#f4e3a8;font-size:15px}
+.offer .btn{margin-top:26px}
+@media(max-width:860px){.offer{grid-template-columns:1fr}.offer .r{border-left:0;border-top:1px solid rgba(255,255,255,.1)}}
+.ab{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;margin-top:18px}
+.ab>div{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3vw,36px)}
+.ab h3{display:flex;align-items:center;gap:12px;font-size:24px}
+.ab h3 i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--deep);color:var(--yel);font:600 16px Outfit,sans-serif;font-style:normal}
+.ab h4{margin:22px 0 8px;font:600 13px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--blue2)}
+.ab ul{list-style:none;margin:0;padding:0}
+.ab li{position:relative;padding:7px 0 7px 26px;border-top:1px solid var(--line);color:#33434f;font-size:15.5px}
+.ab li::before{content:"";position:absolute;left:2px;top:15px;width:12px;height:7px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
+.ab .two{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+@media(max-width:980px){.ab{grid-template-columns:1fr}}
+@media(max-width:560px){.ab .two{grid-template-columns:1fr}}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.plan{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3vw,36px)}
+.plan.dk2{background:var(--deep);color:#fff;border-color:var(--deep)}
+.plan h3{font-size:clamp(24px,2.4vw,30px)}
+.plan.dk2 h3{color:#fff}
+.plan .sub2{margin-top:6px;color:var(--mut)}
+.plan.dk2 .sub2{color:#c4d6e4}
+.plan .price b{color:var(--blue2)}
+.plan.dk2 .price b{color:var(--yel)}
+.plan .price span{color:var(--mut)}
+.plan.dk2 .price span{color:#c4d6e4}
+.plan .tag2{display:inline-block;margin-top:16px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--blue2)}
+.plan.dk2 .tag2{color:var(--yel)}
+.plan ul{list-style:none;margin:16px 0 24px;padding:0}
+.plan li{position:relative;padding:8px 0 8px 26px;border-top:1px solid var(--line);font-size:15.5px;color:#33434f}
+.plan.dk2 li{border-color:rgba(255,255,255,.12);color:#e3edf4}
+.plan li::before{content:"";position:absolute;left:2px;top:16px;width:12px;height:7px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
+.plan.dk2 li::before{border-color:var(--yel)}
+.plan .btn{margin-top:auto;align-self:flex-start}
+.canone{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;border-radius:20px;padding:22px 26px;background:var(--panel);border:1px solid var(--line)}
+.canone b{font:600 20px Outfit,sans-serif;color:var(--navy)}
+.canone p{color:#33434f;margin-top:4px}
+@media(max-width:860px){.plans{grid-template-columns:1fr}}
+.dash{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(20px,3vw,36px);box-shadow:0 30px 80px rgba(10,58,92,.1)}
+.dash .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;align-items:baseline;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.dash .top b{font:600 18px Outfit,sans-serif;color:var(--navy)}
+.dash .ill{display:inline-block;background:#fff4d1;color:#6b5100;border:1px solid #f2d27a;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
+.dash .per{width:100%;font-size:14px;color:var(--mut)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0}
+.kpis div{background:var(--panel);border-radius:16px;padding:16px}
+.kpis span{display:block;font-size:14px;color:var(--mut)}
+.kpis b{display:block;margin-top:6px;font:600 clamp(22px,2.2vw,30px)/1.1 Outfit,sans-serif;color:var(--navy)}
+.kpis b small{font:500 15px Inter,sans-serif;color:var(--mut)}
+@media(max-width:760px){.kpis{grid-template-columns:1fr 1fr}}
+.tbl{overflow-x:auto}
+.tbl table{width:100%;border-collapse:collapse;font-size:15px;min-width:460px}
+.tbl caption{text-align:left;font:600 16px Outfit,sans-serif;color:var(--navy);padding-bottom:10px}
+.tbl caption small{display:block;font:400 13.5px Inter,sans-serif;color:var(--mut)}
+.tbl th,.tbl td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+.tbl th:first-child,.tbl td:first-child{text-align:left}
+.tbl th{font-weight:600;color:var(--mut);font-size:13.5px}
+.p15{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,4vw,64px);align-items:center}
+.p15 .big{font:600 clamp(80px,11vw,150px)/.9 Outfit,sans-serif;color:var(--yel);letter-spacing:-.04em}
+.p15 .big small{display:block;font:500 18px/1.3 Inter,sans-serif;letter-spacing:0;color:#fff;margin-top:12px}
+.warn{margin-top:20px;padding:16px 18px;border-left:3px solid var(--yel);background:rgba(255,255,255,.06);border-radius:0 12px 12px 0;color:#e3edf4;font-size:15px}
+.chips3{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:22px 0 0;padding:0}
+.chips3 li{border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:7px 16px;color:#fff;font-size:15px}
+@media(max-width:860px){.p15{grid-template-columns:1fr}}
+/* casi studio */
+.cs{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,4vw,64px);align-items:start}
+.cs figure{margin:0 0 24px;border-radius:22px;overflow:hidden;aspect-ratio:16/9;background:#9aa6ad;position:relative}
+.cs figure img{width:100%;height:100%;object-fit:cover}
+.cs figure figcaption{position:absolute;left:16px;top:16px;background:var(--yel);color:var(--deep);border-radius:999px;padding:6px 14px;font:600 13px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.cs h3{font-size:clamp(22px,2vw,26px);margin-top:8px}
+.cs .prose{margin-top:14px}
+.res3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.res3 div{background:var(--deep);color:#fff;border-radius:16px;padding:18px}
+.res3 b{display:block;font:600 clamp(22px,2.2vw,30px)/1.05 Outfit,sans-serif;color:var(--yel)}
+.res3 span{display:block;margin-top:6px;font-size:14px;color:#c4d6e4}
+@media(max-width:900px){.cs{grid-template-columns:1fr}}
+@media(max-width:520px){.res3{grid-template-columns:1fr}}
+.form.pdf{grid-template-columns:1fr}
+.ftt.f4{grid-template-columns:minmax(0,1.2fr) repeat(3,minmax(0,1fr))}
+.trust.t3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:860px){.ftt.f4{grid-template-columns:1fr 1fr}.ftt.f4>div:first-child{grid-column:1/-1}}
+@media(max-width:560px){.trust.t3{grid-template-columns:1fr}.trust.t3 div{padding-left:0!important;border-left:0!important;border-top:1px solid rgba(255,255,255,.18)}}
+
 /* landing delle campagne */
 [hidden]{display:none!important}
+.lnote{margin-top:14px;font-size:14px;line-height:1.5;color:#a8bccb;max-width:60ch}
 .lhd{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid var(--line)}
 .lhd .wrap{height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .lhd .logo{color:var(--navy)}.lhd .logo svg{color:var(--blue)}
@@ -494,13 +726,13 @@ html.ckmo{overflow:hidden}
 <a class="skip" href="#lpform">Vai al modulo</a>
 <header class="lhd"><div class="wrap"><a class="logo" href="/" aria-label="Logi83, vai al sito"><svg viewBox="100 153 386 380" aria-hidden="true"><path fill="currentColor" d="M265 153 289 195 173 397H220L196 440H100Z"/><path fill="currentColor" d="M321 245 345 287 229 489H461L486 532H156Z"/></svg><b>LOGI83</b></a><a class="ltel" href="tel:+3905741940340"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span><span class="sr">Chiama </span><span class="num">+39 0574 19 40340</span></span></a></div></header>
 <main id="main">
-<section class="lph" aria-labelledby="h1"><img src="/img/foto/coordinamento-1024.webp" srcset="/img/foto/coordinamento-480.webp 480w, /img/foto/coordinamento-768.webp 768w, /img/foto/coordinamento-1024.webp 1024w, /img/foto/coordinamento-1536.webp 1536w" sizes="100vw" width="1536" height="1024" alt="" fetchpriority="high" decoding="async"><div class="wrap lphw"><div><h1 id="h1">Corsi per magazzinieri e addetti alla logistica di magazzino</h1><p class="sub" id="lsub">Percorsi pratici, in aula e in magazzino, per formare il vostro personale: sicurezza, carrelli elevatori, picking, ricevimento e spedizione, coordinamento.</p><script>(function(){var V={"corsi-magazzinieri": ["Corsi per magazzinieri: sicurezza, mezzi e procedure, in aula e in magazzino", null, null], "formazione-magazzino": ["Formazione per il personale di magazzino, con un percorso per ogni ruolo", null, null], "sicurezza-magazzino": ["Corso sicurezza in magazzino: rischi, protezioni e comportamenti corretti", null, {"corsi": ["Sicurezza in magazzino"]}], "carrelli-elevatori": ["Corso carrelli elevatori: teoria e pratica per condurli in sicurezza", null, {"corsi": ["Carrelli elevatori"]}], "picking": ["Corso picking e preparazione ordini: prelievi precisi e veloci", null, {"corsi": ["Picking e preparazione ordini"]}], "capisquadra": ["Corso per capisquadra di magazzino: turni, KPI e qualità", null, {"corsi": ["Coordinamento e KPI"]}]},k=(new URLSearchParams(location.search).get('kw')||'').toLowerCase(),v=Object.prototype.hasOwnProperty.call(V,k)&&V[k];if(!v)return;document.getElementById('h1').textContent=v[0];if(v[1])document.getElementById('lsub').textContent=v[1];if(v[2])window.LP_PRESET=v[2];document.title=v[0]+' · Logi83'})()</script><ul class="ticks2"><li>Cinque percorsi per ruolo, dalla sicurezza al coordinamento</li><li>Teoria in aula e pratica in magazzino, in piccoli gruppi</li><li>Dal gruppo che gestisce più di 50 magazzini in Italia</li></ul><div class="proof"><div><b>600</b><span>persone al lavoro</span></div><div><b>450</b><span>mezzi</span></div><div><b>50+</b><span>magazzini gestiti</span></div><div><b>30+</b><span>KPI di magazzino</span></div></div></div><div id="lpform"><form class="form lpf" id="lpf" novalidate aria-labelledby="lpf-h" data-kind="corsi" data-event="richiesta_corso" data-src="campagna-corsi-logisticlab"><h2 id="lpf-h">Informazioni sui corsi</h2><p class="req2">Rispondiamo entro 24 ore lavorative. I campi con * sono obbligatori.</p><fieldset class="fld full grp" data-name="chi" data-req aria-describedby="f-chi-e"><legend>Chi siete? *</legend><div class="opts"><label><input type="radio" name="chi" value="Un’azienda"><span>Un’azienda</span></label><label><input type="radio" name="chi" value="Un lavoratore o una lavoratrice"><span>Un lavoratore o una lavoratrice</span></label><label><input type="radio" name="chi" value="Cerco lavoro in magazzino"><span>Cerco lavoro in magazzino</span></label></div><span class="err" id="f-chi-e"></span></fieldset><fieldset class="fld full grp" data-name="corsi" data-req aria-describedby="f-corsi-e"><legend>Corsi che vi interessano * <small>(anche più di una)</small></legend><div class="opts"><label><input type="checkbox" name="corsi" value="Sicurezza in magazzino"><span>Sicurezza in magazzino</span></label><label><input type="checkbox" name="corsi" value="Carrelli elevatori"><span>Carrelli elevatori</span></label><label><input type="checkbox" name="corsi" value="Picking e preparazione ordini"><span>Picking e preparazione ordini</span></label><label><input type="checkbox" name="corsi" value="Ricevimento e spedizione"><span>Ricevimento e spedizione</span></label><label><input type="checkbox" name="corsi" value="Coordinamento e KPI"><span>Coordinamento e KPI</span></label></div><span class="err" id="f-corsi-e"></span></fieldset><div class="fld"><label for="f-persone">Quante persone? <small>(facoltativo)</small></label><select id="f-persone" name="persone" aria-describedby="f-persone-e"><option value="">Scegliete…</option><option>1</option><option>2–5</option><option>6–15</option><option>Oltre 15</option></select><span class="err" id="f-persone-e"></span></div><div class="fld"><label for="f-nome">Nome e cognome *</label><input id="f-nome" name="nome" type="text" autocomplete="name" required aria-describedby="f-nome-e"><span class="err" id="f-nome-e"></span></div><div class="fld"><label for="f-azienda">Azienda <small>(facoltativo)</small></label><input id="f-azienda" name="azienda" type="text" autocomplete="organization" aria-describedby="f-azienda-e"><span class="err" id="f-azienda-e"></span></div><div class="fld"><label for="f-email">Email *</label><input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-e"><span class="err" id="f-email-e"></span></div><div class="fld"><label for="f-tel">Telefono <small>(facoltativo)</small></label><input id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="f-tel-e"><span class="err" id="f-tel-e"></span></div><div class="chk"><input id="f-privacy" name="privacy" type="checkbox" required aria-describedby="f-privacy-e"><label for="f-privacy">Ho letto la <a href="https://www.iubenda.com/app/privacy-policy/7855354/legal" target="_blank" rel="noopener">privacy policy</a> e acconsento a essere ricontattato. *</label><span class="err" id="f-privacy-e"></span></div><button class="btn yel" type="submit">Richiedi informazioni <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form><div class="ok2" id="lpok" tabindex="-1" role="status" hidden><span class="okb" aria-hidden="true">✓</span><h2>Richiesta ricevuta</h2><p data-ok>Vi inviamo il calendario e i dettagli dei corsi che avete scelto.</p><p class="small">Volete parlarne subito? Chiamate il <a href="tel:+3905741940340">+39 0574 19 40340</a>.</p></div></div></div></section>
+<section class="lph" aria-labelledby="h1"><img src="/img/foto/coordinamento-1024.webp" srcset="/img/foto/coordinamento-480.webp 480w, /img/foto/coordinamento-768.webp 768w, /img/foto/coordinamento-1024.webp 1024w, /img/foto/coordinamento-1536.webp 1536w" sizes="100vw" width="1536" height="1024" alt="" fetchpriority="high" decoding="async"><div class="wrap lphw"><div><h1 id="h1">Corsi per magazzinieri e addetti alla logistica di magazzino</h1><p class="sub" id="lsub">Percorsi pratici, in aula e in magazzino, per formare il tuo personale: sicurezza, carrelli elevatori, picking, ricevimento e spedizione, coordinamento.</p><script>(function(){var V={"corsi-magazzinieri": ["Corsi per magazzinieri: sicurezza, mezzi e procedure, in aula e in magazzino", null, null], "formazione-magazzino": ["Formazione per il personale di magazzino, con un percorso per ogni ruolo", null, null], "sicurezza-magazzino": ["Corso sicurezza in magazzino: rischi, protezioni e comportamenti corretti", null, {"corsi": ["Sicurezza in magazzino"]}], "carrelli-elevatori": ["Corso carrelli elevatori: teoria e pratica per condurli in sicurezza", null, {"corsi": ["Carrelli elevatori"]}], "picking": ["Corso picking e preparazione ordini: prelievi precisi e veloci", null, {"corsi": ["Picking e preparazione ordini"]}], "capisquadra": ["Corso per capisquadra di magazzino: turni, KPI e qualità", null, {"corsi": ["Coordinamento e KPI"]}]},k=(new URLSearchParams(location.search).get('kw')||'').toLowerCase(),v=Object.prototype.hasOwnProperty.call(V,k)&&V[k];if(!v)return;document.getElementById('h1').textContent=v[0];if(v[1])document.getElementById('lsub').textContent=v[1];if(v[2])window.LP_PRESET=v[2];document.title=v[0]+' · Logi83'})()</script><ul class="ticks2"><li>Cinque percorsi per ruolo, dalla sicurezza al coordinamento</li><li>Teoria in aula e pratica in magazzino, in piccoli gruppi</li><li>Dal gruppo che gestisce 30 magazzini in outsourcing presso i clienti</li></ul><div class="proof"><div><b>450</b><span>risorse operative</span></div><div><b>300</b><span>carrelli elevatori</span></div><div><b>30</b><span>magazzini gestiti in outsourcing</span></div><div><b>25.000 m²</b><span>nei 3 magazzini LOGI83</span></div></div></div><div id="lpform"><form class="form lpf" id="lpf" novalidate aria-labelledby="lpf-h" data-kind="corsi" data-event="richiesta_corso" data-src="campagna-corsi-logisticlab"><h2 id="lpf-h">Informazioni sui corsi</h2><p class="req2">I campi con * sono obbligatori.</p><fieldset class="fld full grp" data-name="chi" data-req aria-describedby="f-chi-e"><legend>Chi sei? *</legend><div class="opts"><label><input type="radio" name="chi" value="Un’azienda"><span>Un’azienda</span></label><label><input type="radio" name="chi" value="Un lavoratore o una lavoratrice"><span>Un lavoratore o una lavoratrice</span></label><label><input type="radio" name="chi" value="Cerco lavoro in magazzino"><span>Cerco lavoro in magazzino</span></label></div><span class="err" id="f-chi-e"></span></fieldset><fieldset class="fld full grp" data-name="corsi" data-req aria-describedby="f-corsi-e"><legend>Corsi che ti interessano * <small>(anche più di una)</small></legend><div class="opts"><label><input type="checkbox" name="corsi" value="Sicurezza in magazzino"><span>Sicurezza in magazzino</span></label><label><input type="checkbox" name="corsi" value="Carrelli elevatori"><span>Carrelli elevatori</span></label><label><input type="checkbox" name="corsi" value="Picking e preparazione ordini"><span>Picking e preparazione ordini</span></label><label><input type="checkbox" name="corsi" value="Ricevimento e spedizione"><span>Ricevimento e spedizione</span></label><label><input type="checkbox" name="corsi" value="Coordinamento e KPI"><span>Coordinamento e KPI</span></label></div><span class="err" id="f-corsi-e"></span></fieldset><div class="fld"><label for="f-persone">Quante persone? <small>(facoltativo)</small></label><select id="f-persone" name="persone" aria-describedby="f-persone-e"><option value="">Seleziona…</option><option>1</option><option>2–5</option><option>6–15</option><option>Oltre 15</option></select><span class="err" id="f-persone-e"></span></div><div class="fld"><label for="f-nome">Nome e cognome *</label><input id="f-nome" name="nome" type="text" autocomplete="name" required aria-describedby="f-nome-e"><span class="err" id="f-nome-e"></span></div><div class="fld"><label for="f-azienda">Azienda <small>(facoltativo)</small></label><input id="f-azienda" name="azienda" type="text" autocomplete="organization" aria-describedby="f-azienda-e"><span class="err" id="f-azienda-e"></span></div><div class="fld"><label for="f-email">Email *</label><input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-e"><span class="err" id="f-email-e"></span></div><div class="fld"><label for="f-tel">Telefono <small>(facoltativo)</small></label><input id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="f-tel-e"><span class="err" id="f-tel-e"></span></div><div class="chk"><input id="f-privacy" name="privacy" type="checkbox" required aria-describedby="f-privacy-e"><label for="f-privacy">Ho letto l’<a href="https://www.iubenda.com/app/privacy-policy/7855354/legal" target="_blank" rel="noopener">informativa privacy</a> e acconsento al trattamento dei dati per essere ricontattato. *</label><span class="err" id="f-privacy-e"></span></div><button class="btn yel" type="submit">Richiedi informazioni <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form><div class="ok2" id="lpok" tabindex="-1" role="status" hidden><span class="okb" aria-hidden="true">✓</span><h2>Richiesta ricevuta</h2><p data-ok>Ti inviamo il calendario e i dettagli dei corsi che hai scelto.</p><p class="small">Vuoi parlarne subito? Chiama il <a href="tel:+3905741940340">+39 0574 19 40340</a>.</p></div></div></div></section>
 <section class="lsec" style="background:var(--panel)"><div class="wrap"><span class="eyebrow">Perché Logi83</span><h2 class="h2" style="margin-bottom:32px">Perché sceglierci</h2><div class="why"><div><h3>Sicurezza</h3><p>I rischi del magazzino, i dispositivi di protezione e i comportamenti corretti, per lavorare senza incidenti.</p></div><div><h3>Competenze</h3><p>Mezzi, procedure e strumenti di lavoro: quello che serve per ogni ruolo e per ogni commessa.</p></div><div><h3>Consapevolezza</h3><p>Informazione e sensibilizzazione di tutti i lavoratori sul ruolo che ognuno svolge.</p></div></div></div></section>
-<section class="lsec"><div class="wrap ct"><div><span class="eyebrow">Come funziona</span><h2 class="h2">Tre passi, <em>poi si parte</em></h2><h3 style="margin-top:32px;font-size:20px">Dopo la richiesta</h3><ol class="after"><li>Verifichiamo i corsi e la sede scelti.</li><li>Vi inviamo calendario e dettagli.</li><li>Confermate le iscrizioni.</li></ol></div><ol class="steps n3" style="grid-template-columns:1fr;gap:28px"><li><b>Richiesta</b><p>Diteci quali corsi e per quante persone.</p></li><li><b>Calendario</b><p>Vi proponiamo date e sede.</p></li><li><b>Aula e pratica</b><p>Teoria con i nostri formatori ed esercitazioni in magazzino.</p></li></ol></div></section>
-<section class="lsec" style="background:var(--panel)"><div class="wrap faqw"><div><span class="eyebrow">Domande frequenti</span><h2 class="h2">Prima di <em>scriverci</em></h2><div class="lcta"><a class="btn" href="#lpform">Richiedi informazioni <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn line" style="color:var(--navy);border-color:var(--navy)" href="tel:+3905741940340">Chiama</a></div></div><div class="faq"><details><summary>A chi sono rivolti i corsi?</summary><p>Ogni percorso è pensato per un ruolo: la sicurezza per tutti, poi carrellisti, addetti al picking, magazzinieri e capisquadra.</p></details><details><summary>Possiamo formare un gruppo della nostra azienda?</summary><p>Sì: indicate nel modulo quante persone volete formare e su quali temi, e vi proponiamo il percorso.</p></details><details><summary>Quanto durano i corsi?</summary><p>Durata e calendario dipendono dal percorso e dal numero di persone: ve li inviamo con la proposta.</p></details></div></div></section>
+<section class="lsec"><div class="wrap ct"><div><span class="eyebrow">Come funziona</span><h2 class="h2">Come si parte</h2><h3 style="margin-top:32px;font-size:20px">Dopo la richiesta</h3><ol class="after"><li>Verifichiamo i corsi e la sede scelti.</li><li>Ti inviamo calendario e dettagli.</li><li>Confermi le iscrizioni.</li></ol></div><ol class="steps n3" style="grid-template-columns:1fr;gap:28px"><li><b>Richiesta</b><p>Dicci quali corsi e per quante persone.</p></li><li><b>Calendario</b><p>Ti proponiamo date e sede.</p></li><li><b>Aula e pratica</b><p>Teoria con i nostri formatori ed esercitazioni in magazzino.</p></li></ol></div></section>
+<section class="lsec" style="background:var(--panel)"><div class="wrap faqw"><div><span class="eyebrow">Domande frequenti</span><h2 class="h2">Prima di <em>scriverci</em></h2><div class="lcta"><a class="btn" href="#lpform">Richiedi informazioni <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn line" style="color:var(--navy);border-color:var(--navy)" href="tel:+3905741940340">Chiama</a></div></div><div class="faq"><details><summary>A chi sono rivolti i corsi?</summary><p>Ogni percorso è pensato per un ruolo: la sicurezza per tutti, poi carrellisti, addetti al picking, magazzinieri e capisquadra.</p></details><details><summary>Posso formare un gruppo della mia azienda?</summary><p>Sì: indica nel modulo quante persone vuoi formare e su quali temi, e ti proponiamo il percorso.</p></details><details><summary>Quanto durano i corsi?</summary><p>Durata e calendario dipendono dal percorso e dal numero di persone: te li inviamo con la proposta.</p></details></div></div></section>
 </main>
 <div class="lbar" id="lbar"><a class="btn tel" href="tel:+3905741940340" aria-label="Chiama Logi83"><svg style="width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></a><a class="btn yel" href="#lpform">Richiedi informazioni</a></div>
-<footer class="lft"><div class="wrap">LOGI 83 – Servizi Outsourcing S.r.l. · P.IVA 05800990482 · Viale Montegrappa 306, 59100 Prato · <a href="https://www.iubenda.com/app/privacy-policy/7855354/legal" target="_blank" rel="noopener">Privacy policy</a> · <button type="button" class="ckl" data-cookie-prefs>Preferenze cookie</button> · <a href="/">Sito Logi83</a></div></footer>
+<footer class="lft"><div class="wrap">© 2026 Logi83 SRL · C.F. P.IVA 05800990482 · REA: PO-532866 · Cap. Soc. € 94.000 i.v. · Sede legale Viale Migliore di Cino, 2 – 59100 Prato · <a href="https://www.iubenda.com/app/privacy-policy/7855354/legal" target="_blank" rel="noopener">Privacy policy</a> · <button type="button" class="ckl" data-cookie-prefs>Preferenze cookie</button> · <a href="/">Sito Logi83</a></div></footer>
 <script src="/assets/consent.js" defer></script>
 <script src="/assets/lp.js" defer></script>
 </body>

@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Logi83 · Logistica in outsourcing e gestione magazzini, Prato</title>
-<meta name="description" content="Logi83 – Servizi Outsourcing, Prato: gestione di magazzini conto terzi, deposito merci, consulenza logistica, logistica per e-commerce e corsi LogisticLab. 600 persone, oltre 50 magazzini.">
+<title>Logi83 · Progettiamo lo spazio per la tua crescita</title>
+<meta name="description" content="Logi83 affianca le imprese nella gestione e nell’evoluzione della logistica: consulenza logistica, logistica in outsourcing e deposito merci. 450 risorse, 30 magazzini gestiti in outsourcing, 3 magazzini LOGI83 per 25.000 m².">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#071f31">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
 <meta property="og:site_name" content="Logi83">
-<meta property="og:title" content="Logi83 · Progettiamo efficienza, insieme">
-<meta property="og:description" content="Outsourcing logistico dal 2007: magazzini conto terzi, deposito merci, consulenza, e-commerce e formazione. 600 persone, 450 mezzi, oltre 50 magazzini.">
+<meta property="og:title" content="Logi83 · Progettiamo lo spazio per la tua crescita">
+<meta property="og:description" content="Logi83 affianca le imprese nella gestione e nell’evoluzione della logistica: consulenza logistica, logistica in outsourcing e deposito merci. 450 risorse, 30 magazzini gestiti in outsourcing, 3 magazzini LOGI83 per 25.000 m².">
 <meta property="og:url" content="https://logi83-prototipo3.vercel.app/">
 <meta property="og:image" content="https://logi83-prototipo3.vercel.app/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -424,349 +424,429 @@ html.ckmo{overflow:hidden}
 .ckf{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:900;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;padding:0;cursor:pointer;background:#fff;border:1px solid #dbe3e9;box-shadow:0 8px 24px rgba(15,28,39,.16);opacity:0;visibility:hidden;transform:translateY(12px) scale(.92);transition:opacity .35s,transform .35s var(--ease)}
 .ckf.on{opacity:1;visibility:visible;transform:none}
 .ckf svg{width:30px;height:30px}
+
+/* pagine dei servizi */
+.hero.sub{min-height:min(86svh,820px)}
+.hero.sub h1{font-size:clamp(38px,5.6vw,76px);max-width:17ch;line-height:1.02}
+.bc{display:flex;flex-wrap:wrap;gap:6px 10px;list-style:none;margin:0 0 22px;padding:0;font-size:14px;color:#c4d6e4}
+.bc li+li::before{content:"/";margin-right:10px;color:#7f9bb0}
+.bc a{color:#fff;text-decoration:none}.bc a:hover{text-decoration:underline}
+.act{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;list-style:none;margin:0;padding:0}
+.act li{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px 26px;transition:transform .35s var(--ease),box-shadow .35s}
+.act li:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(10,58,92,.1)}
+.act svg{width:48px;height:48px;padding:11px;border-radius:14px;background:var(--panel);fill:none;stroke:var(--blue2);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:20px}
+.act b{display:block;font:600 21px/1.2 Outfit,sans-serif;color:var(--navy)}
+.act p{margin-top:8px;color:var(--mut)}
+@media(max-width:980px){.act{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.act{grid-template-columns:1fr}}
+.it{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,5vw,80px);align-items:center}
+.it figure{margin:0;border-radius:24px;overflow:hidden;aspect-ratio:4/3;background:#9aa6ad}
+.it figure img{width:100%;height:100%;object-fit:cover}
+.it figure.sw{background:var(--deep);aspect-ratio:auto;padding:12px}
+.it figure.sw svg{display:block;width:100%;height:auto}
+.ticks{list-style:none;margin:26px 0 0;padding:0}
+.ticks li{position:relative;padding:10px 0 10px 34px;border-bottom:1px solid var(--line);color:#33434f}
+.ticks li::before{content:"";position:absolute;left:4px;top:17px;width:14px;height:8px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
+.chips2{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:24px 0 0;padding:0}
+.chips2 li{background:var(--panel);border-radius:999px;padding:8px 16px;font-weight:500;color:var(--navy)}
+@media(max-width:900px){.it{grid-template-columns:1fr}}
+.steps.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:860px){.steps.n3{grid-template-columns:1fr}}
+.more{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.more .sv{grid-column:auto;min-height:300px;padding:22px}
+.more .sv:nth-child(-n+2){grid-column:auto;min-height:300px}
+.more .sv h3{font-size:22px}
+@media(max-width:980px){.more{grid-template-columns:1fr 1fr}.more .sv:first-child{grid-column:auto}}
+@media(max-width:560px){.more{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.sw .mv{display:none}}
+
+/* contenuti Monero */
+.lead2{font-size:clamp(17px,1.4vw,19px);color:#33434f;margin-top:18px;max-width:62ch}
+.lt .lead2{color:#c4d6e4}
+.note{margin-top:18px;font-size:14px;line-height:1.5;color:var(--mut);max-width:80ch}
+.lt .note,.note.lt{color:#a8bccb}
+.certband{padding:40px 0;border-bottom:1px solid var(--line)}
+.certband .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px}
+.certband b{display:block;font:600 20px/1.2 Outfit,sans-serif;color:var(--navy)}
+.certband span{display:block;margin-top:4px;color:var(--mut);font-size:15px;max-width:44ch}
+.logos{display:flex;align-items:center;gap:36px;flex-wrap:wrap}
+.logos img{height:64px;width:auto}
+.certsec{text-align:center}
+.certsec .logos{justify-content:center;margin-top:30px}
+.certsec .h2{margin-inline:auto}
+.certsec .intro{margin-inline:auto}
+.pr.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pr.c3 b{font-size:22px}
+@media(max-width:760px){.pr.c3{grid-template-columns:1fr}}
+.svx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.svx article{display:flex;flex-direction:column;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:22px;overflow:hidden}
+.svx figure{margin:0;aspect-ratio:3/2;overflow:hidden;background:#1b3447}
+.svx figure img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.svx article:hover figure img{transform:scale(1.05)}
+.svx .bd{padding:24px 26px 28px;display:flex;flex-direction:column;flex:1}
+.svx .k{font:600 13px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--yel)}
+.svx h3{color:#fff;font-size:clamp(24px,2.2vw,30px);margin-top:10px}
+.svx p{color:#c4d6e4;margin-top:10px}
+.svx ul{list-style:none;margin:18px 0 22px;padding:0}
+.svx li{position:relative;padding:6px 0 6px 26px;color:#e3edf4;font-size:15.5px;border-top:1px solid rgba(255,255,255,.1)}
+.svx li::before{content:"";position:absolute;left:2px;top:13px;width:12px;height:7px;border-left:2px solid var(--yel);border-bottom:2px solid var(--yel);transform:rotate(-45deg)}
+.svx .btn{margin-top:auto;align-self:flex-start}
+.svs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.svs a{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:18px;align-items:center;padding:16px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#fff;text-decoration:none;transition:background .3s}
+.svs a:hover{background:rgba(255,255,255,.12)}
+.svs img{width:120px;height:84px;object-fit:cover;border-radius:12px}
+.svs b{display:block;font:600 19px Outfit,sans-serif}
+.svs span{display:block;color:#c4d6e4;font-size:14.5px;margin-top:4px}
+.svs i{font-style:normal;color:var(--yel);font-size:22px}
+@media(max-width:980px){.svx{grid-template-columns:1fr}.svx article{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}.svx figure{aspect-ratio:auto;height:100%}}
+@media(max-width:700px){.svx article{display:flex}.svx figure{aspect-ratio:3/2}.svs{grid-template-columns:1fr}.svs a{grid-template-columns:84px minmax(0,1fr) auto}.svs img{width:84px;height:64px}}
+.sect.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.sect.c4 li:not(:nth-child(3n+1)){padding-left:0;border-left:0}
+.sect.c4 li{padding:30px 22px 32px 0}
+.sect.c4 li:not(:nth-child(4n+1)){padding-left:22px;border-left:1px solid var(--line)}
+.sect.c4 b{font-size:21px}
+.sect li span{font-size:15px}
+@media(max-width:980px){.sect.c4{grid-template-columns:1fr 1fr}.sect.c4 li,.sect.c4 li:not(:nth-child(4n+1)){padding:26px 18px 28px 0;border-left:0}.sect.c4 li:nth-child(2n){padding-left:18px;border-left:1px solid var(--line)}}
+@media(max-width:520px){.sect.c4{grid-template-columns:1fr}.sect.c4 li,.sect.c4 li:nth-child(2n){padding:22px 0;border-left:0}}
+.nums.n6{grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.nums.n6 div,.nums.n6 div+div{padding:26px 24px 30px 0;border-left:0;border-top:1px solid rgba(255,255,255,.2)}
+.nums.n6 dd{font-size:clamp(46px,5.6vw,80px)}
+.nums.n6 dd small{font-size:.42em;top:.25em}
+.nums dt b{display:block;color:#fff;font-weight:600;font-size:17px}
+.nums dt span{display:block;color:#c4d6e4;font-size:15px}
+@media(max-width:760px){.nums.n6{grid-template-columns:1fr 1fr}.nums.n6 div:nth-child(3){padding-left:0}}
+.numstrip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;margin-top:clamp(40px,6vh,64px);border-top:1px solid rgba(255,255,255,.18)}
+.numstrip div{padding:20px 14px 24px 0}
+.numstrip div+div{padding-left:18px;border-left:1px solid rgba(255,255,255,.18)}
+.numstrip b{display:block;font:600 clamp(24px,2.2vw,32px)/1 Outfit,sans-serif;color:#fff}
+.numstrip span{display:block;margin-top:6px;color:#b6cad9;font-size:14px;line-height:1.35}
+@media(max-width:980px){.numstrip{grid-template-columns:repeat(3,minmax(0,1fr))}.numstrip div:nth-child(4){padding-left:0;border-left:0}.numstrip div:nth-child(n+4){border-top:1px solid rgba(255,255,255,.18)}}
+@media(max-width:560px){.numstrip{grid-template-columns:1fr 1fr}.numstrip div:nth-child(n){padding-left:0;border-left:0;border-top:1px solid rgba(255,255,255,.18)}.numstrip div:nth-child(2n){padding-left:16px;border-left:1px solid rgba(255,255,255,.18)}}
+.pos{background:var(--yel);color:var(--deep)}
+.pos .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.pos .eyebrow{color:var(--deep)}.pos .eyebrow::before{background:var(--deep)}
+.pos h2{font-size:clamp(34px,4.6vw,60px);color:var(--deep);letter-spacing:-.02em}
+.pos p{font-size:18px;color:#1d2f3d}.pos p+p{margin-top:14px}
+@media(max-width:860px){.pos .wrap{grid-template-columns:1fr}}
+.rete{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.rete div{border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:24px;background:rgba(255,255,255,.04)}
+.rete b{display:block;font:600 22px/1.2 Outfit,sans-serif;color:#fff}
+.rete b em{font-style:normal;color:var(--yel)}
+.rete p{margin-top:8px;color:#c4d6e4;font-size:15.5px}
+@media(max-width:860px){.rete{grid-template-columns:1fr}}
+.cbul{list-style:none;margin:26px 0 0;padding:0}
+.cbul li{position:relative;padding:8px 0 8px 32px;color:#33434f}
+.cbul li::before{content:"";position:absolute;left:2px;top:15px;width:14px;height:8px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
+.fld select{font:16px/1.4 Inter,sans-serif;color:var(--ink);background:var(--panel);border:1.5px solid #8a9aa6;border-radius:12px;padding:14px 16px;width:100%}
+.fld select:focus-visible{outline:3px solid var(--yel);outline-offset:1px;border-color:var(--blue2)}
+.vok{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3vw,40px);box-shadow:0 30px 80px rgba(10,58,92,.12)}
+.vok .okb{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#e8f5ee;color:#0d5a36;font-size:26px;font-weight:700;margin-bottom:16px}
+.vok h3{font-size:26px}.vok p{margin-top:10px;color:#33434f}
+[hidden]{display:none!important}
+/* problema e soluzione */
+.ps{border-top:1px solid var(--line)}
+.ps .row{display:grid;grid-template-columns:1fr 40px 1fr;gap:16px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.ps .hd2{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);padding:14px 0}
+.ps .a{color:#5b6b77}
+.ps .b{font:600 19px/1.3 Outfit,sans-serif;color:var(--navy)}
+.ps i{font-style:normal;color:var(--blue);font-size:22px;text-align:center}
+@media(max-width:620px){.ps .row{grid-template-columns:1fr;gap:4px}.ps i{text-align:left;transform:rotate(90deg);width:22px}.ps .hd2{display:none}}
+.steps.n5{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:1000px){.steps.n5{grid-template-columns:1fr 1fr 1fr;gap:36px 0}.steps.n5 li::after{display:none}}
+@media(max-width:620px){.steps.n5{grid-template-columns:1fr}}
+.steps.n3 li::after{display:block}
+@media(max-width:860px){.steps.n3 li::after{display:none}}
+.act.num li{position:relative}
+.act.num .n{font:600 14px Outfit,sans-serif;color:var(--blue2);display:block;margin-bottom:12px}
+.goods{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:26px 0 0;padding:0}
+.goods li{background:var(--deep);color:#fff;border-radius:999px;padding:8px 18px;font-weight:500}
+/* consulenza */
+.prob{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0}
+.prob li{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+.prob li::before{content:"";flex:none;width:28px;height:28px;border-radius:50%;background:#fdecea url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b3261e' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M8 8l8 8M16 8l-8 8'/%3E%3C/svg%3E") center/16px no-repeat}
+.prob span{font-weight:500;color:var(--navy)}
+@media(max-width:860px){.prob{grid-template-columns:1fr}}
+.offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border-radius:26px;overflow:hidden;background:var(--deep);color:#fff}
+.offer .l{padding:clamp(28px,4vw,52px)}
+.offer .r{padding:clamp(28px,4vw,52px);background:rgba(255,255,255,.05);border-left:1px solid rgba(255,255,255,.1)}
+.offer .k{font:600 13px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--yel)}
+.offer h3{color:#fff;font-size:clamp(30px,3.4vw,44px);margin-top:10px}
+.offer p{color:#c4d6e4;margin-top:12px}
+.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-top:24px}
+.price b{font:600 clamp(40px,4.6vw,60px)/1 Outfit,sans-serif;color:var(--yel);letter-spacing:-.02em}
+.price span{color:#e3edf4;font-weight:500}
+.offer .rule{margin-top:22px;padding:16px 18px;border-radius:14px;background:rgba(242,183,5,.12);border:1px solid rgba(242,183,5,.35);color:#f4e3a8;font-size:15px}
+.offer .btn{margin-top:26px}
+@media(max-width:860px){.offer{grid-template-columns:1fr}.offer .r{border-left:0;border-top:1px solid rgba(255,255,255,.1)}}
+.ab{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;margin-top:18px}
+.ab>div{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3vw,36px)}
+.ab h3{display:flex;align-items:center;gap:12px;font-size:24px}
+.ab h3 i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--deep);color:var(--yel);font:600 16px Outfit,sans-serif;font-style:normal}
+.ab h4{margin:22px 0 8px;font:600 13px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--blue2)}
+.ab ul{list-style:none;margin:0;padding:0}
+.ab li{position:relative;padding:7px 0 7px 26px;border-top:1px solid var(--line);color:#33434f;font-size:15.5px}
+.ab li::before{content:"";position:absolute;left:2px;top:15px;width:12px;height:7px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
+.ab .two{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+@media(max-width:980px){.ab{grid-template-columns:1fr}}
+@media(max-width:560px){.ab .two{grid-template-columns:1fr}}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.plan{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3vw,36px)}
+.plan.dk2{background:var(--deep);color:#fff;border-color:var(--deep)}
+.plan h3{font-size:clamp(24px,2.4vw,30px)}
+.plan.dk2 h3{color:#fff}
+.plan .sub2{margin-top:6px;color:var(--mut)}
+.plan.dk2 .sub2{color:#c4d6e4}
+.plan .price b{color:var(--blue2)}
+.plan.dk2 .price b{color:var(--yel)}
+.plan .price span{color:var(--mut)}
+.plan.dk2 .price span{color:#c4d6e4}
+.plan .tag2{display:inline-block;margin-top:16px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--blue2)}
+.plan.dk2 .tag2{color:var(--yel)}
+.plan ul{list-style:none;margin:16px 0 24px;padding:0}
+.plan li{position:relative;padding:8px 0 8px 26px;border-top:1px solid var(--line);font-size:15.5px;color:#33434f}
+.plan.dk2 li{border-color:rgba(255,255,255,.12);color:#e3edf4}
+.plan li::before{content:"";position:absolute;left:2px;top:16px;width:12px;height:7px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
+.plan.dk2 li::before{border-color:var(--yel)}
+.plan .btn{margin-top:auto;align-self:flex-start}
+.canone{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;border-radius:20px;padding:22px 26px;background:var(--panel);border:1px solid var(--line)}
+.canone b{font:600 20px Outfit,sans-serif;color:var(--navy)}
+.canone p{color:#33434f;margin-top:4px}
+@media(max-width:860px){.plans{grid-template-columns:1fr}}
+.dash{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(20px,3vw,36px);box-shadow:0 30px 80px rgba(10,58,92,.1)}
+.dash .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;align-items:baseline;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.dash .top b{font:600 18px Outfit,sans-serif;color:var(--navy)}
+.dash .ill{display:inline-block;background:#fff4d1;color:#6b5100;border:1px solid #f2d27a;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
+.dash .per{width:100%;font-size:14px;color:var(--mut)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0}
+.kpis div{background:var(--panel);border-radius:16px;padding:16px}
+.kpis span{display:block;font-size:14px;color:var(--mut)}
+.kpis b{display:block;margin-top:6px;font:600 clamp(22px,2.2vw,30px)/1.1 Outfit,sans-serif;color:var(--navy)}
+.kpis b small{font:500 15px Inter,sans-serif;color:var(--mut)}
+@media(max-width:760px){.kpis{grid-template-columns:1fr 1fr}}
+.tbl{overflow-x:auto}
+.tbl table{width:100%;border-collapse:collapse;font-size:15px;min-width:460px}
+.tbl caption{text-align:left;font:600 16px Outfit,sans-serif;color:var(--navy);padding-bottom:10px}
+.tbl caption small{display:block;font:400 13.5px Inter,sans-serif;color:var(--mut)}
+.tbl th,.tbl td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+.tbl th:first-child,.tbl td:first-child{text-align:left}
+.tbl th{font-weight:600;color:var(--mut);font-size:13.5px}
+.p15{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,4vw,64px);align-items:center}
+.p15 .big{font:600 clamp(80px,11vw,150px)/.9 Outfit,sans-serif;color:var(--yel);letter-spacing:-.04em}
+.p15 .big small{display:block;font:500 18px/1.3 Inter,sans-serif;letter-spacing:0;color:#fff;margin-top:12px}
+.warn{margin-top:20px;padding:16px 18px;border-left:3px solid var(--yel);background:rgba(255,255,255,.06);border-radius:0 12px 12px 0;color:#e3edf4;font-size:15px}
+.chips3{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:22px 0 0;padding:0}
+.chips3 li{border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:7px 16px;color:#fff;font-size:15px}
+@media(max-width:860px){.p15{grid-template-columns:1fr}}
+/* casi studio */
+.cs{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,4vw,64px);align-items:start}
+.cs figure{margin:0 0 24px;border-radius:22px;overflow:hidden;aspect-ratio:16/9;background:#9aa6ad;position:relative}
+.cs figure img{width:100%;height:100%;object-fit:cover}
+.cs figure figcaption{position:absolute;left:16px;top:16px;background:var(--yel);color:var(--deep);border-radius:999px;padding:6px 14px;font:600 13px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.cs h3{font-size:clamp(22px,2vw,26px);margin-top:8px}
+.cs .prose{margin-top:14px}
+.res3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.res3 div{background:var(--deep);color:#fff;border-radius:16px;padding:18px}
+.res3 b{display:block;font:600 clamp(22px,2.2vw,30px)/1.05 Outfit,sans-serif;color:var(--yel)}
+.res3 span{display:block;margin-top:6px;font-size:14px;color:#c4d6e4}
+@media(max-width:900px){.cs{grid-template-columns:1fr}}
+@media(max-width:520px){.res3{grid-template-columns:1fr}}
+.form.pdf{grid-template-columns:1fr}
+.ftt.f4{grid-template-columns:minmax(0,1.2fr) repeat(3,minmax(0,1fr))}
+.trust.t3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:860px){.ftt.f4{grid-template-columns:1fr 1fr}.ftt.f4>div:first-child{grid-column:1/-1}}
+@media(max-width:560px){.trust.t3{grid-template-columns:1fr}.trust.t3 div{padding-left:0!important;border-left:0!important;border-top:1px solid rgba(255,255,255,.18)}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Vai al contenuto</a>
-<header class="hd" id="hd">
-  <div class="wrap hdw">
-    <a class="logo" href="#top" aria-label="Logi83, torna all'inizio"><svg viewBox="100 153 386 380" aria-hidden="true"><path fill="currentColor" d="M265 153 289 195 173 397H220L196 440H100Z"/><path fill="currentColor" d="M321 245 345 287 229 489H461L486 532H156Z"/></svg><b>LOGI83</b></a>
-    <nav aria-label="Menu principale" style="display:contents">
-      <ul class="nv">
-        <li><a href="#chi-siamo">Chi siamo</a></li>
-        <li><a href="#servizi">Servizi</a></li>
-        <li><a href="#metodo">Metodo</a></li>
-        <li><a href="#sedi">Sedi</a></li>
-        <li><a href="#logisticlab">LogisticLab</a></li>
-        <li><a href="#lavora-con-noi">Lavora con noi</a></li>
-      </ul>
-    </nav>
-    <a class="btn" href="#contatti">Contattaci</a>
-    <button type="button" class="burg" aria-expanded="false" aria-controls="drw" aria-label="Apri il menu"><i></i></button>
-  </div>
-</header>
-<div class="drw" id="drw">
-  <nav aria-label="Menu principale (telefono)">
-    <ul>
-      <li><a href="#chi-siamo">Chi siamo</a></li>
-      <li><a href="#servizi">Servizi</a></li>
-      <li><a href="#metodo">Metodo</a></li>
-      <li><a href="#settori">Settori</a></li>
-      <li><a href="#sedi">Sedi</a></li>
-      <li><a href="#logisticlab">LogisticLab</a></li>
-      <li><a href="#lavora-con-noi">Lavora con noi</a></li>
-      <li><a href="#faq">Domande frequenti</a></li>
-      <li><a href="#contatti">Contatti</a></li>
-    </ul>
-  </nav>
-  <a class="btn yel" href="tel:+3905741940340">Chiama +39 0574 19 40340</a>
-  <p>info@logi83srl.it · Viale Montegrappa 306, 59100 Prato</p>
-</div>
-
+<header class="hd" id="hd"><div class="wrap hdw"><a class="logo" href="#top" aria-label="Logi83, torna all’inizio"><svg viewBox="100 153 386 380" aria-hidden="true"><path fill="currentColor" d="M265 153 289 195 173 397H220L196 440H100Z"/><path fill="currentColor" d="M321 245 345 287 229 489H461L486 532H156Z"/></svg><b>LOGI83</b></a><nav aria-label="Menu principale" style="display:contents"><ul class="nv"><li><a href="#chi-siamo">Cosa facciamo</a></li><li><a href="#servizi">Servizi</a></li><li><a href="#metodo">Metodo</a></li><li><a href="#settori">Settori</a></li><li><a href="#logisticlab">LogisticLab</a></li><li><a href="#lavora-con-noi">Lavora con noi</a></li></ul></nav><a class="btn" href="#contatti">Richiedi una valutazione</a><button type="button" class="burg" aria-expanded="false" aria-controls="drw" aria-label="Apri il menu"><i></i></button></div></header>
+<div class="drw" id="drw"><nav aria-label="Menu principale (telefono)"><ul><li><a href="#chi-siamo">Cosa facciamo</a></li><li><a href="#servizi">Servizi</a></li><li><a href="#metodo">Metodo</a></li><li><a href="#settori">Settori</a></li><li><a href="#logisticlab">LogisticLab</a></li><li><a href="#lavora-con-noi">Lavora con noi</a></li><li><a href="#numeri">Logi83 in numeri</a></li><li><a href="#contatti">Contatti</a></li></ul></nav><a class="btn yel" href="tel:+3905741940340">Chiama +39 0574 19 40340</a><p>info@logi83srl.it · Viale Migliore di Cino, 2 – 59100 Prato</p></div>
 <main id="main">
 <section class="hero" id="top" aria-labelledby="h1">
-  <img src="/img/foto/squadra-1024.webp" srcset="/img/foto/squadra-480.webp 480w, /img/foto/squadra-768.webp 768w, /img/foto/squadra-1024.webp 1024w, /img/foto/squadra-1536.webp 1536w" sizes="100vw" width="1536" height="1024" alt="Una capoturno con il tablet e due colleghi in gilet ad alta visibilità camminano sul percorso pedonale del magazzino" fetchpriority="high" decoding="async">
+  <img src="/img/foto/squadra-1024.webp" srcset="/img/foto/squadra-480.webp 480w, /img/foto/squadra-768.webp 768w, /img/foto/squadra-1024.webp 1024w, /img/foto/squadra-1536.webp 1536w" sizes="100vw" width="1536" height="1024" alt="Una capoturno con il tablet e due colleghi in gilet ad alta visibilità camminano sul percorso pedonale del magazzino" fetchpriority="high" decoding="async" style="object-position:60% 30%">
   <div class="wrap">
-    <span class="eyebrow hi">Outsourcing logistico · Prato, dal 2007</span>
-    <h1 id="h1" class="hi" style="--d:1">Progettiamo efficienza, <em>insieme.</em></h1>
-    <p class="lead hi" style="--d:2">Gestiamo magazzini conto terzi, deposito merci e servizi logistici per aziende di tutta Italia. Potete affidarci tutto il magazzino o una parte del lavoro: noi mettiamo persone, mezzi e un metodo misurabile.</p>
-    <div class="ctas hi" style="--d:3"><a class="btn yel" href="#contatti">Contattaci <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn line" href="#servizi">Scopri i servizi</a></div>
+    <span class="eyebrow hi">LOGI83 · Logistica per la crescita</span>
+    <h1 id="h1" class="hi" style="--d:1">Progettiamo lo spazio per la <em>tua crescita.</em></h1>
+    <p class="lead hi" style="--d:2">Affianchiamo le imprese nella gestione e nell’evoluzione della logistica: misuriamo le performance, organizziamo le operations e mettiamo a disposizione spazi e competenze per sostenere la crescita del business.</p>
+    <div class="ctas hi" style="--d:3"><a class="btn yel" href="#servizi">Scopri i nostri servizi <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn line" href="#contatti">Parla con LOGI83</a></div>
     <div class="trust hi" style="--d:4">
-      <div><b>600</b><span>persone al lavoro</span></div>
-      <div><b>50+</b><span>magazzini gestiti</span></div>
-      <div><b>15</b><span>sedi in 6 regioni</span></div>
+      <div><b>20+ anni</b><span>di esperienza nei magazzini</span></div>
+      <div><b>450</b><span>risorse operative</span></div>
+      <div><b>30</b><span>magazzini gestiti in outsourcing</span></div>
       <div><b>ISO 9001</b><span>qualità certificata</span></div>
     </div>
   </div>
 </section>
 
-<div class="mq" aria-hidden="true"><ul><li>Food &amp; Beverage</li><li>Fashion</li><li>Arredamento</li><li>Cosmetica</li><li>E-commerce</li><li>Logistica di produzione</li><li>Deposito merci</li><li>Picking</li><li>Spedizioni</li><li>Food &amp; Beverage</li><li>Fashion</li><li>Arredamento</li><li>Cosmetica</li><li>E-commerce</li><li>Logistica di produzione</li><li>Deposito merci</li><li>Picking</li><li>Spedizioni</li></ul></div>
+<div class="mq" aria-hidden="true"><ul><li>Moda e lusso</li><li>Vino e bevande</li><li>Arredamento e design</li><li>Meccanica e componentistica</li><li>Industria manifatturiera</li><li>Grande distribuzione</li><li>E-commerce</li><li>Spedizioni aeree, marittime e corrieri</li><li>Moda e lusso</li><li>Vino e bevande</li><li>Arredamento e design</li><li>Meccanica e componentistica</li><li>Industria manifatturiera</li><li>Grande distribuzione</li><li>E-commerce</li><li>Spedizioni aeree, marittime e corrieri</li></ul></div>
+
+<section class="certband" aria-label="Certificazioni e associazioni"><div class="wrap"><div><b>Un partner su cui contare.</b><span>Certificazioni e riconoscimenti che attestano il nostro impegno verso standard elevati.</span></div><div class="logos"><img src="/img/loghi/bv.webp" width="240" height="110" alt="Bureau Veritas Certification – ISO 9001" loading="lazy" decoding="async"><img src="/img/loghi/accredia.webp" width="95" height="120" alt="Accredia" loading="lazy" decoding="async"><img src="/img/loghi/confindustria.webp" width="240" height="110" alt="Confindustria Firenze" loading="lazy" decoding="async"></div></div></section>
 
 <section class="sec" id="chi-siamo" aria-labelledby="h-chi">
   <div class="wrap about">
     <div class="ph rv">
-      <figure class="a"><img src="/img/foto/soppalco-1024.webp" srcset="/img/foto/soppalco-480.webp 480w, /img/foto/soppalco-768.webp 768w, /img/foto/soppalco-1024.webp 1024w" sizes="(max-width: 900px) 80vw, 520px" width="1536" height="1024" alt="Tre persone osservano dal soppalco il magazzino: carrelli elevatori al lavoro, pallet e camion alle baie di carico" loading="lazy" decoding="async"></figure>
+      <figure class="a"><img src="/img/foto/soppalco-1024.webp" srcset="/img/foto/soppalco-480.webp 480w, /img/foto/soppalco-768.webp 768w, /img/foto/soppalco-1024.webp 1024w" sizes="(max-width: 900px) 80vw, 520px" width="1536" height="1024" alt="Tre persone osservano dal soppalco il magazzino: carrelli elevatori al lavoro, pallet e camion alle baie di carico" loading="lazy" decoding="async" style="object-position:50% 40%"></figure>
       <figure class="b"><img src="/img/foto/riunione-480.webp" width="480" height="320" alt="Due manager e un responsabile di magazzino discutono il piano di carico dei camion" loading="lazy" decoding="async" style="object-position:50% 40%"></figure>
-      <div class="badge"><div><b>2007</b><span>l'anno in cui<br>nasce Logi83</span></div></div>
+      <div class="badge"><div><b>20+</b><span>anni nella gestione<br>di magazzini</span></div></div>
     </div>
     <div>
-      <div class="rv">
-        <span class="eyebrow">Chi siamo</span>
-        <h2 class="h2" id="h-chi">Facciamo funzionare i magazzini <em>dei nostri clienti</em></h2>
+      <span class="eyebrow">Cosa fa LOGI83</span>
+      <h2 class="h2" id="h-chi">La logistica non deve limitare <em>la crescita della tua impresa.</em></h2>
+      <div class="prose">
+        <p>Ogni azienda ha esigenze logistiche diverse. C’è chi deve capire dove si generano inefficienze, chi vuole affidare all’esterno la gestione del magazzino e chi ha bisogno di nuovi spazi per stoccare e movimentare le proprie merci.</p>
+        <p>LOGI83 affianca le imprese con competenze operative, organizzazione e soluzioni flessibili, progettate intorno alle esigenze del business.</p>
       </div>
-      <div class="prose rv" style="--d:1">
-        <p>Logi83 – Servizi Outsourcing è una società di Prato specializzata in outsourcing logistico e organizzazione del magazzino. Le aziende ci affidano il loro magazzino, o una parte del lavoro: ricevimento, stoccaggio, picking, preparazione degli ordini e spedizione.</p>
-        <p>Mettiamo persone formate, mezzi e un metodo, e misuriamo il servizio con indicatori concordati commessa per commessa.</p>
-      </div>
-      <p class="quote rv" style="--d:2">Competenze tecniche, affidabilità e garanzia di efficienza al servizio dei processi logistici dei nostri clienti.</p>
-      <div class="certs rv" style="--d:3">
-        <span>Qualità certificata UNI EN ISO 9001:2015 · Associati a Confindustria Firenze</span>
-        <img src="/img/loghi/bv.webp" width="240" height="110" alt="Bureau Veritas Certification, ISO 9001" loading="lazy" decoding="async">
-        <img src="/img/loghi/accredia.webp" width="95" height="120" alt="Accredia" loading="lazy" decoding="async">
-        <img src="/img/loghi/confindustria.webp" width="240" height="110" alt="Confindustria Firenze" loading="lazy" decoding="async">
-      </div>
+      <ol class="pr c3" style="margin-top:28px">
+        <li><b>Misurare le performance</b></li>
+        <li><b>Organizzare le operations</b></li>
+        <li><b>Mettere a disposizione spazi</b></li>
+      </ol>
     </div>
   </div>
 </section>
 
-<section class="sec vals" id="valori" aria-labelledby="h-val">
-  <div class="wrap">
-    <div class="shd">
-      <div class="rv"><span class="eyebrow">Mission e valori</span><h2 class="h2" id="h-val">Crediamo nei benefici <em>dell'outsourcing</em></h2></div>
-      <p class="intro rv" style="--d:1">Per questo strutturiamo i nostri servizi intorno alla piena soddisfazione del cliente, in trasparenza verso il mercato e verso i nostri partner.</p>
-    </div>
-    <div class="mv">
-      <div class="rv"><span>Mission</span><p>Mettere competenze tecniche, affidabilità e garanzia di efficienza al servizio dei processi logistici dei nostri clienti.</p></div>
-      <div class="rv" style="--d:1"><span>Vision</span><p>Magazzini che migliorano ogni giorno, perché ascoltiamo le esigenze dei clienti, anche quelle non dette, e le trasformiamo in processi misurabili.</p></div>
-    </div>
-    <ol class="pr">
-      <li class="rv"><b>Il cliente al centro</b><p>Procedure pensate per ottimizzare il servizio e prevenire le inefficienze. Accordi chiari, termini rispettati, reclami risolti in modo tempestivo.</p></li>
-      <li class="rv" style="--d:1"><b>Rispetto delle regole</b><p>Legislazione vigente e norma UNI EN ISO 9001:2015, con la formazione richiesta dalla legge e da ogni commessa.</p></li>
-      <li class="rv" style="--d:2"><b>Leadership e comunicazione</b><p>Informazione e formazione di tutti i lavoratori, e un dialogo aperto con clienti, fornitori e parti interessate.</p></li>
-      <li class="rv" style="--d:3"><b>Miglioramento continuo</b><p>Valutazione sistematica di rischi e opportunità, monitoraggio dei processi e riesame periodico.</p></li>
-    </ol>
-  </div>
-</section>
 <section class="sec svcs lt" id="servizi" aria-labelledby="h-svc">
   <div class="wrap">
     <div class="shd">
-      <div class="rv"><span class="eyebrow">Servizi</span><h2 class="h2" id="h-svc">Dal deposito al software, <em>un solo partner</em></h2></div>
-      <p class="intro rv" style="--d:1">Potete affidarci tutto il magazzino o una parte del lavoro. In entrambi i casi misuriamo il servizio con gli stessi indicatori.</p>
+      <div><span class="eyebrow">I servizi LOGI83</span><h2 class="h2" id="h-svc">Tre soluzioni per far crescere <em>la tua logistica.</em></h2></div>
+      <p class="intro">Dal miglioramento delle performance alla gestione operativa, fino agli spazi per le tue merci: troviamo la soluzione più adatta alla tua impresa.</p>
     </div>
-    <div class="bento">
-      <a class="sv rv" style="--d:0" href="/servizi/logistica-e-deposito-merci"><img src="/img/foto/corsia-768.webp" srcset="/img/foto/corsia-480.webp 480w, /img/foto/corsia-768.webp 768w, /img/foto/corsia-1024.webp 1024w" sizes="(max-width: 620px) calc(100vw - 40px), (max-width: 980px) 50vw, 610px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 55%"><span class="no">01</span><h3>Logistica e deposito merci</h3><p>Ricevimento, stoccaggio e gestione delle scorte nei nostri depositi, con superfici dedicate a Mantova, Verona, Arezzo e Firenze.</p><span class="go">Scopri il servizio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="sv rv" style="--d:1" href="/servizi/logistica-in-outsourcing"><img src="/img/foto/coordinamento-768.webp" srcset="/img/foto/coordinamento-480.webp 480w, /img/foto/coordinamento-768.webp 768w, /img/foto/coordinamento-1024.webp 1024w" sizes="(max-width: 620px) calc(100vw - 40px), (max-width: 980px) 50vw, 610px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:45% 35%"><span class="no">02</span><h3>Logistica in outsourcing</h3><p>Gestiamo il vostro magazzino con persone nostre, processi condivisi e KPI concordati con voi.</p><span class="go">Scopri il servizio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="sv rv" style="--d:2" href="/servizi/consulenza-logistica"><img src="/img/foto/layout-768.webp" srcset="/img/foto/layout-480.webp 480w, /img/foto/layout-768.webp 768w" sizes="(max-width: 620px) calc(100vw - 40px), (max-width: 980px) 50vw, 400px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 45%"><span class="no">03</span><h3>Consulenza logistica</h3><p>Analisi dei flussi, layout e organizzazione del magazzino per aumentarne la redditività.</p><span class="go">Scopri il servizio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="sv rv" style="--d:0" href="/servizi/software-ai-per-la-logistica"><img src="/img/foto/pianificazione-768.webp" srcset="/img/foto/pianificazione-480.webp 480w, /img/foto/pianificazione-768.webp 768w" sizes="(max-width: 620px) calc(100vw - 40px), (max-width: 980px) 50vw, 400px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 40%"><span class="no">04</span><h3>Software AI per la logistica</h3><p>Pianifica persone e attività leggendo i dati di ERP, WMS, gestionale HR ed e-commerce, senza sostituire i vostri sistemi.</p><span class="go">Scopri il servizio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="sv rv" style="--d:1" href="/servizi/logistica-per-ecommerce"><img src="/img/foto/imballo-768.webp" srcset="/img/foto/imballo-480.webp 480w, /img/foto/imballo-768.webp 768w" sizes="(max-width: 620px) calc(100vw - 40px), (max-width: 980px) 50vw, 400px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 40%"><span class="no">05</span><h3>Logistica per e-commerce</h3><p>Stoccaggio, picking, imballo e spedizione degli ordini del vostro shop, anche con confezioni personalizzate.</p><span class="go">Scopri il servizio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="cosa-facciamo" aria-labelledby="h-det">
-  <div class="wrap">
-    <div class="shd">
-      <div class="rv"><span class="eyebrow">Nel dettaglio</span><h2 class="h2" id="h-det">Cosa comprende <em>ogni servizio</em></h2></div>
-      <p class="intro rv" style="--d:1">Aprite un servizio per vedere le attività che possiamo prendere in carico.</p>
-    </div>
-    <div class="acc rv">
-      <details id="svc-1" open><summary><span class="n">01</span><span><b>Logistica e deposito merci</b><small>Spazi, persone e controllo di ogni pallet, nei nostri depositi.</small></span><i aria-hidden="true"></i></summary><div class="bd"><ul><li><b>Ricevimento e controllo</b><span>Scarichiamo, controlliamo e registriamo ogni pallet in ingresso.</span></li><li><b>Stoccaggio e ubicazione</b><span>Le ubicazioni seguono la rotazione degli articoli.</span></li><li><b>Gestione delle scorte</b><span>Giacenze allineate al vostro WMS, con inventari e report periodici.</span></li><li><b>Picking e preparazione ordini</b><span>Preleviamo, controlliamo e imballiamo gli ordini.</span></li><li><b>Facchinaggio</b><span>Carico, scarico e movimentazione con personale formato.</span></li><li><b>Carico e trasporto</b><span>Carichiamo i mezzi e, se vi serve, seguiamo anche il trasporto.</span></li></ul><p>Superfici dedicate a Mantova, Verona, Arezzo e Firenze. Lavoriamo con il vostro WMS e con i flussi che avete già.</p><a class="btn" style="margin-top:22px" href="/servizi/logistica-e-deposito-merci">Pagina del servizio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></details>
-      <details id="svc-2"><summary><span class="n">02</span><span><b>Logistica in outsourcing</b><small>Il vostro magazzino gestito da noi, nei vostri spazi o nei nostri depositi.</small></span><i aria-hidden="true"></i></summary><div class="bd"><ul><li><b>Gestione completa</b><span>Ricevimento, stoccaggio, picking, preparazione ordini e spedizione.</span></li><li><b>Facchinaggio</b><span>Carico, scarico e movimentazione con personale formato.</span></li><li><b>Organico flessibile</b><span>Più persone nei picchi stagionali e nelle promozioni, senza assumere.</span></li><li><b>KPI e report</b><span>Indicatori concordati e report periodici: sapete quanto costa ogni attività.</span></li><li><b>Subentro graduale</b><span>Un piano di avvio condiviso, senza fermare il magazzino.</span></li><li><b>Un solo referente</b><span>Magazzino, facchinaggio e trasporti con un unico interlocutore.</span></li></ul><p>Siamo specializzati nella logistica di produzione, nella logistica alimentare e nella fashion supply chain.</p><a class="btn" style="margin-top:22px" href="/servizi/logistica-in-outsourcing">Pagina del servizio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></details>
-      <details id="svc-3"><summary><span class="n">03</span><span><b>Consulenza logistica</b><small>Un magazzino più efficiente e più redditizio, dal magazzino che avete a quello che vi serve.</small></span><i aria-hidden="true"></i></summary><div class="bd"><ul><li><b>Analisi dei flussi</b><span>Volumi, percorsi e tempi: dove si perde efficienza e quanto costa.</span></li><li><b>Layout e ubicazioni</b><span>Disposizione delle aree e delle scaffalature, ubicazioni per rotazione.</span></li><li><b>Segmentazione ABC-FMR</b><span>Articoli classificati per valore e frequenza di movimentazione.</span></li><li><b>KPI e controllo</b><span>Gli indicatori giusti per misurare il servizio, con report periodici.</span></li><li><b>Valutazione dell’outsourcing</b><span>Vi diciamo se e quanto conviene esternalizzare il magazzino.</span></li><li><b>Progettazione logistica</b><span>Assistenza nella progettazione di nuovi magazzini e processi.</span></li></ul><p>Potete applicare il progetto con il vostro personale, oppure affidarci la gestione in outsourcing.</p><a class="btn" style="margin-top:22px" href="/servizi/consulenza-logistica">Pagina del servizio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></details>
-      <details id="svc-4"><summary><span class="n">04</span><span><b>Software AI per la logistica</b><small>Un livello di pianificazione sopra i gestionali che avete già.</small></span><i aria-hidden="true"></i></summary><div class="bd"><ul><li><b>Dati dal WMS</b><span>Il lavoro di magazzino da pianificare.</span></li><li><b>Dati dall’ERP</b><span>Le informazioni del gestionale aziendale.</span></li><li><b>Dati dal gestionale HR</b><span>Le persone disponibili.</span></li><li><b>Dati dall’e-commerce</b><span>Gli ordini online, se ne avete.</span></li><li><b>Pianificazione</b><span>Il software incrocia i dati e propone il piano.</span></li><li><b>Piano di persone e attività</b><span>Chi fa cosa, e quando.</span></li></ul><p>Non sostituisce ERP, WMS e gestionale HR: ne acquisisce i dati. Nessuna migrazione, i vostri sistemi restano quelli di oggi.</p><a class="btn" style="margin-top:22px" href="/servizi/software-ai-per-la-logistica">Pagina del servizio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></details>
-      <details id="svc-5"><summary><span class="n">05</span><span><b>Logistica per e-commerce</b><small>Dallo stoccaggio al pacco pronto per il corriere, collegati al vostro shop.</small></span><i aria-hidden="true"></i></summary><div class="bd"><ul><li><b>Collegamento allo shop</b><span>Gli ordini arrivano in automatico dalla piattaforma e-commerce.</span></li><li><b>Stoccaggio</b><span>Riceviamo e ubichiamo la merce, giacenze sempre aggiornate.</span></li><li><b>Picking e imballo</b><span>Prepariamo e controlliamo ogni ordine.</span></li><li><b>Confezioni personalizzate</b><span>Pacchi che vi somigliano, con il vostro marchio.</span></li><li><b>Spedizione</b><span>Il pacco pronto per il corriere.</span></li><li><b>Resi</b><span>Gestione dei resi e rimessa a stock.</span></li></ul><p>Voi pensate a vendere, al resto pensiamo noi.</p><a class="btn" style="margin-top:22px" href="/servizi/logistica-per-ecommerce">Pagina del servizio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></details>
-    </div>
+    <div class="svx"><article><figure><img src="/img/foto/layout-1024.webp" srcset="/img/foto/layout-480.webp 480w, /img/foto/layout-768.webp 768w, /img/foto/layout-1024.webp 1024w, /img/foto/layout-1536.webp 1536w" sizes="(max-width: 980px) 50vw, 400px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 40%"></figure><div class="bd"><span class="k">01 / Consulenza logistica</span><h3>Misura. Comprendi. Migliora.</h3><p>Analizziamo produttività, costi e processi del tuo magazzino per individuare le inefficienze e costruire un percorso concreto di miglioramento.</p><ul><li>Analisi dei processi</li><li>Misurazione della produttività</li><li>Controllo dei costi</li><li>Analisi delle scorte e dei percorsi</li><li>Piano di miglioramento</li></ul><a class="btn yel" href="/servizi/consulenza-logistica">Scopri la Consulenza Logistica <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article><article><figure><img src="/img/foto/coordinamento-1024.webp" srcset="/img/foto/coordinamento-480.webp 480w, /img/foto/coordinamento-768.webp 768w, /img/foto/coordinamento-1024.webp 1024w, /img/foto/coordinamento-1536.webp 1536w" sizes="(max-width: 980px) 50vw, 400px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 40%"></figure><div class="bd"><span class="k">02 / Logistica in outsourcing</span><h3>La gestione logistica, nelle mani giuste.</h3><p>Affidaci la gestione delle attività logistiche: organizziamo persone, processi e operations per garantire continuità, controllo e flessibilità.</p><ul><li>Gestione operativa del magazzino</li><li>Organizzazione del personale</li><li>Coordinamento delle attività</li><li>Gestione dei flussi</li><li>Monitoraggio della produttività</li></ul><a class="btn yel" href="/servizi/logistica-in-outsourcing">Scopri la Logistica in Outsourcing <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article><article><figure><img src="/img/foto/corsia-1024.webp" srcset="/img/foto/corsia-480.webp 480w, /img/foto/corsia-768.webp 768w, /img/foto/corsia-1024.webp 1024w, /img/foto/corsia-1536.webp 1536w" sizes="(max-width: 980px) 50vw, 400px" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 40%"></figure><div class="bd"><span class="k">03 / Deposito merci</span><h3>Più spazio per le tue opportunità.</h3><p>Mettiamo a disposizione spazi logistici e servizi di deposito per gestire le tue merci, liberare capacità produttiva e accompagnare la crescita dei volumi.</p><ul><li>Deposito merci</li><li>Stoccaggio</li><li>Gestione del prodotto finito</li><li>Preparazione e movimentazione</li><li>Flessibilità in funzione dei volumi</li></ul><a class="btn yel" href="/servizi/logistica-e-deposito-merci">Scopri Deposito Merci <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article></div>
+    <div class="svs"><a href="/servizi/logistica-per-ecommerce"><img src="/img/foto/imballo-480.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Logistica per e-commerce</b><span>Stoccaggio, picking, imballo e spedizione degli ordini del tuo shop.</span></span><i aria-hidden="true">→</i></a><a href="/servizi/software-ai-per-la-logistica"><img src="/img/foto/pianificazione-480.webp" width="480" height="320" alt="" loading="lazy" decoding="async"><span><b>Software AI per la logistica</b><span>Pianifica persone e attività con i dati dei sistemi che usi già.</span></span><i aria-hidden="true">→</i></a></div>
   </div>
 </section>
 
 <section class="sec" id="metodo" aria-labelledby="h-met" style="background:var(--panel)">
   <div class="wrap">
     <div class="shd">
-      <div class="rv"><span class="eyebrow">Come lavoriamo</span><h2 class="h2" id="h-met">Dalla prima analisi <em>al servizio misurato</em></h2></div>
-      <p class="intro rv" style="--d:1">Lo stesso metodo per ogni servizio: capire il vostro magazzino, progettare, partire e misurare.</p>
+      <div><span class="eyebrow">Il metodo LOGI83</span><h2 class="h2" id="h-met">Non gestiamo soltanto spazi. <em>Progettiamo efficienza.</em></h2></div>
+      <p class="intro">Ogni progetto parte dalla comprensione delle esigenze operative. Analizziamo i processi, organizziamo le risorse e definiamo gli strumenti necessari per misurare e migliorare le performance.</p>
     </div>
-    <ol class="steps">
-      <li class="rv"><b>Analisi</b><p>Raccogliamo volumi, flussi e costi attuali del vostro magazzino.</p></li>
-      <li class="rv" style="--d:1"><b>Progetto</b><p>Disegniamo organizzazione, organico e KPI.</p></li>
-      <li class="rv" style="--d:2"><b>Avvio</b><p>Partiamo con un piano di subentro condiviso, senza fermare il magazzino.</p></li>
-      <li class="rv" style="--d:3"><b>Misura</b><p>Report periodici sugli indicatori concordati.</p></li>
+    <ol class="steps n3">
+      <li><b>Persone</b><p>Le competenze e l’organizzazione delle persone sono parte integrante delle performance logistiche.</p></li>
+      <li><b>Processi</b><p>Analizziamo e organizziamo attività, flussi e modalità operative.</p></li>
+      <li><b>Misurazione</b><p>Utilizziamo strumenti di controllo e KPI per monitorare la produttività e individuare le opportunità di miglioramento.</p></li>
     </ol>
-    <div class="cm">
-      <div class="a rv">
-        <span class="eyebrow" style="color:#9fcbec">Il modello di commessa</span>
-        <h3>Pensato per i magazzini che vogliono crescere</h3>
-        <p>Prendiamo in gestione il magazzino con persone, mezzi e processi nostri, e misuriamo il servizio con oltre 30 KPI di magazzino.</p>
-        <div class="req"><div><b>500.000 €</b><span>valore minimo annuo della commessa</span></div><div><b>2 anni</b><span>durata minima del contratto</span></div><div><b>WMS</b><span>un sistema di gestione del magazzino attivo</span></div></div>
-        <ul><li>Un servizio misurato su oltre 30 KPI, con report periodici</li><li>Persone formate su sicurezza, mezzi e procedure</li><li>Un solo referente per magazzino, facchinaggio e trasporti</li></ul>
-      </div>
-      <div class="b rv" style="--d:1">
-        <h3>Anche per i progetti più piccoli</h3>
-        <p>Se il vostro magazzino non raggiunge la soglia del modello di commessa, la consulenza logistica è il punto di partenza: progettiamo con voi e applicate il progetto con il vostro personale.</p>
-        <h3>E se poi volete esternalizzare</h3>
-        <p>Lo stesso progetto può diventare una commessa di logistica in outsourcing, gestita da noi.</p>
-        <div class="ctas"><a class="btn" href="#contatti">Parliamone <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="caso-studio" aria-labelledby="h-case">
-  <div class="wrap case">
-    <figure class="rv"><img src="/img/foto/layout-1024.webp" srcset="/img/foto/layout-480.webp 480w, /img/foto/layout-768.webp 768w, /img/foto/layout-1024.webp 1024w" sizes="(max-width: 900px) calc(100vw - 40px), 600px" width="1536" height="1024" alt="Due consulenti studiano la planimetria di un magazzino, con i flussi delle merci disegnati a colori" loading="lazy" decoding="async"><div class="big" aria-hidden="true">+33%<small>di efficienza in 12 mesi</small></div></figure>
-    <div class="rv" style="--d:1">
-      <span class="eyebrow">Caso studio</span>
-      <h2 class="h2" id="h-case">+33% di efficienza operativa <em>in 12 mesi</em></h2>
-      <div class="prose"><p>Un'azienda produttiva con un magazzino di materie prime elettriche, elettroniche e meccaniche: molte referenze, con frequenze di prelievo molto diverse tra loro.</p>
-      <p>Abbiamo razionalizzato il magazzino con la segmentazione ABC-FMR: ogni articolo è classificato per valore (A, B, C) e per frequenza di movimentazione (fast, medium, rare). Incrociando le due classi si decide dove ubicare ogni articolo e come organizzare i percorsi di prelievo.</p></div>
-      <div class="idx" role="img" aria-label="Indice di efficienza operativa: 100 all'avvio, 133 dopo 12 mesi"><div><span>Avvio</span><i style="--v:.752"></i><em>100</em></div><div><span>Dopo 12 mesi</span><i style="--v:1"></i><em>133</em></div></div>
-    </div>
-  </div>
-</section>
-<section class="sec nb lt" id="numeri" aria-labelledby="h-num">
-  <img src="/img/foto/corsia-1024.webp" srcset="/img/foto/corsia-768.webp 768w, /img/foto/corsia-1024.webp 1024w, /img/foto/corsia-1536.webp 1536w" sizes="100vw" width="1536" height="1024" alt="" loading="lazy" decoding="async">
-  <div class="wrap">
-    <div class="shd rv"><div><span class="eyebrow">Logi83 in numeri</span><h2 class="h2" id="h-num">I numeri di un <em>gruppo solido</em></h2></div></div>
-    <dl class="nums">
-      <div class="rv"><dt>Persone impiegate ogni giorno</dt><dd><span data-n="600">600</span></dd></div>
-      <div class="rv" style="--d:1"><dt>Mezzi di movimentazione</dt><dd><span data-n="450">450</span></dd></div>
-      <div class="rv" style="--d:2"><dt>Magazzini gestiti in Italia</dt><dd><span class="sr">oltre </span><span data-n="50">50</span><small aria-hidden="true">+</small></dd></div>
-      <div class="rv" style="--d:3"><dt>KPI di magazzino, con report periodici</dt><dd><span class="sr">oltre </span><span data-n="30">30</span><small aria-hidden="true">+</small></dd></div>
-    </dl>
   </div>
 </section>
 
 <section class="sec" id="settori" aria-labelledby="h-set">
   <div class="wrap">
     <div class="shd">
-      <div class="rv"><span class="eyebrow">Settori</span><h2 class="h2" id="h-set">Ogni filiera ha <em>i suoi ritmi</em></h2></div>
-      <p class="intro rv" style="--d:1">Siamo specializzati nella logistica di produzione, nella logistica alimentare e nella fashion supply chain: organizziamo il magazzino intorno a come lavora il vostro settore.</p>
+      <div><span class="eyebrow">Settori serviti</span><h2 class="h2" id="h-set">Esperienza in settori diversi. <em>Un metodo che si adatta alle tue esigenze.</em></h2></div>
+      <p class="intro">Da oltre 20 anni gestiamo magazzini per aziende italiane e brand internazionali, nei nostri magazzini o all’interno delle sedi dei clienti.</p>
     </div>
-    <ul class="sect">
-      <li class="rv" style="--d:0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg><b>Food &amp; Beverage</b><span>Lotti, scadenze e picchi stagionali</span></li>
-      <li class="rv" style="--d:1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><b>Abbigliamento e fashion</b><span>Collezioni, resi e capi appesi</span></li>
-      <li class="rv" style="--d:2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13"/><path d="M7 21v-8h10v8M7 17h10"/></svg><b>Arredamento</b><span>Colli voluminosi e consegne</span></li>
-      <li class="rv" style="--d:0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="m3.5 6 1.2 1.2L7 5M3.5 12l1.2 1.2L7 11M3.5 18l1.2 1.2L7 17"/></svg><b>Cosmetica</b><span>Tante referenze, confezioni curate</span></li>
-      <li class="rv" style="--d:1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.2a1 1 0 0 0 1 .8h9.6a1 1 0 0 0 1-.8L21 7H6"/></svg><b>E-commerce</b><span>Ordini singoli, spedizioni rapide</span></li>
-      <li class="rv" style="--d:2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18V9h6l3 5v4"/><path d="M15 4v14h6"/><circle cx="6" cy="18.5" r="1.8"/><circle cx="11" cy="18.5" r="1.8"/></svg><b>Logistica di produzione</b><span>Materie prime e rifornimento delle linee</span></li>
-    </ul>
+    <ul class="sect c4"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a2 2 0 1 1 2-2"/><path d="M12 7v1l-9 6.4A1.4 1.4 0 0 0 3.8 17h16.4a1.4 1.4 0 0 0 .8-2.6L12 8"/></svg><b>Moda e lusso</b><span>Gestione di capi e accessori di alto valore: controllo qualità, etichettatura, picking a capo, resi e spedizioni per negozi e online.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4v5c2 1 3 3 3 5v10H7V12c0-2 1-4 3-5z"/><path d="M7 14h10"/></svg><b>Vino e bevande</b><span>Stoccaggio di bottiglie e cartoni, preparazione ordini per distributori ed enoteche, gestione di lotti e picchi stagionali.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><path d="M2 13a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v5H2z"/><path d="M5 18v2M19 18v2"/></svg><b>Arredamento e design</b><span>Movimentazione di colli voluminosi e delicati, stoccaggio a lungo periodo e preparazione delle consegne.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9 7 7M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><b>Meccanica e componentistica</b><span>Gestione di codici numerosi, ricambi e semilavorati, con tracciabilità e alimentazione puntuale delle linee.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V10l6 3v-3l6 3V5h6v16z"/><path d="M7 17h2M12 17h2M17 17h2"/></svg><b>Industria manifatturiera</b><span>Logistica del prodotto finito e delle materie prime, magazzini interni o esterni allo stabilimento.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v11h16V10"/><path d="M3 10l2-6h14l2 6z"/><path d="M9 21v-6h6v6"/></svg><b>Grande distribuzione</b><span>Ricevimento, stoccaggio e preparazione ordini per punti vendita, con alti volumi e tempi di consegna stretti.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.2a1 1 0 0 0 1 .8h9.6a1 1 0 0 0 1-.8L21 7H6"/></svg><b>E-commerce</b><span>Evasione degli ordini online in giornata, imballaggio, gestione dei resi e picchi di vendita.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13.5 21 6l-5.5 14-3.2-5.3z"/><path d="M12.3 14.7 21 6"/></svg><b>Spedizioni aeree, marittime e corrieri</b><span>Gestione degli hub di spedizionieri e corrieri: ricevimento, smistamento, consolidamento e preparazione dei carichi in tempi stretti.</span></li></ul>
+  </div>
+</section>
+
+<section class="sec nb lt" id="numeri" aria-labelledby="h-num">
+  <img src="/img/foto/corsia-1024.webp" srcset="/img/foto/corsia-480.webp 480w, /img/foto/corsia-768.webp 768w, /img/foto/corsia-1024.webp 1024w, /img/foto/corsia-1536.webp 1536w" sizes="100vw" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 40%">
+  <div class="wrap">
+    <div class="shd"><div><span class="eyebrow">LOGI83 in numeri</span><h2 class="h2" id="h-num">Una struttura organizzata per <em>accompagnare la tua crescita.</em></h2></div></div>
+    <dl class="nums n6"><div class="rv" style="--d:0"><dt><b>Risorse</b><span>Competenze operative</span></dt><dd><span data-n="450">450</span></dd></div><div class="rv" style="--d:1"><dt><b>Fatturato</b><span>Dimensione aziendale</span></dt><dd><span data-n="25">25</span><small>mln €</small></dd></div><div class="rv" style="--d:2"><dt><b>Carrelli elevatori</b><span>Dotazioni per le operations</span></dt><dd><span data-n="300">300</span></dd></div><div class="rv" style="--d:0"><dt><b>Automezzi</b><span>Flotta aziendale</span></dt><dd><span data-n="15">15</span></dd></div><div class="rv" style="--d:1"><dt><b>Superficie complessiva</b><span>Dei 3 magazzini LOGI83</span></dt><dd><span data-n="25000">25.000</span><small>m²</small></dd></div><div class="rv" style="--d:2"><dt><b>Magazzini gestiti in outsourcing</b><span>Presso le sedi dei clienti</span></dt><dd><span data-n="30">30</span></dd></div></dl>
   </div>
 </section>
 
 <section class="sec sedi lt" id="sedi" aria-labelledby="h-sedi">
   <div class="wrap sedw">
-    <div class="map rv"><svg viewBox="0 0 320 256" role="img" aria-label="Mappa delle 15 sedi Logi83, collegate alla sede di Prato"><defs><pattern id="dt" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1" fill="#ffffff" fill-opacity=".13"/></pattern></defs><rect width="320" height="256" fill="url(#dt)"/><path id="mr1" d="M133.0 149.8Q150.1 92.7 127.2 37.5" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="3.7s" begin="-0.5s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr1"/></animateMotion></circle><path id="mr2" d="M133.0 149.8Q144.6 100.3 116.8 57.7" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="4.4s" begin="-1.0s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr2"/></animateMotion></circle><path id="mr3" d="M133.0 149.8Q142.4 119.9 124.1 94.4" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="5.1s" begin="-1.5s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr3"/></animateMotion></circle><path id="mr4" d="M133.0 149.8Q103.6 125.2 66.3 134.0" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="3.0s" begin="-2.0s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr4"/></animateMotion></circle><path id="mr5" d="M133.0 149.8Q129.2 145.7 123.6 146.2" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="3.7s" begin="-2.5s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr5"/></animateMotion></circle><path id="mr6" d="M133.0 149.8Q134.9 155.8 140.8 157.8" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="4.4s" begin="-3.0s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr6"/></animateMotion></circle><path id="mr7" d="M133.0 149.8Q111.9 146.5 96.5 161.4" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="5.1s" begin="-3.5s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr7"/></animateMotion></circle><path id="mr8" d="M133.0 149.8Q106.4 151.4 91.8 173.6" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="3.0s" begin="-4.0s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr8"/></animateMotion></circle><path id="mr9" d="M133.0 149.8Q145.7 175.1 173.6 180.1" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="3.7s" begin="-4.5s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr9"/></animateMotion></circle><path id="mr10" d="M133.0 149.8Q128.9 173.0 145.0 190.2" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="4.4s" begin="-5.0s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr10"/></animateMotion></circle><path id="mr11" d="M133.0 149.8Q113.2 190.3 133.5 230.5" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="5.1s" begin="-5.5s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr11"/></animateMotion></circle><path id="mr12" d="M133.0 149.8Q180.6 168.8 227.3 147.7" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="3.0s" begin="-6.0s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr12"/></animateMotion></circle><path id="mr13" d="M133.0 149.8Q170.5 175.1 213.3 160.6" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="3.7s" begin="-6.5s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr13"/></animateMotion></circle><path id="mr14" d="M133.0 149.8Q182.0 192.4 246.6 198.1" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="4.4s" begin="-7.0s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr14"/></animateMotion></circle><circle cx="133.0" cy="149.8" r="11" fill="#f2b705" fill-opacity=".18"/><circle cx="133.0" cy="149.8" r="6" fill="#f2b705" stroke="#0a3a5c" stroke-width="2"/><text x="140.0" y="153.8" text-anchor="start" fill="#fff" style="font:600 11px Inter,sans-serif">Prato</text><circle cx="127.2" cy="37.5" r="3.2" fill="#ffffff"/><text x="134.2" y="41.5" text-anchor="start" fill="#fff" style="font:500 11px Inter,sans-serif">Verona</text><circle cx="116.8" cy="57.7" r="3.2" fill="#ffffff"/><text x="109.8" y="61.7" text-anchor="end" fill="#fff" style="font:500 11px Inter,sans-serif">Mantova</text><circle cx="124.1" cy="94.4" r="3.2" fill="#ffffff"/><text x="131.1" y="98.4" text-anchor="start" fill="#fff" style="font:500 11px Inter,sans-serif">Modena</text><circle cx="66.3" cy="134.0" r="3.2" fill="#ffffff"/><text x="66.3" y="149.0" text-anchor="middle" fill="#fff" style="font:500 11px Inter,sans-serif">La Spezia</text><circle cx="123.6" cy="146.2" r="3.2" fill="#ffffff"/><circle cx="140.8" cy="157.8" r="3.2" fill="#ffffff"/><circle cx="96.5" cy="161.4" r="3.2" fill="#ffffff"/><circle cx="91.8" cy="173.6" r="3.2" fill="#ffffff"/><text x="84.8" y="177.6" text-anchor="end" fill="#fff" style="font:500 11px Inter,sans-serif">Livorno</text><circle cx="173.6" cy="180.1" r="3.2" fill="#ffffff"/><text x="180.6" y="184.1" text-anchor="start" fill="#fff" style="font:500 11px Inter,sans-serif">Arezzo</text><circle cx="145.0" cy="190.2" r="3.2" fill="#ffffff"/><circle cx="133.5" cy="230.5" r="3.2" fill="#ffffff"/><text x="140.5" y="234.5" text-anchor="start" fill="#fff" style="font:500 11px Inter,sans-serif">Grosseto</text><circle cx="227.3" cy="147.7" r="3.2" fill="#ffffff"/><text x="234.3" y="151.7" text-anchor="start" fill="#fff" style="font:500 11px Inter,sans-serif">Pesaro</text><circle cx="213.3" cy="160.6" r="3.2" fill="#ffffff"/><circle cx="246.6" cy="198.1" r="3.2" fill="#ffffff"/><text x="246.6" y="213.1" text-anchor="middle" fill="#fff" style="font:500 11px Inter,sans-serif">Tolentino</text></svg></div>
+    <div class="map"><svg viewBox="0 0 320 256" role="img" aria-label="Mappa delle 15 sedi Logi83, collegate alla sede di Prato"><defs><pattern id="dt" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1" fill="#ffffff" fill-opacity=".13"/></pattern></defs><rect width="320" height="256" fill="url(#dt)"/><path id="mr1" d="M133.0 149.8Q150.1 92.7 127.2 37.5" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="3.7s" begin="-0.5s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr1"/></animateMotion></circle><path id="mr2" d="M133.0 149.8Q144.6 100.3 116.8 57.7" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="4.4s" begin="-1.0s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr2"/></animateMotion></circle><path id="mr3" d="M133.0 149.8Q142.4 119.9 124.1 94.4" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="5.1s" begin="-1.5s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr3"/></animateMotion></circle><path id="mr4" d="M133.0 149.8Q103.6 125.2 66.3 134.0" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="3.0s" begin="-2.0s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr4"/></animateMotion></circle><path id="mr5" d="M133.0 149.8Q129.2 145.7 123.6 146.2" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="3.7s" begin="-2.5s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr5"/></animateMotion></circle><path id="mr6" d="M133.0 149.8Q134.9 155.8 140.8 157.8" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="4.4s" begin="-3.0s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr6"/></animateMotion></circle><path id="mr7" d="M133.0 149.8Q111.9 146.5 96.5 161.4" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="5.1s" begin="-3.5s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr7"/></animateMotion></circle><path id="mr8" d="M133.0 149.8Q106.4 151.4 91.8 173.6" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="3.0s" begin="-4.0s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr8"/></animateMotion></circle><path id="mr9" d="M133.0 149.8Q145.7 175.1 173.6 180.1" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="3.7s" begin="-4.5s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr9"/></animateMotion></circle><path id="mr10" d="M133.0 149.8Q128.9 173.0 145.0 190.2" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="4.4s" begin="-5.0s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr10"/></animateMotion></circle><path id="mr11" d="M133.0 149.8Q113.2 190.3 133.5 230.5" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="5.1s" begin="-5.5s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr11"/></animateMotion></circle><path id="mr12" d="M133.0 149.8Q180.6 168.8 227.3 147.7" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="3.0s" begin="-6.0s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr12"/></animateMotion></circle><path id="mr13" d="M133.0 149.8Q170.5 175.1 213.3 160.6" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="3.7s" begin="-6.5s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr13"/></animateMotion></circle><path id="mr14" d="M133.0 149.8Q182.0 192.4 246.6 198.1" fill="none" stroke="#8ec7ed" stroke-opacity=".45" stroke-width="1.2"/><circle class="mv" r="2.6" fill="#f2b705"><animateMotion dur="4.4s" begin="-7.0s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"><mpath href="#mr14"/></animateMotion></circle><circle cx="133.0" cy="149.8" r="11" fill="#f2b705" fill-opacity=".18"/><circle cx="133.0" cy="149.8" r="6" fill="#f2b705" stroke="#0a3a5c" stroke-width="2"/><text x="140.0" y="153.8" text-anchor="start" fill="#fff" style="font:600 11px Inter,sans-serif">Prato</text><circle cx="127.2" cy="37.5" r="3.2" fill="#ffffff"/><text x="134.2" y="41.5" text-anchor="start" fill="#fff" style="font:500 11px Inter,sans-serif">Verona</text><circle cx="116.8" cy="57.7" r="3.2" fill="#ffffff"/><text x="109.8" y="61.7" text-anchor="end" fill="#fff" style="font:500 11px Inter,sans-serif">Mantova</text><circle cx="124.1" cy="94.4" r="3.2" fill="#ffffff"/><text x="131.1" y="98.4" text-anchor="start" fill="#fff" style="font:500 11px Inter,sans-serif">Modena</text><circle cx="66.3" cy="134.0" r="3.2" fill="#ffffff"/><text x="66.3" y="149.0" text-anchor="middle" fill="#fff" style="font:500 11px Inter,sans-serif">La Spezia</text><circle cx="123.6" cy="146.2" r="3.2" fill="#ffffff"/><circle cx="140.8" cy="157.8" r="3.2" fill="#ffffff"/><circle cx="96.5" cy="161.4" r="3.2" fill="#ffffff"/><circle cx="91.8" cy="173.6" r="3.2" fill="#ffffff"/><text x="84.8" y="177.6" text-anchor="end" fill="#fff" style="font:500 11px Inter,sans-serif">Livorno</text><circle cx="173.6" cy="180.1" r="3.2" fill="#ffffff"/><text x="180.6" y="184.1" text-anchor="start" fill="#fff" style="font:500 11px Inter,sans-serif">Arezzo</text><circle cx="145.0" cy="190.2" r="3.2" fill="#ffffff"/><circle cx="133.5" cy="230.5" r="3.2" fill="#ffffff"/><text x="140.5" y="234.5" text-anchor="start" fill="#fff" style="font:500 11px Inter,sans-serif">Grosseto</text><circle cx="227.3" cy="147.7" r="3.2" fill="#ffffff"/><text x="234.3" y="151.7" text-anchor="start" fill="#fff" style="font:500 11px Inter,sans-serif">Pesaro</text><circle cx="213.3" cy="160.6" r="3.2" fill="#ffffff"/><circle cx="246.6" cy="198.1" r="3.2" fill="#ffffff"/><text x="246.6" y="213.1" text-anchor="middle" fill="#fff" style="font:500 11px Inter,sans-serif">Tolentino</text></svg></div>
     <div>
-      <div class="rv"><span class="eyebrow">Sedi</span><h2 class="h2" id="h-sedi">15 sedi tra <em>Tirreno e Adriatico</em></h2>
-      <p class="intro">La sede è a Prato. Magazzini e commesse in Toscana, Liguria, Emilia-Romagna, Lombardia, Veneto e Marche.</p></div>
-      <div class="rg rv" style="--d:1">
+      <span class="eyebrow">Dove lavoriamo</span><h2 class="h2" id="h-sedi">15 sedi tra <em>Tirreno e Adriatico</em></h2>
+      <p class="intro">Lavoriamo in Toscana, Liguria, Emilia-Romagna, Lombardia, Veneto e Marche, nei nostri magazzini o all’interno delle sedi dei clienti.</p>
+      <div class="rg">
         <div><h3>Toscana <small>8 sedi</small></h3><p>Prato, Firenze, Arezzo, Grosseto, Livorno, Pisa, Pistoia, Siena</p></div>
         <div><h3>Marche <small>3 sedi</small></h3><p>Pesaro, Urbino, Tolentino</p></div>
         <div><h3>Nord <small>3 sedi</small></h3><p>Verona (Veneto), Mantova (Lombardia), Modena (Emilia-Romagna)</p></div>
         <div><h3>Liguria <small>1 sede</small></h3><p>La Spezia</p></div>
       </div>
-      <div class="hq rv" style="--d:2">
-        <div><span>Sede operativa</span><b>Viale Montegrappa 306, 59100 Prato</b></div>
-        <div><span>Sede legale</span><b>Via Migliore di Cino 2, Prato (PO)</b></div>
-      </div>
+      <div class="hq"><div><span>Sede legale</span><b>Viale Migliore di Cino, 2 – 59100 Prato</b></div></div>
     </div>
   </div>
   <div class="wrap">
-    <div class="dep rv">
-      <div><h3>Superfici dedicate nei nostri depositi</h3><p>Spazi per il deposito e la logistica delle merci dei nostri clienti, collegati alla sede di Prato e alle altre sedi del gruppo.</p></div>
-      <div class="areas" role="list">
-        <div role="listitem"><b>Mantova</b><i style="--v:1" aria-hidden="true"></i><em>14.500 m²</em></div>
-        <div role="listitem"><b>Verona</b><i style="--v:.621" aria-hidden="true"></i><em>6.000 + 3.000 m²</em></div>
-        <div role="listitem"><b>Arezzo</b><i style="--v:.138" aria-hidden="true"></i><em>2.000 m²</em></div>
-        <div role="listitem"><b>Firenze</b><i style="--v:.103" aria-hidden="true"></i><em>1.500 m²</em></div>
+    <div class="dep" style="grid-template-columns:1fr;gap:0">
+      <div><span class="eyebrow">Rete logistica</span><h3>Spazi esistenti o un deposito vicino a te.</h3><p>Tre magazzini Logi83 per 25.000 m² complessivi e strutture selezionate per le esigenze del progetto. Non un semplice affitto di magazzini.</p></div>
+      <div class="rete">
+        <div><b><em>3</em> magazzini LOGI83</b><p>25.000 m² complessivi di superficie di deposito.</p></div>
+        <div><b>Spazi esistenti</b><p>Partnership multiprodotto a Domegliara (Verona): disponibilità e idoneità da verificare per le tue merci.</p></div>
+        <div><b>Soluzioni attivate su misura</b><p>Ricerca e attivazione di strutture vicino allo stabilimento, in base a volumi, merci e trasferimenti.</p></div>
       </div>
+      <p class="note">Le strutture non sono tutte di proprietà o già disponibili. Ubicazioni e dotazioni vengono confermate per ogni progetto.</p>
     </div>
   </div>
 </section>
 
-<section class="sec" id="partner" aria-labelledby="h-par" style="background:var(--panel)">
+<section class="sec pos" id="posizionamento" aria-labelledby="h-pos">
   <div class="wrap">
-    <div class="shd">
-      <div class="rv"><span class="eyebrow">Partner</span><h2 class="h2" id="h-par">La rete che garantisce <em>persone e continuità</em></h2></div>
-      <p class="intro rv" style="--d:1">Affidiamo alle cooperative partner le attività di facchinaggio e logistica delle nostre commesse, con gli stessi standard di qualità e sicurezza.</p>
-    </div>
-    <div class="pg">
-      <div class="pc rv"><div class="lg"><img src="/img/loghi/spazio.webp" width="240" height="119" alt="Spazio Società Cooperativa" loading="lazy" decoding="async"></div><span class="tg">Cooperativa</span><h3>Spazio Società Cooperativa</h3><p>Cooperativa di Prato specializzata nel facchinaggio, nel carico e scarico delle merci e nel trasporto di carichi.</p></div>
-      <div class="pc rv" style="--d:1"><div class="lg"><img src="/img/loghi/skills.webp" width="198" height="120" alt="Skills Società Cooperativa" loading="lazy" decoding="async"></div><span class="tg">Cooperativa</span><h3>Skills Società Cooperativa</h3><p>Cooperativa partner di Logi83.</p></div>
-      <div class="pc rv" style="--d:2"><div class="lg"><img src="/img/loghi/strategia.webp" width="180" height="120" alt="Strategia Futura" loading="lazy" decoding="async"></div><span class="tg">Partner</span><h3>Strategia Futura</h3><p>Partner di Logi83.</p></div>
-    </div>
+    <div><span class="eyebrow">Il nostro posizionamento</span><h2 id="h-pos">Progettiamo lo spazio per la tua crescita.</h2></div>
+    <div><p>Crediamo che la logistica debba essere una leva per lo sviluppo delle imprese, non un limite alla loro crescita.</p>
+    <p>Per questo progettiamo soluzioni che mettono in relazione spazi, persone e processi, con l’obiettivo di rendere ogni attività più organizzata, misurabile ed efficiente.</p></div>
   </div>
 </section>
+
+<section class="sec vals" id="valori" aria-labelledby="h-val">
+  <div class="wrap">
+    <div class="shd">
+      <div><span class="eyebrow">Mission e valori</span><h2 class="h2" id="h-val">Crediamo nei benefici <em>dell’outsourcing</em></h2></div>
+      <p class="intro">Per questo strutturiamo i nostri servizi intorno alla piena soddisfazione del cliente, in trasparenza verso il mercato e verso i nostri partner.</p>
+    </div>
+    <div class="mv">
+      <div><span>Mission</span><p>Mettere competenze tecniche, affidabilità e garanzia di efficienza al servizio dei processi logistici dei nostri clienti.</p></div>
+      <div><span>Vision</span><p>Magazzini che migliorano ogni giorno, perché ascoltiamo le esigenze dei clienti, anche quelle non dette, e le trasformiamo in processi misurabili.</p></div>
+    </div>
+    <ol class="pr">
+      <li><b>Il cliente al centro</b><p>Procedure pensate per ottimizzare il servizio e prevenire le inefficienze. Accordi chiari, termini rispettati, reclami risolti in modo tempestivo.</p></li>
+      <li><b>Rispetto delle regole</b><p>Legislazione vigente e norma UNI EN ISO 9001:2015, con la formazione richiesta dalla legge e da ogni commessa.</p></li>
+      <li><b>Leadership e comunicazione</b><p>Informazione e formazione di tutti i lavoratori, e un dialogo aperto con clienti, fornitori e parti interessate.</p></li>
+      <li><b>Miglioramento continuo</b><p>Valutazione sistematica di rischi e opportunità, monitoraggio dei processi e riesame periodico.</p></li>
+    </ol>
+  </div>
+</section>
+
 <section class="sec" id="logisticlab" aria-labelledby="h-lab">
   <div class="wrap lab">
-    <figure class="labph rv"><img src="/img/foto/formazione-1024.webp" srcset="/img/foto/formazione-480.webp 480w, /img/foto/formazione-768.webp 768w, /img/foto/formazione-1024.webp 1024w" sizes="(max-width: 900px) calc(100vw - 40px), 560px" width="1536" height="1024" alt="Un'addetta mostra a due colleghi come leggere con lo scanner il codice a barre di un collo, al banco del magazzino" loading="lazy" decoding="async" style="object-position:50% 35%">
-      <figcaption><b>In aula e in magazzino</b>Percorsi pratici, in piccoli gruppi</figcaption></figure>
+    <figure class="labph"><img src="/img/foto/formazione-1024.webp" srcset="/img/foto/formazione-480.webp 480w, /img/foto/formazione-768.webp 768w, /img/foto/formazione-1024.webp 1024w" sizes="(max-width: 900px) calc(100vw - 40px), 560px" width="1536" height="1024" alt="Un&#x27;addetta mostra a due colleghi come leggere con lo scanner il codice a barre di un collo, al banco del magazzino" loading="lazy" decoding="async" style="object-position:50% 35%"><figcaption><b>In aula e in magazzino</b>Percorsi pratici, in piccoli gruppi</figcaption></figure>
     <div>
-      <div class="rv"><span class="eyebrow">LogisticLab</span><h2 class="h2" id="h-lab">Formazione e sicurezza, <em>prima di tutto</em></h2>
-      <p class="intro">LogisticLab è il nostro progetto per la formazione e la sicurezza di chi lavora in magazzino. Persone formate sono la base di un magazzino efficiente e sicuro: per questo proponiamo corsi pratici per magazzinieri e addetti alla logistica di magazzino.</p></div>
+      <span class="eyebrow">LogisticLab</span><h2 class="h2" id="h-lab">Formazione e sicurezza, <em>prima di tutto</em></h2>
+      <p class="intro">LogisticLab è il nostro progetto per la formazione e la sicurezza di chi lavora in magazzino. Persone formate sono la base di un magazzino efficiente e sicuro: per questo proponiamo corsi pratici per magazzinieri e addetti alla logistica di magazzino.</p>
       <ol class="courses">
-        <li class="rv"><b>Sicurezza in magazzino</b><span>Le basi per lavorare in sicurezza, dal primo giorno.</span></li>
-        <li class="rv"><b>Carrelli elevatori</b><span>Conduzione dei carrelli elevatori in sicurezza, teoria e pratica.</span></li>
-        <li class="rv"><b>Picking e preparazione ordini</b><span>Prelevare, controllare e imballare in modo preciso e veloce.</span></li>
-        <li class="rv"><b>Ricevimento e spedizione</b><span>Le operazioni alle baie di carico, in entrata e in uscita.</span></li>
-        <li class="rv"><b>Coordinamento e KPI</b><span>Organizzare il lavoro di una squadra e misurarlo.</span></li>
+        <li><b>Sicurezza in magazzino</b><span>Le basi per lavorare in sicurezza, dal primo giorno.</span></li>
+        <li><b>Carrelli elevatori</b><span>Conduzione dei carrelli elevatori in sicurezza, teoria e pratica.</span></li>
+        <li><b>Picking e preparazione ordini</b><span>Prelevare, controllare e imballare in modo preciso e veloce.</span></li>
+        <li><b>Ricevimento e spedizione</b><span>Le operazioni alle baie di carico, in entrata e in uscita.</span></li>
+        <li><b>Coordinamento e KPI</b><span>Organizzare il lavoro di una squadra e misurarlo.</span></li>
       </ol>
     </div>
   </div>
 </section>
 
 <section class="sec job lt" id="lavora-con-noi" aria-labelledby="h-job">
-  <img src="/img/foto/benvenuto-1024.webp" srcset="/img/foto/benvenuto-480.webp 480w, /img/foto/benvenuto-768.webp 768w, /img/foto/benvenuto-1024.webp 1024w, /img/foto/benvenuto-1536.webp 1536w" sizes="100vw" width="1536" height="1024" alt="Una responsabile di magazzino accoglie un nuovo collega con una stretta di mano" loading="lazy" decoding="async">
+  <img src="/img/foto/benvenuto-1024.webp" srcset="/img/foto/benvenuto-480.webp 480w, /img/foto/benvenuto-768.webp 768w, /img/foto/benvenuto-1024.webp 1024w, /img/foto/benvenuto-1536.webp 1536w" sizes="100vw" width="1536" height="1024" alt="Una responsabile di magazzino accoglie un nuovo collega con una stretta di mano" loading="lazy" decoding="async" style="object-position:55% 35%">
   <div class="wrap jobw">
-    <div class="jobc rv">
+    <div class="jobc">
       <span class="eyebrow">Lavora con noi</span>
       <h2 class="h2" id="h-job">Lavora in magazzino <em>con Logi83</em></h2>
-      <p class="intro">Cerchiamo magazzinieri, carrellisti e addetti al picking nelle nostre 15 sedi. Prima di iniziare vi formiamo su sicurezza e procedure con LogisticLab. Scriveteci indicando la posizione e la sede che preferite.</p>
+      <p class="intro">Cerchiamo magazzinieri, carrellisti e addetti al picking nelle nostre sedi. Prima di iniziare ti formiamo su sicurezza e procedure con LogisticLab. Scrivici indicando la posizione e la sede che preferisci.</p>
       <ul class="roles"><li>Magazziniere</li><li>Carrellista</li><li>Addetto al picking</li><li>Impiegato logistico</li></ul>
       <div class="ctas"><a class="btn yel" href="mailto:info@logi83srl.it?subject=Candidatura%20-%20Lavora%20con%20noi">Candidati: info@logi83srl.it <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
   </div>
 </section>
 
-<section class="sec" id="faq" aria-labelledby="h-faq">
-  <div class="wrap faqw">
-    <div class="rv"><span class="eyebrow">Domande frequenti</span><h2 class="h2" id="h-faq">Le risposte <em>prima di chiamarci</em></h2>
-    <p class="intro">Non trovate quello che cercate? Scriveteci o chiamate il +39 0574 19 40340.</p></div>
-    <div class="faq"><details class="rv"><summary>Qual è la dimensione minima di una commessa?</summary><p>Il nostro modello di commessa parte da 500.000 € l’anno, con una durata di almeno 2 anni e un WMS attivo. Per progetti più piccoli proponiamo la consulenza logistica.</p></details><details class="rv"><summary>Cosa vuol dire che il servizio è misurato su oltre 30 KPI?</summary><p>Ogni commessa ha indicatori di magazzino concordati con voi, ad esempio produttività, precisione degli ordini e tempi di evasione, con report periodici.</p></details><details class="rv"><summary>Dovremo cambiare i nostri sistemi?</summary><p>No. Lavoriamo con il vostro WMS e con i flussi che avete già, e il nostro software di pianificazione ne acquisisce i dati senza sostituirli.</p></details><details class="rv"><summary>In quali città avete magazzini?</summary><p>Abbiamo superfici dedicate a Mantova, Verona, Arezzo e Firenze, e 15 sedi in tutto tra Toscana, Liguria, Emilia-Romagna, Lombardia, Veneto e Marche.</p></details><details class="rv"><summary>Gestite anche il trasporto?</summary><p>Sì: oltre al magazzino seguiamo trasporti e facchinaggio, con un solo referente.</p></details><details class="rv"><summary>Dopo la consulenza dobbiamo affidarvi il magazzino?</summary><p>No. Potete applicare il progetto con il vostro personale, oppure affidarci la gestione in outsourcing.</p></details><details class="rv"><summary>Gestite anche i resi dell’e-commerce?</summary><p>Sì, se vi serve: gestiamo i resi e la rimessa a stock della merce.</p></details><details class="rv"><summary>Per lavorare con voi serve esperienza?</summary><p>Per alcune mansioni no. Il patentino del carrello elevatore serve solo per il ruolo di carrellista.</p></details></div>
-  </div>
-</section>
 <section class="sec" id="contatti" aria-labelledby="h-ct" style="background:var(--panel)">
   <div class="wrap ct">
-    <div class="rv">
-      <span class="eyebrow">Contatti</span>
-      <h2 class="h2" id="h-ct">Parliamo del <em>vostro magazzino</em></h2>
-      <p class="intro">Chiamateci, scriveteci o compilate il modulo: vi mettiamo in contatto con la persona giusta.</p>
-      <ul class="cl">
-        <li><a href="tel:+3905741940340"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span class="cv"><span class="ck">Telefono</span><b>+39 0574 19 40340</b></span><i aria-hidden="true">→</i></a></li>
-        <li><a href="mailto:info@logi83srl.it"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span class="cv"><span class="ck">Email</span><b>info@logi83srl.it</b></span><i aria-hidden="true">→</i></a></li>
-        <li><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="cv"><span class="ck">Sede operativa</span><b>Viale Montegrappa 306, 59100 Prato</b></span></div></li>
-      </ul>
+    <div>
+      <span class="eyebrow">Contatto</span>
+      <h2 class="h2" id="h-ct">La tua logistica può fare spazio a <em>nuove opportunità.</em></h2>
+      <p class="intro">Raccontaci le tue esigenze. Ti aiuteremo a individuare il percorso più adatto alla tua impresa.</p>
+      <ul class="cbul"><li>Un confronto sulle tue esigenze</li><li>Valutazione del contesto operativo</li><li>Dati trattati in modo riservato</li></ul>
+      <ul class="cl"><li><a href="tel:+3905741940340"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span class="cv"><span class="ck">Telefono</span><b>+39 0574 19 40340</b></span><i aria-hidden="true">→</i></a></li><li><a href="mailto:info@logi83srl.it"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span class="cv"><span class="ck">Email</span><b>info@logi83srl.it</b></span><i aria-hidden="true">→</i></a></li><li><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="cv"><span class="ck">Sede legale</span><b>Viale Migliore di Cino, 2 – 59100 Prato</b></span></div></li></ul>
     </div>
-    <form class="form rv" style="--d:1" id="form" novalidate aria-labelledby="h-form">
-      <h3 id="h-form">Scriveteci</h3>
-      <div class="fld"><label for="f-nome">Nome e cognome *</label><input id="f-nome" name="nome" type="text" autocomplete="name" required aria-describedby="e-nome"><span class="err" id="e-nome"></span></div>
-      <div class="fld"><label for="f-tel">Telefono <small>(facoltativo)</small></label><input id="f-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="e-tel"><span class="err" id="e-tel"></span></div>
-      <div class="fld full"><label for="f-mail">Email *</label><input id="f-mail" name="email" type="email" autocomplete="email" required aria-describedby="e-mail"><span class="err" id="e-mail"></span></div>
-      <div class="fld full"><label for="f-msg">Messaggio *</label><textarea id="f-msg" name="messaggio" required aria-describedby="e-msg"></textarea><span class="err" id="e-msg"></span></div>
-      <div class="chk"><input id="f-priv" name="privacy" type="checkbox" required aria-describedby="e-priv"><label for="f-priv">Ho letto la <a href="https://www.iubenda.com/app/privacy-policy/7855354/legal" target="_blank" rel="noopener">privacy policy</a> e acconsento al trattamento dei miei dati per ricevere una risposta. *</label><span class="err" id="e-priv"></span></div>
-      <div class="fbot"><small>I campi con * sono obbligatori.</small><button class="btn" type="submit">Invia il messaggio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
-      <div class="ok" id="ok" role="status" tabindex="-1"></div>
-    </form>
+    <div><form class="form vf rv" id="c" novalidate aria-labelledby="c-h" data-event="generate_lead" data-kind="contatto" data-ok="c-ok"><h3 id="c-h">Parla con LOGI83</h3><div class="fld"><label for="c-nome">Nome e cognome *</label><input id="c-nome" name="nome" type="text" autocomplete="name" required aria-describedby="c-nome-e"><span class="err" id="c-nome-e"></span></div><div class="fld"><label for="c-azienda">Azienda *</label><input id="c-azienda" name="azienda" type="text" autocomplete="organization" required aria-describedby="c-azienda-e"><span class="err" id="c-azienda-e"></span></div><div class="fld"><label for="c-email">Email aziendale *</label><input id="c-email" name="email" type="email" autocomplete="email" required aria-describedby="c-email-e"><span class="err" id="c-email-e"></span></div><div class="fld"><label for="c-tel">Telefono *</label><input id="c-tel" name="tel" type="tel" autocomplete="tel" required inputmode="tel" aria-describedby="c-tel-e"><span class="err" id="c-tel-e"></span></div><div class="fld full"><label for="c-servizio">Servizio di interesse *</label><select id="c-servizio" name="servizio" required aria-describedby="c-servizio-e"><option value="">Seleziona…</option><option>Consulenza Logistica</option><option>Logistica in Outsourcing</option><option>Deposito Merci</option><option>Non so ancora quale servizio sia più adatto</option></select><span class="err" id="c-servizio-e"></span></div><div class="fld full"><label for="c-messaggio">Raccontaci brevemente la tua esigenza <small>(facoltativo)</small></label><textarea id="c-messaggio" name="messaggio" aria-describedby="c-messaggio-e"></textarea><span class="err" id="c-messaggio-e"></span></div><div class="chk"><input id="c-privacy" name="privacy" type="checkbox" required aria-describedby="c-privacy-e"><label for="c-privacy">Ho letto l’<a href="https://www.iubenda.com/app/privacy-policy/7855354/legal" target="_blank" rel="noopener">informativa privacy</a> e acconsento al trattamento dei dati per essere ricontattato. *</label><span class="err" id="c-privacy-e"></span></div><div class="fbot"><small>I campi con * sono obbligatori.</small><button class="btn" type="submit">Parla con LOGI83 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></form><div class="vok" id="c-ok" tabindex="-1" role="status" hidden><span class="okb" aria-hidden="true">✓</span><h3>Richiesta ricevuta</h3><p data-ok>Ti ricontattiamo per un primo confronto sulle tue esigenze.</p></div></div>
   </div>
 </section>
 </main>
-
-<footer class="ft">
-  <div class="wrap">
-    <div class="ftc">
-      <h2>Progettiamo efficienza, <em>insieme.</em></h2>
-      <a class="btn yel" href="#contatti">Contattaci <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </div>
-    <div class="ftt">
-      <div>
-        <a class="logo" href="#top" aria-label="Logi83, torna all'inizio"><svg viewBox="100 153 386 380" aria-hidden="true"><path fill="currentColor" d="M265 153 289 195 173 397H220L196 440H100Z"/><path fill="currentColor" d="M321 245 345 287 229 489H461L486 532H156Z"/></svg><b>LOGI83</b></a>
-        <p class="tagl">Outsourcing logistico, gestione di magazzini conto terzi e formazione, dal 2007.</p>
-      </div>
-      <div>
-        <h3>Sezioni</h3>
-        <ul><li><a href="#chi-siamo">Chi siamo</a></li><li><a href="#valori">Mission e valori</a></li><li><a href="#servizi">Servizi</a></li><li><a href="#metodo">Come lavoriamo</a></li><li><a href="#caso-studio">Caso studio</a></li><li><a href="#sedi">Sedi e depositi</a></li><li><a href="#partner">Partner</a></li><li><a href="#logisticlab">LogisticLab</a></li><li><a href="#lavora-con-noi">Lavora con noi</a></li><li><a href="#faq">Domande frequenti</a></li></ul>
-      </div>
-      <div>
-        <h3>Contatti</h3>
-        <ul><li><a href="tel:+3905741940340">+39 0574 19 40340</a></li><li><a href="mailto:info@logi83srl.it">info@logi83srl.it</a></li><li>Viale Montegrappa 306<br>59100 Prato</li></ul>
-      </div>
-    </div>
-    <div class="ftb">
-      <span>LOGI 83 – Servizi Outsourcing S.r.l. · C.F. e P.IVA 05800990482 · PEC logi83@legalmail.it · REA PO-532866 · Cap. Soc. € 94.000 i.v.</span>
-      <span><a href="https://www.iubenda.com/app/privacy-policy/7855354/legal" target="_blank" rel="noopener">Privacy policy</a> · <button type="button" class="ckl" data-cookie-prefs>Preferenze cookie</button></span>
-    </div>
-    <div class="wm" aria-hidden="true">LOGI83</div>
-  </div>
-</footer>
+<footer class="ft"><div class="wrap"><div class="ftc"><h2>Progettiamo lo spazio per la <em>tua crescita.</em></h2><a class="btn yel" href="#contatti">Parla con LOGI83 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="ftt f4"><div><a class="logo" href="#top" aria-label="Logi83, torna all’inizio"><svg viewBox="100 153 386 380" aria-hidden="true"><path fill="currentColor" d="M265 153 289 195 173 397H220L196 440H100Z"/><path fill="currentColor" d="M321 245 345 287 229 489H461L486 532H156Z"/></svg><b>LOGI83</b></a><p class="tagl">Progettiamo lo spazio per la tua crescita.</p></div><div><h3>Servizi</h3><ul><li><a href="/servizi/logistica-e-deposito-merci">Logistica e Deposito Merci</a></li><li><a href="/servizi/consulenza-logistica">Consulenza Logistica</a></li><li><a href="/servizi/logistica-in-outsourcing">Logistica in Outsourcing</a></li><li><a href="/servizi/logistica-per-ecommerce">Logistica per e-commerce</a></li><li><a href="/servizi/software-ai-per-la-logistica">Software AI per la Logistica</a></li></ul></div><div><h3>Logi83</h3><ul><li><a href="#chi-siamo">Cosa facciamo</a></li><li><a href="#metodo">Il metodo</a></li><li><a href="#numeri">Logi83 in numeri</a></li><li><a href="#sedi">Dove lavoriamo</a></li><li><a href="#logisticlab">LogisticLab</a></li><li><a href="#lavora-con-noi">Lavora con noi</a></li></ul></div><div><h3>Sede legale</h3><ul><li>Viale Migliore di Cino, 2<br>59100 Prato</li><li><a href="tel:+3905741940340">+39 0574 19 40340</a></li><li><a href="mailto:info@logi83srl.it">info@logi83srl.it</a></li></ul></div></div><div class="ftb"><span>© 2026 Logi83 SRL · C.F. P.IVA 05800990482 · REA: PO-532866 · Cap. Soc. € 94.000 i.v.</span><span><a href="https://www.iubenda.com/app/privacy-policy/7855354/legal" target="_blank" rel="noopener">Privacy Policy</a> · <a href="https://www.logi83.it/politica-qualita/" target="_blank" rel="noopener">Politica Qualità</a> · <button type="button" class="ckl" data-cookie-prefs>Preferenze cookie</button></span></div><div class="wm" aria-hidden="true">LOGI83</div></div></footer>
 <script src="/assets/consent.js" defer></script>
 <script src="/assets/main.js" defer></script>
 </body>

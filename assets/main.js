@@ -1,4 +1,4 @@
-/* Logi83, sito vetrina: intestazione, menu a cassetto, comparsa delle sezioni, contatori, modulo di contatto (non invia dati). */
+/* Logi83, sito vetrina: intestazione, menu a cassetto, contatori, moduli (convalida e conferma, nessun invio). */
 (()=>{
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -17,44 +17,38 @@ drw.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&drw.classList.contains('on')){setMenu(false);burg.focus()}});
 matchMedia('(min-width:1100px)').addEventListener('change',e=>{if(e.matches)setMenu(false)});
 
-/* voce di menu della sezione visibile */
+/* voce di menu della sezione visibile (solo in home, dove i link sono ancore) */
 const links=$$('.nv a');
 if('IntersectionObserver' in window){
  const so=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
  links.forEach(a=>{const h=a.getAttribute('href');const s=h[0]==='#'&&$(h);if(s)so.observe(s)})}
 
-/* la comparsa delle sezioni è solo CSS (animation-timeline: view()), senza script */
-
-/* contatori dei numeri */
+/* contatori dei numeri (il valore finale è già nella pagina) */
+const fmt=n=>n.toLocaleString('it-IT');
 if(!RM&&'IntersectionObserver' in window){
  const co=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;co.unobserve(en.target);const el=en.target,n=+el.dataset.n,t0=performance.now();
-  const step=t=>{const k=Math.min(1,(t-t0)/1600);el.textContent=Math.round(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(step)};el.textContent='0';requestAnimationFrame(step)}),{threshold:.6});
+  const step=t=>{const k=Math.min(1,(t-t0)/1600);el.textContent=fmt(Math.round(n*(1-(1-k)**3)));if(k<1)requestAnimationFrame(step)};el.textContent='0';requestAnimationFrame(step)}),{threshold:.6});
  $$('[data-n]').forEach(el=>co.observe(el))}
 
-/* schede servizi: aprono il dettaglio del servizio */
-const openSvc=h=>{const d=h&&/^#svc-\d$/.test(h)&&$(h);if(d)d.open=true};
-document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#svc-"]');if(a)openSvc(a.getAttribute('href'))});
-openSvc(location.hash);
-
-/* modulo di contatto: convalida e conferma, nessun invio */
-const f=$('#form'),ok=$('#ok');if(!f)return;
-const rules={
- nome:v=>v.trim().length>=2||'Indicate nome e cognome.',
- email:v=>!v.trim()?'Indicate l’email.':(/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())||'L’email non sembra corretta, ad esempio nome@azienda.it.'),
- telefono:v=>!v.trim()||/^[+()\d\s.\/-]{6,20}$/.test(v.trim())||'Il numero di telefono non sembra corretto.',
- messaggio:v=>v.trim().length>=10||'Scrivete un messaggio di almeno 10 caratteri.'};
-function check(el){let msg='';
- if(el.type==='checkbox')msg=el.checked?'':'Per inviare il messaggio serve il consenso al trattamento dei dati.';
- else{const r=rules[el.name](el.value);msg=r===true?'':r}
- $('#'+el.getAttribute('aria-describedby')).textContent=msg;
- el.setAttribute('aria-invalid',msg?'true':'false');return !msg}
-const fields=[...f.elements].filter(el=>el.name&&el.type!=='hidden');
-fields.forEach(el=>el.addEventListener(el.type==='checkbox'?'change':'blur',()=>{if(el.type==='checkbox'||el.value||el.hasAttribute('aria-invalid'))check(el)}));
-fields.forEach(el=>el.addEventListener('input',()=>{if(el.getAttribute('aria-invalid')==='true')check(el)}));
-f.addEventListener('submit',e=>{e.preventDefault();ok.classList.remove('on');ok.textContent='';
- const bad=fields.filter(el=>!check(el));
- if(bad.length){bad[0].focus();return}
- const b=document.createElement('b');b.textContent='Grazie, '+f.elements.nome.value.trim().split(/\s+/)[0]+'!';
- ok.append(b,'Abbiamo ricevuto il vostro messaggio: vi risponderemo al più presto, per email o per telefono.');
- ok.classList.add('on');f.reset();fields.forEach(el=>el.removeAttribute('aria-invalid'));ok.focus()});
+/* moduli: convalida e conferma, nessun invio. Ogni modulo .vf ha la sua conferma (data-ok). */
+const MSG={email:'Indica un’email valida, ad esempio nome@azienda.it.',tel:'Il numero di telefono non sembra corretto.',privacy:'Serve il consenso per ricontattarti.',select:'Scegli una voce.',req:'Campo obbligatorio.'};
+function check(el){const v=(el.value||'').trim();let m='';
+ if(el.type==='checkbox'){if(el.required&&!el.checked)m=MSG.privacy}
+ else if(el.required&&!v)m=el.tagName==='SELECT'?MSG.select:el.type==='email'?MSG.email:MSG.req;
+ else if(v&&el.type==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v))m=MSG.email;
+ else if(v&&el.type==='tel'&&!/^[+()\d\s.\/-]{6,20}$/.test(v))m=MSG.tel;
+ const er=document.getElementById(el.getAttribute('aria-describedby'));if(er)er.textContent=m;
+ el.setAttribute('aria-invalid',m?'true':'false');return !m}
+window.dataLayer=window.dataLayer||[];
+$$('form.vf').forEach(f=>{
+ const fields=[...f.elements].filter(el=>el.name&&el.type!=='hidden'&&el.type!=='submit');
+ fields.forEach(el=>{el.addEventListener(el.type==='checkbox'||el.tagName==='SELECT'?'change':'blur',()=>{if(el.type==='checkbox'||el.tagName==='SELECT'||el.value||el.hasAttribute('aria-invalid'))check(el)});
+  el.addEventListener('input',()=>{if(el.getAttribute('aria-invalid')==='true')check(el)})});
+ f.addEventListener('submit',e=>{e.preventDefault();
+  const bad=fields.filter(el=>!check(el));if(bad.length){bad[0].focus();return}
+  const d={};fields.forEach(el=>{if(el.type!=='checkbox')d[el.name]=el.value.trim()});
+  if(f.dataset.event)dataLayer.push({event:f.dataset.event,pagina:location.pathname,modulo:f.dataset.kind,servizio:d.servizio||undefined});
+  const ok=document.getElementById(f.dataset.ok),p=ok.querySelector('[data-ok]'),nome=(d.nome||'').split(/\s+/)[0];
+  if(nome&&!p.dataset.done){p.textContent=nome+', '+p.textContent.charAt(0).toLowerCase()+p.textContent.slice(1);p.dataset.done=1}
+  f.hidden=true;ok.hidden=false;ok.focus()})});
 })();
