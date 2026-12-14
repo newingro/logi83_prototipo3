@@ -57,7 +57,8 @@ Confindustria Firenze.
     esclusioni e annunci allineati ai numeri e ai titoli nuovi.
 - **Menu** fisso in alto con ancore alle sezioni; su telefono menu a cassetto.
 - **Banner cookie** di logi83_1 (`assets/consent.js`), riapribile da «Preferenze cookie» nel piè di pagina.
-- **Piè di pagina** come la fonte: claim, servizi, sede legale (Viale Migliore di Cino, 2 – 59100 Prato),
+- **Piè di pagina** come la fonte: claim, servizi, sede operativa (Viale Montegrappa 306, 59100 Prato) e
+  sede legale (Viale Migliore di Cino, 2 – 59100 Prato), mostrate entrambe anche nei contatti,
   «© 2026 Logi83 SRL · C.F. P.IVA 05800990482 · REA: PO-532866 · Cap. Soc. € 94.000 i.v.», Privacy Policy,
   Politica Qualità, Preferenze cookie.
 - **Animazioni leggere**: entrata della testata, nastro dei settori, contatori, mappa animata. I contenuti
