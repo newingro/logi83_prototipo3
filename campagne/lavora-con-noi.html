@@ -655,6 +655,49 @@ html.ckmo{overflow:hidden}
 @media(max-width:860px){.ftt.f4{grid-template-columns:1fr 1fr}.ftt.f4>div:first-child{grid-column:1/-1}}
 @media(max-width:560px){.trust.t3{grid-template-columns:1fr}.trust.t3 div{padding-left:0!important;border-left:0!important;border-top:1px solid rgba(255,255,255,.18)}}
 
+/* ---- multipagina: niente marquee, niente zoom della testata, niente animazioni di mappa e schema ---- */
+.mq{display:none!important}
+html.js .hero>img{animation:none!important}
+.map .mv,.sw .mv{display:none}
+/* dissolvenza leggera all'ingresso delle sezioni: parte solo quando una sezione entra dal basso, il contenuto non è mai nascosto prima */
+@media(prefers-reduced-motion:no-preference){.fx{animation:fxin .7s var(--ease) both}}
+@keyframes fxin{from{opacity:0;transform:translateY(16px)}}
+/* menu con tendina semplice */
+.nv{align-items:center}
+.nv>li{position:relative}
+.nv a[aria-current=page]::after,.nv .ddb[aria-current=true]::after{transform:scaleX(1)}
+.ddb{position:relative;display:flex;align-items:center;gap:6px;padding:10px 12px;background:none;border:0;color:inherit;font:500 15px Inter,sans-serif;cursor:pointer}
+.ddb::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:2px;background:var(--yel);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.ddb:hover::after{transform:scaleX(1)}
+.chev{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.ddb[aria-expanded=true] .chev{transform:rotate(180deg)}
+.ddp{position:absolute;top:calc(100% + 6px);left:-8px;min-width:280px;list-style:none;margin:0;padding:8px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 20px 50px rgba(10,58,92,.16);opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .18s,transform .18s,visibility 0s linear .18s}
+.ddp.on{opacity:1;visibility:visible;transform:none;transition:opacity .18s,transform .18s}
+.ddp a{display:block;padding:10px 12px;border-radius:10px;color:var(--navy);font-size:15px;font-weight:500;text-decoration:none}
+.ddp a::after{display:none}
+.ddp a:hover,.ddp a:focus-visible,.ddp a[aria-current=page]{background:var(--panel);color:var(--blue2)}
+.ddp li.all{border-top:1px solid var(--line);margin-top:6px;padding-top:6px}
+.ddp li.all a{color:var(--blue2);font-weight:600}
+.drw .sub{padding-left:18px}
+.drw .sub a{font-size:19px;padding:10px 2px}
+.drw .sub a::before{content:"–"!important;color:#7f9bb0!important}
+/* anteprime e pagine */
+.prev{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.prev a{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;color:var(--ink);text-decoration:none;transition:transform .3s var(--ease),box-shadow .3s}
+.prev a:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(10,58,92,.12)}
+.prev figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:#9aa6ad}
+.prev figure img{width:100%;height:100%;object-fit:cover}
+.prev div{padding:22px 24px 24px}
+.prev span{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--blue2)}
+.prev b{display:block;margin-top:8px;font:600 22px/1.2 Outfit,sans-serif;color:var(--navy)}
+.prev p{margin-top:8px;color:var(--mut);font-size:15.5px}
+.prev em{display:inline-block;margin-top:14px;font-style:normal;font-weight:600;color:var(--blue2)}
+@media(max-width:860px){.prev{grid-template-columns:1fr}}
+.nums.static dd small{top:.25em}
+.svx5{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.svx5 article:first-child{grid-column:1/-1}
+@media(max-width:860px){.svx5{grid-template-columns:1fr}}
+
 /* landing delle campagne */
 [hidden]{display:none!important}
 .lnote{margin-top:14px;font-size:14px;line-height:1.5;color:#a8bccb;max-width:60ch}

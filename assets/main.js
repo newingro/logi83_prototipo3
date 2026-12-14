@@ -1,4 +1,4 @@
-/* Logi83, sito vetrina: intestazione, menu a cassetto, contatori, moduli (convalida e conferma, nessun invio). */
+/* Logi83, sito vetrina: intestazione, menu con tendina, menu a cassetto, dissolvenza delle sezioni, moduli (convalida e conferma, nessun invio). */
 (()=>{
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -17,18 +17,25 @@ drw.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&drw.classList.contains('on')){setMenu(false);burg.focus()}});
 matchMedia('(min-width:1100px)').addEventListener('change',e=>{if(e.matches)setMenu(false)});
 
-/* voce di menu della sezione visibile (solo in home, dove i link sono ancore) */
-const links=$$('.nv a');
-if('IntersectionObserver' in window){
- const so=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
- links.forEach(a=>{const h=a.getAttribute('href');const s=h[0]==='#'&&$(h);if(s)so.observe(s)})}
+/* tendina «Servizi»: clic o tastiera; si chiude con Esc, clic fuori o uscendo con Tab. Su computer si apre anche al passaggio del mouse */
+const dd=$('.dd'),ddb=$('.ddb'),ddp=$('#ddp');
+if(dd&&ddb&&ddp){
+ const set=o=>{ddb.setAttribute('aria-expanded',o);ddp.classList.toggle('on',o)};
+ ddb.addEventListener('click',()=>set(ddb.getAttribute('aria-expanded')!=='true'));
+ ddb.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();set(true);ddp.querySelector('a').focus()}});
+ ddp.addEventListener('keydown',e=>{const a=[...ddp.querySelectorAll('a')],i=a.indexOf(document.activeElement);
+  if(e.key==='ArrowDown'){e.preventDefault();a[(i+1)%a.length].focus()}else if(e.key==='ArrowUp'){e.preventDefault();a[(i-1+a.length)%a.length].focus()}});
+ dd.addEventListener('keydown',e=>{if(e.key==='Escape'&&ddb.getAttribute('aria-expanded')==='true'){e.stopPropagation();set(false);ddb.focus()}});
+ dd.addEventListener('focusout',e=>{if(!dd.contains(e.relatedTarget))set(false)});
+ document.addEventListener('click',e=>{if(!dd.contains(e.target))set(false)});
+ let tm=0;dd.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){clearTimeout(tm);set(true)}});
+ dd.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')tm=setTimeout(()=>set(false),180)})}
 
-/* contatori dei numeri (il valore finale è già nella pagina) */
-const fmt=n=>n.toLocaleString('it-IT');
+/* dissolvenza leggera: solo per le sezioni che entrano dal basso durante lo scorrimento; prima sono già visibili */
 if(!RM&&'IntersectionObserver' in window){
- const co=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;co.unobserve(en.target);const el=en.target,n=+el.dataset.n,t0=performance.now();
-  const step=t=>{const k=Math.min(1,(t-t0)/1600);el.textContent=fmt(Math.round(n*(1-(1-k)**3)));if(k<1)requestAnimationFrame(step)};el.textContent='0';requestAnimationFrame(step)}),{threshold:.6});
- $$('[data-n]').forEach(el=>co.observe(el))}
+ const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;io.unobserve(en.target);
+  if(en.boundingClientRect.top>innerHeight*.8)en.target.classList.add('fx')}),{threshold:0});
+ $$('.rv').forEach(el=>io.observe(el))}
 
 /* moduli: convalida e conferma, nessun invio. Ogni modulo .vf ha la sua conferma (data-ok). */
 const MSG={email:'Indica un’email valida, ad esempio nome@azienda.it.',tel:'Il numero di telefono non sembra corretto.',privacy:'Serve il consenso per ricontattarti.',select:'Scegli una voce.',req:'Campo obbligatorio.'};

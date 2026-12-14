@@ -74,7 +74,7 @@ Parole chiave a corrispondenza a frase e esatta; la corrispondenza generica solo
 3. Ore, volumi e produttività: indicatori e report per decidere dove intervenire. (78)
 4. Confrontiamoci su persone, turni e criticità. Valutiamo il perimetro di gestione. (81)
 
-**Estensioni:** chiamata +39 0574 19 40340; sitelink «Il servizio» (/servizi/logistica-in-outsourcing), «Servizi» (/#servizi), «Dove lavoriamo» (/#sedi), «Cosa facciamo» (/#chi-siamo).
+**Estensioni:** chiamata +39 0574 19 40340; sitelink «Il servizio» (/servizi/logistica-in-outsourcing), «Servizi» (/servizi), «Azienda» (/azienda), «Contatti» (/contatti).
 
 ## Campagna «Deposito merci»
 
@@ -117,7 +117,7 @@ Parole chiave a corrispondenza a frase e esatta; la corrispondenza generica solo
 2. Tre magazzini Logi83 per 25.000 m² complessivi e strutture selezionate per il progetto. (87)
 3. Ricevimento, stoccaggio, picking, imballaggio e spedizioni: un unico flusso. (76)
 
-**Estensioni:** chiamata +39 0574 19 40340; sitelink «Il servizio» (/servizi/logistica-e-deposito-merci), «Servizi» (/#servizi), «Dove lavoriamo» (/#sedi), «Cosa facciamo» (/#chi-siamo).
+**Estensioni:** chiamata +39 0574 19 40340; sitelink «Il servizio» (/servizi/logistica-e-deposito-merci), «Servizi» (/servizi), «Azienda» (/azienda), «Contatti» (/contatti).
 
 ## Campagna «Consulenza logistica»
 
@@ -156,7 +156,7 @@ Parole chiave a corrispondenza a frase e esatta; la corrispondenza generica solo
 2. LOGI83 Diagnosi: 3 giornate, due in magazzino e una da remoto. Da 1.500 € + IVA. (80)
 3. Volumi, ore, produttività, costo, scorte e percorsi: sei aree per leggere il magazzino. (87)
 
-**Estensioni:** chiamata +39 0574 19 40340; sitelink «Il servizio» (/servizi/consulenza-logistica), «Servizi» (/#servizi), «Dove lavoriamo» (/#sedi), «Cosa facciamo» (/#chi-siamo).
+**Estensioni:** chiamata +39 0574 19 40340; sitelink «Il servizio» (/servizi/consulenza-logistica), «Servizi» (/servizi), «Azienda» (/azienda), «Contatti» (/contatti).
 
 ## Campagna «Software pianificazione»
 
@@ -193,7 +193,7 @@ Parole chiave a corrispondenza a frase e esatta; la corrispondenza generica solo
 1. Legge i dati di ERP, WMS, gestionale HR ed e-commerce e propone il piano di lavoro. (83)
 2. Non sostituisce i tuoi sistemi: lavora sopra di loro. Richiedi una demo. (72)
 
-**Estensioni:** chiamata +39 0574 19 40340; sitelink «Il servizio» (/servizi/software-ai-per-la-logistica), «Servizi» (/#servizi), «Dove lavoriamo» (/#sedi), «Cosa facciamo» (/#chi-siamo).
+**Estensioni:** chiamata +39 0574 19 40340; sitelink «Il servizio» (/servizi/software-ai-per-la-logistica), «Servizi» (/servizi), «Azienda» (/azienda), «Contatti» (/contatti).
 
 ## Campagna «Logistica e-commerce»
 
@@ -234,7 +234,7 @@ Parole chiave a corrispondenza a frase e esatta; la corrispondenza generica solo
 2. Imballi e confezioni personalizzate con il tuo marchio, ordine per ordine. (74)
 3. Gestione dei resi e rimessa a stock. Tu pensi a vendere, al resto pensiamo noi. (79)
 
-**Estensioni:** chiamata +39 0574 19 40340; sitelink «Il servizio» (/servizi/logistica-per-ecommerce), «Servizi» (/#servizi), «Dove lavoriamo» (/#sedi), «Cosa facciamo» (/#chi-siamo).
+**Estensioni:** chiamata +39 0574 19 40340; sitelink «Il servizio» (/servizi/logistica-per-ecommerce), «Servizi» (/servizi), «Azienda» (/azienda), «Contatti» (/contatti).
 
 ## Campagna «Corsi LogisticLab»
 
@@ -277,7 +277,7 @@ Parole chiave a corrispondenza a frase e esatta; la corrispondenza generica solo
 2. Teoria in aula e pratica in magazzino, in piccoli gruppi. Dicci quante persone formare. (87)
 3. LogisticLab è il progetto di Logi83 per la formazione e la sicurezza in magazzino. (82)
 
-**Estensioni:** chiamata +39 0574 19 40340; sitelink «Il servizio» (/#logisticlab), «Servizi» (/#servizi), «Dove lavoriamo» (/#sedi), «Cosa facciamo» (/#chi-siamo).
+**Estensioni:** chiamata +39 0574 19 40340; sitelink «Il servizio» (/logistic-lab), «Servizi» (/servizi), «Azienda» (/azienda), «Contatti» (/contatti).
 
 ## Note sui contenuti
 

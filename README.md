@@ -19,12 +19,20 @@ Confindustria Firenze.
 
 ## Cosa include questa fascia
 
-- **Home a pagina unica**, con le sezioni della fonte: testata «Progettiamo lo spazio per la tua crescita.»,
-  fascia certificazioni (Bureau Veritas, Accredia, Confindustria Firenze), cosa fa LOGI83 con i 3 punti, i 3
-  servizi con i loro elenchi (più E-commerce e Software AI come servizi secondari), il metodo Persone /
-  Processi / Misurazione, gli 8 settori, LOGI83 in numeri (6 contatori), il posizionamento, il contatto.
-  Del prototipo restano: mappa delle 15 sedi con la «Rete logistica» della fonte, mission e valori,
-  LogisticLab, Lavora con noi.
+- **Sito multipagina**, con l'architettura dell'intermedio ma più semplice:
+  - `/` home: testata, fascia certificazioni, breve «cosa fa LOGI83», schede dei servizi con link alle pagine,
+    numeri, anteprime di Azienda, LogisticLab e Lavora con noi, modulo di valutazione;
+  - `/azienda`: cosa fa LOGI83, posizionamento, metodo («Non gestiamo soltanto spazi. Progettiamo efficienza.»),
+    mission e valori, formazione e sicurezza, numeri, certificazioni;
+  - `/servizi`: panoramica dei 5 servizi, metodo, 8 settori, modulo;
+  - `/logistic-lab`: progetto, corsi, perché LogisticLab, modulo;
+  - `/lavora-con-noi`: ruoli e modulo di candidatura (non invia nulla);
+  - `/contatti`: telefono, email, sede operativa e sede legale, modulo, mappa delle 15 sedi e rete logistica.
+- **Menu**: Azienda · Servizi (tendina semplice con i 5 servizi, apribile anche da tastiera) · LogisticLab ·
+  Lavora con noi · Contatti, più «Richiedi una valutazione»; su telefono un menu a cassetto.
+- **Movimento ridotto rispetto alle fasce superiori**: niente preloader, niente titoli animati, niente nastro
+  scorrevole, parallasse o racconto a scorrimento. Solo una dissolvenza leggera quando una sezione entra dal
+  basso (il contenuto non è mai nascosto prima) e gli stati al passaggio del mouse.
 - **5 pagine dei servizi**:
   - `/servizi/consulenza-logistica`: il problema, le 6 aree misurate, i 4 passaggi, LOGI83 Diagnosi
     (da 1.500 €, 3 giornate, IVA esclusa, con la regola dei 30 giorni), cosa facciamo in magazzino e da
@@ -55,14 +63,12 @@ Confindustria Firenze.
     `window.L83_ADS` (`assets/lp.js`): oggi vuoto.
   - **Kit annunci**: [`campagne-google-ads.md`](campagne-google-ads.md), con campagne, gruppi, parole chiave,
     esclusioni e annunci allineati ai numeri e ai titoli nuovi.
-- **Menu** fisso in alto con ancore alle sezioni; su telefono menu a cassetto.
 - **Banner cookie** di logi83_1 (`assets/consent.js`), riapribile da «Preferenze cookie» nel piè di pagina.
 - **Piè di pagina** come la fonte: claim, servizi, sede operativa (Viale Montegrappa 306, 59100 Prato) e
   sede legale (Viale Migliore di Cino, 2 – 59100 Prato), mostrate entrambe anche nei contatti,
   «© 2026 Logi83 SRL · C.F. P.IVA 05800990482 · REA: PO-532866 · Cap. Soc. € 94.000 i.v.», Privacy Policy,
   Politica Qualità, Preferenze cookie.
-- **Animazioni leggere**: entrata della testata, nastro dei settori, contatori, mappa animata. I contenuti
-  sono sempre visibili; il movimento si spegne con `prefers-reduced-motion`.
+- Il movimento si spegne del tutto con `prefers-reduced-motion`.
 - **Qualità tecnica**: responsive; accessibilità WCAG AA (contrasti, etichette, errori annunciati, focus
   visibile); meta tag e Open Graph; foto WebP con `srcset` e `loading="lazy"`; CSS inline, font ospitati
   sul sito, JavaScript proprio minimo, nessuna libreria.
@@ -73,14 +79,14 @@ La colonna «Intermedio» è indicativa: va allineata con il perimetro effettivo
 
 | | Base (questo) | Intermedio (3–4K) | Top (6–8K) |
 | --- | --- | --- | --- |
-| Struttura | home a pagina unica + 5 pagine servizi | Multipagina | Multipagina con menu a tendina e percorso |
+| Struttura | multipagina semplice (11 pagine), tendina dei servizi | Multipagina | Multipagina con mega-menu e percorso |
 | Pagine dei singoli servizi | ✓, con FAQ, caso studio in PDF e modulo semplice | ✓ | ✓, con moduli a passi dedicati |
-| Pagine azienda (mission, partner, news) | mission e valori nella home | in parte | ✓, pagine dedicate e news |
+| Pagine azienda (mission, partner, news) | una pagina Azienda | in parte | ✓, pagine dedicate e news |
 | Catalogo corsi LogisticLab con schede e richiesta | solo elenco | ✓ | ✓ |
 | Moduli | moduli semplici, senza invio | moduli per tema | moduli a passi con esiti e CRM |
 | Landing per campagne Google Ads / LinkedIn / Meta | ✓, 8 landing con modulo breve ed eventi in dataLayer | — | ✓, con moduli a passi e qualificazione del contatto |
-| Mappa delle sedi | statica, con collegamenti animati | — | interattiva |
-| Effetti visivi | animazioni leggere | animazioni curate | magazzino 3D in tempo reale in home |
+| Mappa delle sedi | statica, nella pagina Contatti | — | interattiva |
+| Effetti visivi | solo dissolvenza delle sezioni e hover | animazioni curate | magazzino 3D in tempo reale in home |
 
 Restano esclusi anche: invio reale dei moduli e dei PDF, collegamento a CRM, installazione dei tag Google
 Analytics / Google Ads, blog, area riservata, multilingua, testi SEO per pagina.
@@ -99,11 +105,11 @@ Analytics / Google Ads, blog, area riservata, multilingua, testi SEO per pagina.
 
 ## File
 
-- `index.html` — la home, con lo stile inline
+- `index.html`, `azienda.html`, `servizi.html`, `logistic-lab.html`, `lavora-con-noi.html`, `contatti.html` — le pagine, con lo stile inline
 - `servizi/*.html` — le 5 pagine dei servizi
 - `campagne/*.html` — le 8 landing; `assets/lp.js` — modulo, eventi e attribuzione delle landing
 - `campagne-google-ads.md` — kit delle campagne Google Ads
-- `assets/main.js` — intestazione, menu a cassetto, contatori, convalida dei moduli
+- `assets/main.js` — intestazione, tendina dei servizi, menu a cassetto, dissolvenza delle sezioni, convalida dei moduli
 - `assets/consent.js` — banner cookie (da logi83_1)
 - `assets/fonts/` — Outfit e Inter; `img/foto/` — foto WebP; `img/loghi/` — loghi delle certificazioni
 - `vercel.json` — `cleanUrls`, `X-Robots-Tag: noindex, nofollow`, cache delle risorse
