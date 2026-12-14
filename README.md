@@ -52,7 +52,9 @@ Confindustria Firenze.
 - **8 landing per le campagne** (`/campagne/outsourcing`, `/campagne/deposito-merci`, `/campagne/consulenza-logistica`,
   `/campagne/software-magazzino`, `/campagne/ecommerce`, `/campagne/food-beverage`, `/campagne/lavora-con-noi`,
   `/campagne/corsi-logisticlab`), fuori dal menu: testata ridotta con logo e telefono, modulo breve per tipo
-  visibile subito su computer, pulsante fisso in basso su telefono, conferma dopo l'invio. Titoli dalla fonte
+  visibile subito su computer, pulsante fisso in basso su telefono, conferma dopo l'invio. Stesso stile del sito;
+  invito all'azione in alto (testata) e in fondo; «Scopri di più» e piè di pagina portano alle pagine del sito
+  (/azienda, /servizi, la pagina del servizio, /contatti). Titoli dalla fonte
   («Squadre da coordinare? Diamo una guida al magazzino.», «Il tuo business cresce. Il tuo magazzino è
   pronto?», «Quanto rende davvero il tuo magazzino?»).
   - **Varianti `?kw=`**: le stesse chiavi del top, con titoli riscritti sui contenuti nuovi; solo da un
