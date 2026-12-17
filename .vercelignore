@@ -1,6 +1,3 @@
-# Landing delle campagne nascoste per ora: restano nel repository ma non vengono pubblicate.
-# Per riattivarle, togliere queste righe.
-campagne/
+# Documenti interni non pubblicati (restano nel repository).
 campagne-google-ads.md
-assets/lp.js
 README.md
